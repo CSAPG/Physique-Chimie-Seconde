@@ -1895,8 +1895,8 @@ footer {
     </div>
 
     <!-- ── Animation B : Éclair et tonnerre – vitesse lumière vs son ── -->
-    <div class="anim-block" id="orageBlock" style="padding:0;overflow:hidden;border-radius:12px;background:#0b1220;position:relative;">
-      <div class="anim-label" style="background:rgba(255,255,255,0.07);color:#c8d8f0;border-bottom:1px solid rgba(255,255,255,0.08);">
+    <div class="anim-block" id="orageBlock" style="padding:0;overflow:hidden;border-radius:12px;background:#ffffff;border:1.5px solid var(--gris-bord,#DDE3EC);position:relative;">
+      <div class="anim-label" style="background:#E8F1F8;color:#2D5F8A;border-bottom:1px solid #DDE3EC;">
         ⚡ Animation interactive · Éclair et tonnerre — vitesse de la lumière et du son
       </div>
 
@@ -1904,22 +1904,22 @@ footer {
       <canvas id="orageCanvas" style="display:block;width:100%;height:260px;cursor:pointer;" height="260"></canvas>
 
       <!-- PANNEAU DE CONTRÔLE -->
-      <div id="orageControls" style="background:rgba(255,255,255,0.05);border-top:1px solid rgba(255,255,255,0.08);padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+      <div id="orageControls" style="background:#F5F7FA;border-top:1px solid #DDE3EC;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
         <div style="display:flex;align-items:center;gap:8px;">
-          <label style="color:#a0b8d8;font-size:0.82rem;font-family:'DM Mono',monospace;">Distance orage :</label>
+          <label style="color:#1A2A3A;font-size:0.82rem;font-family:'DM Mono',monospace;">Distance orage :</label>
           <input id="orageDistInput" type="range" min="500" max="10000" value="3000" step="100"
-            style="width:120px;accent-color:#f5c842;" oninput="orageUpdateDist()">
-          <span id="orageDistLabel" style="color:#f5c842;font-family:'DM Mono',monospace;font-size:0.85rem;min-width:60px;">3,0 km</span>
+            style="width:120px;accent-color:#E8783A;" oninput="orageUpdateDist()">
+          <span id="orageDistLabel" style="color:#c2570c;font-weight:700;font-family:'DM Mono',monospace;font-size:0.85rem;min-width:60px;">3,0 km</span>
         </div>
         <div style="flex:1;display:flex;justify-content:flex-end;gap:8px;">
-          <button class="milieu-btn" id="orageBtn" onclick="orageDeclench()" style="background:rgba(245,200,66,0.18);color:#f5c842;border-color:rgba(245,200,66,0.4);">⚡ Déclencher l'éclair</button>
-          <button class="milieu-btn" onclick="orageReset()" style="color:#a0b8d8;">↺ Réinitialiser</button>
+          <button class="milieu-btn" id="orageBtn" onclick="orageDeclench()" style="background:#FDF0E8;color:#c2570c;border-color:#E8783A;">⚡ Déclencher l'éclair</button>
+          <button class="milieu-btn" onclick="orageReset()" style="color:#1A2A3A;">↺ Réinitialiser</button>
         </div>
       </div>
 
       <!-- PANNEAU RÉSULTAT -->
-      <div id="orageResultat" style="display:none;background:rgba(45,95,138,0.15);border-top:1px solid rgba(45,95,138,0.3);padding:10px 18px;">
-        <p id="orageResultText" style="margin:0;font-family:'DM Mono',monospace;font-size:0.83rem;color:#8de0c0;line-height:1.8;"></p>
+      <div id="orageResultat" style="display:none;background:#E8F5F0;border-top:1px solid #B2DDD0;padding:10px 18px;">
+        <p id="orageResultText" style="margin:0;font-family:'DM Mono',monospace;font-size:0.83rem;color:#1f5a47;line-height:1.8;"></p>
       </div>
     </div>
 
@@ -1933,7 +1933,7 @@ footer {
         <div class="dq-question">1. Pourquoi l'éclair apparaît-il quasi instantanément sur l'écran, quelle que soit la distance de l'orage ?</div>
         <div class="qcm-opts">
           <div class="qcm-opt" onclick="qcmOptCheck(this,false,'a','fb-orage-1')">Le son a atteint l'observateur en même temps</div>
-          <div class="qcm-opt" onclick="qcmOptCheck(this,true,'b','fb-orage-1')">La lumière de l'éclair parcourt ces distances en une fraction de microseconde</div>
+          <div class="qcm-opt" onclick="qcmOptCheck(this,true,'b','fb-orage-1')">La lumière de l'éclair parcourt ces distances en quelques microsecondes</div>
           <div class="qcm-opt" onclick="qcmOptCheck(this,false,'c','fb-orage-1')">Le tonnerre arrive en même temps que l'éclair</div>
         </div>
         <div class="dq-feedback" id="fb-orage-1"></div>
@@ -2412,7 +2412,7 @@ footer {
     <!-- Étiquettes des domaines -->
     <div class="spectre-labels-row">
       <div class="spectre-label-ir">
-        <p>≫ 750 nm</p>
+        <p>≫ 800 nm</p>
       </div>
       <div class="spectre-label-vis">
         <div class="spectre-ticks">
@@ -2443,7 +2443,7 @@ footer {
         <strong>Orange</strong>585–620 nm
       </div>
       <div class="wl-chip" style="background:rgba(220,30,30,0.14); border:1px solid rgba(255,60,60,0.55); color:#b91c1c; font-weight:700;">
-        <strong>Rouge</strong>620–750 nm
+        <strong>Rouge</strong>620–800 nm
       </div>
     </div>
 
@@ -2451,7 +2451,7 @@ footer {
     <div class="ir-uv-cards">
       <div class="ir-card">
         <span class="dom-label">Infrarouge (IR)</span>
-        <strong>λ &gt; 750 nm</strong> — invisible à l'œil humain.<br>
+        <strong>λ &gt; 800 nm</strong> — invisible à l'œil humain.<br>
         Rayonnement thermique : tout corps chaud émet de l'IR. Utilisé en thermographie, télécommandes, lunettes de vision nocturne et en spectroscopie moléculaire.
       </div>
       <div class="uv-card">
@@ -2464,7 +2464,7 @@ footer {
 
   <div class="hl hl4">
     <strong>🔍 Guide d'utilisation :</strong> laisse la lumière en mode « Blanche (poly) » et observe le faisceau à la sortie du prisme, puis passe en « Monochromatique » et teste plusieurs couleurs de rayon. Pour déplacer la source lumineuse, <strong>survole et clique à gauche du prisme</strong>, dans la zone d'où part le rayon incident.<br>
-    <strong>Qu'observer ?</strong> Compare le faisceau de sortie dans les deux modes, puis en mode « Blanche » repère quelle couleur est la plus déviée et laquelle l'est le moins. Fais varier l'angle du prisme et le matériau pour voir leur effet sur la dispersion.
+    <strong>Qu'observer ?</strong> Compare le faisceau de sortie dans les deux modes, puis en mode « Blanche » repère quelle couleur est la plus déviée et laquelle l'est le moins. Fais varier l'angle d'incidence, l'angle du prisme et le matériau pour voir leur effet. L'écart entre les couleurs est agrandi pour être bien visible.
   </div>
 
   <!-- ─── ANIMATION PRISME : DISPERSION ─── -->
@@ -2498,9 +2498,9 @@ footer {
           </div>
           <div class="slider-row">
             <label>Angle d'incidence i₁</label>
-            <input type="range" id="sldInc" min="0" max="35" value="20"
+            <input type="range" id="sldInc" min="0" max="80" value="50"
                    oninput="P.setInc(this.value)">
-            <span class="slider-val" id="valInc">20°</span>
+            <span class="slider-val" id="valInc">50°</span>
           </div>
         </div>
         <div class="prisme-ctrl-label" style="margin-top:10px;">Matériau du prisme</div>
@@ -2510,7 +2510,7 @@ footer {
           <button class="prisme-toggle-btn" onclick="P.setMat('bk7')">BK7</button>
           <button class="prisme-toggle-btn" onclick="P.setMat('sf11')">SF11</button>
         </div>
-        <div id="matLabel" style="font-family:var(--ff-mono);font-size:0.58rem;color:rgba(160,180,255,0.60);margin-top:4px;">
+        <div id="matLabel" style="font-family:var(--ff-mono);font-size:0.7rem;color:#5A6B7A;margin-top:4px;">
           Verre crown — n(550 nm) ≈ 1.52
         </div>
       </div>
@@ -2518,9 +2518,9 @@ footer {
 
     <div class="prisme-legend" id="prismeLegend">
       <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#8800ee"></span>Violet 410 nm</span>
-      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#2255ff"></span>Bleu 460 nm</span>
-      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#00bb44"></span>Vert 530 nm</span>
-      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#cccc00"></span>Jaune 580 nm</span>
+      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#2255ff"></span>Bleu 450 nm</span>
+      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#00bb44"></span>Vert 520 nm</span>
+      <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#cccc00"></span>Jaune 575 nm</span>
       <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#ff6600"></span>Orange 610 nm</span>
       <span class="prisme-legend-item"><span class="prisme-legend-dot" style="background:#dd0000"></span>Rouge 660 nm</span>
     </div>
@@ -3871,13 +3871,13 @@ footer {
     </table>
     </div>
     <div class="correction-box" id="cor-len-1b" style="margin-top:10px;">
-      <p style="margin:0 0 8px;">D'après la relation de conjugaison 1/OA′ − 1/OA = 1/f′ (avec OA négatif car l'objet est à gauche de la lentille), on obtient les valeurs théoriques suivantes, <strong>valables quelle que soit la distance focale f' choisie</strong> (ce sont des rapports) :</p>
+      <p style="margin:0 0 8px;">La position et la taille de l'image se <strong>lisent sur l'animation</strong> ; on les retrouve par une construction à l'échelle avec les rayons particuliers (voir question 2.a). Les résultats attendus sont <strong>les mêmes quelle que soit la distance focale f' choisie</strong> (ce sont des rapports) :</p>
       <div style="overflow-x:auto;">
       <table class="tbl-mesures" style="margin:0;">
         <tr><th>Cas</th><td>AO = 4f'</td><td>AO = 3f'</td><td>AO = 2f'</td><td>AO = 1,5f'</td></tr>
-        <tr><th>OA' théorique</th><td>4/3 f' ≈ 1,33 f'</td><td>3/2 f' = 1,5 f'</td><td>2 f'</td><td>3 f'</td></tr>
+        <tr><th>OA' attendue</th><td>4/3 f' ≈ 1,33 f'</td><td>3/2 f' = 1,5 f'</td><td>2 f'</td><td>3 f'</td></tr>
         <tr><th>Sens de l'image</th><td>renversée</td><td>renversée</td><td>renversée</td><td>renversée</td></tr>
-        <tr><th>γ = −OA'/OA théorique</th><td>−1/3 ≈ −0,33</td><td>−1/2 = −0,5</td><td>−1</td><td>−2</td></tr>
+        <tr><th>γ = A'B'/AB attendu</th><td>−1/3 ≈ −0,33</td><td>−1/2 = −0,5</td><td>−1</td><td>−2</td></tr>
       </table>
       </div>
       <p style="margin:8px 0 0;">Toutes les images sont réelles (l'objet est plus loin que le foyer, AO &gt; f') et renversées. En rapprochant l'objet de la lentille (de 4f' vers 1,5f'), l'image s'éloigne de la lentille et grossit : c'est exactement le principe utilisé par un vidéoprojecteur ou un appareil photo pour faire varier le cadrage.</p>
@@ -3885,12 +3885,12 @@ footer {
   </div>
 
   <div class="exo">
-    <p class="q-text">c. Vérifier expérimentalement que le grandissement est aussi égal à γ = −OA'/OA.
+    <p class="q-text">c. Vérifier expérimentalement que le grandissement est aussi égal à γ = OA'/OA (valeurs algébriques).
       <button class="btn-indice" onclick="toggleIndice('ind-len-1c')">💡 Indice</button>
       <button class="btn-correction2" onclick="toggleCorrection('cor-len-1c')">✅ Voir la correction</button>
     </p>
-    <div class="indice-box" id="ind-len-1c">Pour l'un de tes 4 cas, calcule −OA'/OA à partir des valeurs mesurées à la question b, et compare le résultat à la valeur de γ = A'B'/AB que tu as aussi mesurée dans le tableau.</div>
-    <div class="correction-box" id="cor-len-1c">Prenons le cas AO = 2f' (donc OA = −2f' en valeur algébrique) : d'après le tableau précédent, OA' = 2f'. On calcule −OA'/OA = −(2f')/(−2f') = −1, ce qui est bien égal à la valeur de γ = A'B'/AB = −1 obtenue directement à partir des tailles mesurées. Les deux définitions du grandissement (par les tailles A'B'/AB, ou par les distances algébriques −OA'/OA) donnent donc bien le même résultat, ce que tu peux vérifier de la même façon sur tes 3 autres cas.</div>
+    <div class="indice-box" id="ind-len-1c">Pour l'un de tes 4 cas, calcule OA'/OA à partir des valeurs mesurées à la question b (OA est négative, OA' est positive), et compare le résultat à la valeur de γ = A'B'/AB que tu as aussi mesurée dans le tableau.</div>
+    <div class="correction-box" id="cor-len-1c">Prenons le cas AO = 2f' (donc OA = −2f' en valeur algébrique) : d'après le tableau précédent, OA' = 2f'. On calcule OA'/OA = (2f')/(−2f') = −1, ce qui est bien égal à la valeur de γ = A'B'/AB = −1 obtenue directement à partir des tailles mesurées. Les deux définitions du grandissement (par les tailles A'B'/AB, ou par les distances algébriques OA'/OA) donnent donc bien le même résultat, ce que tu peux vérifier de la même façon sur tes 3 autres cas.</div>
     <textarea rows="3" placeholder="Écris ton calcul et ta comparaison ici..."></textarea>
   </div>
 
@@ -3900,7 +3900,7 @@ footer {
       <button class="btn-correction2" onclick="toggleCorrection('cor-len-1d')">✅ Voir la correction</button>
     </p>
     <div class="indice-box" id="ind-len-1d">Utilise l'animation : rapproche progressivement l'objet de la lentille jusqu'à AO = f', puis en dessous. Une image se forme-t-elle toujours du côté opposé à l'objet ? Peux-tu toujours la recueillir sur un écran ?</div>
-    <div class="correction-box" id="cor-len-1d">Si <strong>AO = f'</strong> (objet au foyer objet F) : la relation de conjugaison donne 1/OA' = 1/f' − 1/f' = 0, donc OA' est infini — l'image est <strong>rejetée à l'infini</strong>, elle ne se forme sur aucun écran à distance finie.<br>Si <strong>AO &lt; f'</strong> (objet entre la lentille et F) : le calcul donne OA' négatif — l'image est <strong>virtuelle</strong>, du même côté que l'objet ; elle ne peut donc pas se former sur un écran (c'est le principe de la loupe : l'œil regarde alors directement à travers la lentille pour voir cette image virtuelle, agrandie et droite, et non renversée comme dans les cas précédents).</div>
+    <div class="correction-box" id="cor-len-1d">Si <strong>AO = f'</strong> (objet au foyer objet F) : le rayon issu de B passant par O et le rayon issu de B parallèle à l'axe, qui émerge en passant par F', ressortent de la lentille <strong>parallèles entre eux</strong>. Ils ne se croisent jamais : l'image est <strong>rejetée à l'infini</strong>, elle ne se forme sur aucun écran.<br>Si <strong>AO &lt; f'</strong> (objet entre la lentille et F) : les rayons émergents <strong>s'écartent</strong> l'un de l'autre. Seuls leurs prolongements se croisent, du côté de l'objet : l'image est <strong>virtuelle</strong> ; elle ne peut donc pas se former sur un écran (c'est le principe de la loupe : l'œil regarde alors directement à travers la lentille pour voir cette image virtuelle, agrandie et droite, et non renversée comme dans les cas précédents).</div>
     <textarea rows="3" placeholder="Écris ta réponse ici..."></textarea>
   </div>
 
@@ -3954,7 +3954,7 @@ footer {
           <line x1="200" y1="140" x2="280" y2="140" stroke="#8e44ad" stroke-width="1.3"/>
         </svg>
       </div>
-      <p style="margin:0;">On retrouve bien OA = OA' = 2f' (l'objet et l'image sont symétriques par rapport à la lentille) et A'B' = AB avec une image renversée (γ = −1), en accord avec les valeurs théoriques du tableau de la question 1b.</p>
+      <p style="margin:0;">On retrouve bien OA = OA' = 2f' (l'objet et l'image sont symétriques par rapport à la lentille) et A'B' = AB avec une image renversée (γ = −1), en accord avec les valeurs du tableau de la question 1b.</p>
     </div>
     <textarea rows="3" placeholder="Décris ton schéma ici (échelle utilisée)..."></textarea>
   </div>
@@ -3965,7 +3965,7 @@ footer {
       <button class="btn-correction2" onclick="toggleCorrection('cor-len-2b')">✅ Voir la correction</button>
     </p>
     <div class="indice-box" id="ind-len-2b">Le rayon issu de B qui passe par le centre optique O sans être dévié est une droite : elle définit deux triangles semblables OAB et OA'B', avec un sommet commun en O. Le théorème de Thalès dans ces deux triangles donne une relation entre A'B'/AB et OA'/OA.</div>
-    <div class="correction-box" id="cor-len-2b">Le rayon issu de B passant par O sans être dévié forme, avec l'axe optique, deux triangles semblables OAB et OA'B' (mêmes angles, car opposés par le sommet O). D'après le théorème de Thalès appliqué à ces deux triangles : A'B'/AB = OA'/OA <em>(en valeurs absolues, c'est-à-dire en comparant les longueurs)</em>. Or A et A' sont de part et d'autre de la lentille, tandis que B et B' sont situés de part et d'autre de l'axe optique (l'image est renversée) : les vecteurs AB et A'B' pointent donc dans des directions opposées. Pour tenir compte algébriquement de ce renversement, on introduit un signe « moins » : γ = A'B'/AB = −OA'/OA. On retrouve bien la formule vérifiée expérimentalement à la question 1.c.</div>
+    <div class="correction-box" id="cor-len-2b">Le rayon issu de B passant par O sans être dévié forme, avec l'axe optique, deux triangles semblables OAB et OA'B' (mêmes angles, car opposés par le sommet O). D'après le théorème de Thalès appliqué à ces deux triangles : A'B'/AB = OA'/OA <em>(en valeurs absolues, c'est-à-dire en comparant les longueurs)</em>. Or A et A' sont de part et d'autre de la lentille, tandis que B et B' sont situés de part et d'autre de l'axe optique (l'image est renversée) : les vecteurs AB et A'B' pointent donc dans des directions opposées. En valeurs algébriques, OA est négative et OA' est positive : le quotient OA'/OA est négatif, comme A'B'/AB. On a donc γ = A'B'/AB = OA'/OA. On retrouve bien la formule vérifiée expérimentalement à la question 1.c.</div>
     <textarea rows="4" placeholder="Écris ta démonstration ici..."></textarea>
   </div>
 
@@ -4095,8 +4095,12 @@ footer {
       <button class="btn-indice" onclick="toggleIndice('ind-oeil-4b')">💡 Indice</button>
       <button class="btn-correction2" onclick="toggleCorrection('cor-oeil-4b')">✅ Voir la correction</button>
     </p>
-    <div class="indice-box" id="ind-oeil-4b">Utilise la relation de conjugaison 1/OA' − 1/OA = 1/f' (vue en Activité 6 et 7), avec OA' = distance cristallin-rétine <strong>fixée</strong>. Si le crayon se rapproche (|OA| diminue), comment doit évoluer 1/f' pour que OA' reste la même valeur fixe ?</div>
-    <div class="correction-box" id="cor-oeil-4b">D'après la relation de conjugaison 1/OA′ − 1/OA = 1/f′, avec OA′ (distance cristallin-rétine) <strong>fixe</strong> : quand le crayon se rapproche de l'œil, la distance |OA| diminue (OA, négatif, se rapproche de 0). Le terme −1/OA = 1/|OA| <strong>augmente</strong> alors. Comme OA′ ne change pas, pour que l'égalité 1/OA′ − 1/OA = 1/f′ reste vraie, 1/f′ doit lui aussi <strong>augmenter</strong>, donc f′ doit <strong>diminuer</strong>.<br>C'est exactement le mécanisme d'<strong>accommodation</strong> déjà rencontré en Activité 6 (mise au point du smartphone) : dans l'œil réel, les muscles ciliaires bombent davantage le cristallin quand l'objet se rapproche, ce qui diminue sa distance focale f′, afin que l'image reste nette exactement sur la rétine.</div>
+    <div class="indice-box" id="ind-oeil-4b">Fais deux schémas avec la même distance cristallin-rétine : un crayon éloigné, puis le même crayon plus proche. Trace d'abord le rayon issu de B passant par O : il donne la position de B' sur la rétine. Trace ensuite le rayon issu de B parallèle à l'axe optique : il doit arriver en B'. Où coupe-t-il l'axe optique ?</div>
+    <div class="correction-box" id="cor-oeil-4b">On construit l'image B' de B dans les deux cas, la rétine restant à la même distance de O :<svg viewBox="0 0 400 250" role="img" aria-label="Deux constructions avec la même distance cristallin-rétine : quand le crayon se rapproche, F' est plus près de O" style="width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid #d9d3c6;border-radius:8px;"><text x="10" y="17" font-size="11.5" font-weight="700" fill="#1A2A3A">Crayon éloigné</text><line x1="6" y1="68" x2="394" y2="68" stroke="#333" stroke-width="1.2"/><line x1="250" y1="14" x2="250" y2="122" stroke="#2D5F8A" stroke-width="2"/><polygon points="250,10 245,19 255,19" fill="#2D5F8A"/><polygon points="250,126 245,117 255,117" fill="#2D5F8A"/><text x="241" y="81" font-size="11" fill="#2D5F8A" font-weight="700">O</text><line x1="295.0" y1="64" x2="295.0" y2="72" stroke="#333" stroke-width="1.6"/><text x="295.0" y="60" text-anchor="middle" font-size="11" fill="#333">F'</text><polyline points="70,32 250,32 310.0,80.0" fill="none" stroke="#2e8b57" stroke-width="1.5"/><line x1="70" y1="32" x2="310.0" y2="80.0" stroke="#d06a00" stroke-width="1.5"/><line x1="310.0" y1="20" x2="310.0" y2="120" stroke="#7a5230" stroke-width="3"/><text x="316.0" y="30" font-size="11" fill="#7a5230">rétine</text><line x1="70" y1="68" x2="70" y2="37" stroke="#2D5F8A" stroke-width="2.4"/><polygon points="70,32 66,40 74,40" fill="#2D5F8A"/><text x="70" y="81" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">A</text><text x="70" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">B</text><line x1="310.0" y1="68" x2="310.0" y2="75.0" stroke="#C0392B" stroke-width="2.4"/><polygon points="310.0,80.0 306.0,72.0 314.0,72.0" fill="#C0392B"/><text x="310.0" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B"></text><text x="310.0" y="92.0" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B"></text><text x="317.0" y="63" font-size="11" font-weight="700" fill="#C0392B">A'</text><text x="317.0" y="85.0" font-size="11" font-weight="700" fill="#C0392B">B'</text><text x="10" y="143" font-size="11.5" font-weight="700" fill="#1A2A3A">Crayon proche</text><line x1="6" y1="190" x2="394" y2="190" stroke="#333" stroke-width="1.2"/><line x1="250" y1="140" x2="250" y2="240" stroke="#2D5F8A" stroke-width="2"/><polygon points="250,136 245,145 255,145" fill="#2D5F8A"/><polygon points="250,244 245,235 255,235" fill="#2D5F8A"/><text x="241" y="203" font-size="11" fill="#2D5F8A" font-weight="700">O</text><line x1="286.0" y1="186" x2="286.0" y2="194" stroke="#333" stroke-width="1.6"/><text x="286.0" y="182" text-anchor="middle" font-size="11" fill="#333">F'</text><polyline points="160,154 250,154 310.0,214.0" fill="none" stroke="#2e8b57" stroke-width="1.5"/><line x1="160" y1="154" x2="310.0" y2="214.0" stroke="#d06a00" stroke-width="1.5"/><line x1="310.0" y1="146" x2="310.0" y2="238" stroke="#7a5230" stroke-width="3"/><text x="316.0" y="156" font-size="11" fill="#7a5230">rétine</text><line x1="160" y1="190" x2="160" y2="159" stroke="#2D5F8A" stroke-width="2.4"/><polygon points="160,154 156,162 164,162" fill="#2D5F8A"/><text x="160" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">A</text><text x="160" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">B</text><line x1="310.0" y1="190" x2="310.0" y2="209.0" stroke="#C0392B" stroke-width="2.4"/><polygon points="310.0,214.0 306.0,206.0 314.0,206.0" fill="#C0392B"/><text x="310.0" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B"></text><text x="310.0" y="226.0" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B"></text><text x="317.0" y="185" font-size="11" font-weight="700" fill="#C0392B">A'</text><text x="317.0" y="219.0" font-size="11" font-weight="700" fill="#C0392B">B'</text></svg><ul style="margin:6px 0 8px;padding-left:20px;line-height:1.7;">
+<li><span style="color:#d06a00;font-weight:700;">Rayon passant par O</span> : il n'est pas dévié et donne la position de B' sur la rétine. Quand le crayon se rapproche, ce rayon est plus incliné : B' est plus loin de l'axe.</li>
+<li><span style="color:#2e8b57;font-weight:700;">Rayon parallèle à l'axe optique</span> : il émerge en passant par F' et doit lui aussi arriver en B'. Comme B' est plus loin de l'axe, il est davantage dévié et coupe l'axe optique <strong>plus près de O</strong>.</li>
+</ul>
+Le foyer image F' se rapproche donc de O : la distance focale f' = OF' doit <strong>diminuer</strong>.<br>C'est exactement le mécanisme d'<strong>accommodation</strong> déjà rencontré en Activité 6 (mise au point du smartphone) : dans l'œil réel, les muscles ciliaires bombent davantage le cristallin quand l'objet se rapproche, ce qui diminue sa distance focale f′, afin que l'image reste nette exactement sur la rétine.</div>
     <textarea rows="4" placeholder="Écris ta justification ici..."></textarea>
   </div>
 
@@ -4271,7 +4275,7 @@ footer {
           <ol style="margin:8px 0 0;padding-left:20px;font-size:0.9rem;line-height:1.8;">
             <li>Ce spectre est-il un spectre continu ou un spectre de raies ? Justifier.</li>
             <li>À quel domaine du spectre électromagnétique appartiennent ces deux radiations ?</li>
-            <li>Un astronome observe le spectre d'une étoile et retrouve le même doublet jaune, mais décalé vers λ = 600 nm. Que peut-il en déduire ?</li>
+            <li>Un astronome observe le spectre d'une galaxie lointaine et retrouve le même doublet jaune, mais décalé vers λ = 600 nm. Que peut-il en déduire ?</li>
           </ol>
         </div>
         <div style="background:#f4f8f6;border:1.5px solid #b0d4c8;border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:0.85rem;font-family:'DM Mono',monospace;">
@@ -4292,7 +4296,7 @@ footer {
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">3. Décalage vers le rouge :</p>
           <div class="hl hl3" style="font-size:0.87rem;">
-            Le doublet est décalé vers les <strong>grandes longueurs d'onde</strong> (rouge). C'est un <strong>décalage vers le rouge (redshift)</strong>, qui indique que l'étoile <strong>s'éloigne</strong> de nous (effet Doppler-Fizeau). L'analyse spectrale permet ainsi de mesurer la vitesse des étoiles.
+            Le doublet est décalé vers les <strong>grandes longueurs d'onde</strong> (rouge). C'est un <strong>décalage vers le rouge (redshift)</strong>, qui indique que la galaxie <strong>s'éloigne</strong> de nous (effet Doppler-Fizeau). L'analyse spectrale permet ainsi de mesurer la vitesse des étoiles et des galaxies.
           </div>
         </div>
       </div>
@@ -4306,9 +4310,9 @@ footer {
           <p style="margin:0 0 6px;font-size:0.92rem;font-weight:600;color:#7a3800;">Énoncé</p>
           <p style="margin:0;font-size:0.92rem;line-height:1.7;">Une bougie (objet AB) est placée à <strong>OA = −30 cm</strong> d'une lentille convergente de distance focale <strong>f' = 10 cm</strong>. La flamme mesure AB = 3 cm.</p>
           <ol style="margin:8px 0 0;padding-left:20px;font-size:0.9rem;line-height:1.8;">
-            <li>Calculer la position OA' de l'image.</li>
+            <li>Construire l'image A'B' à l'échelle (1 carreau pour 5 cm sur l'axe optique ; 1 carreau pour 1 cm verticalement) et en déduire la position OA' de l'image.</li>
             <li>Calculer le grandissement γ. L'image est-elle droite ou renversée ? Agrandie ou réduite ?</li>
-            <li>Calculer la taille A'B' de l'image.</li>
+            <li>Calculer la taille A'B' de l'image et vérifier sur la construction.</li>
             <li>L'image est-elle réelle ou virtuelle ? Justifier.</li>
           </ol>
         </div>
@@ -4321,8 +4325,14 @@ footer {
         <div style="display:none;margin-top:12px;border-top:2px dashed var(--accent2);padding-top:12px;">
           <p style="font-size:0.85rem;font-weight:700;color:#7a3800;margin:0 0 10px;">✔ Correction</p>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">1. Position de l'image OA' :</p>
+          <svg viewBox="0 0 400 196" role="img" aria-label="Construction à l'échelle : objet à 6 carreaux avant la lentille, image à 3 carreaux après, renversée, de 1,5 carreau" style="width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid #d9d3c6;border-radius:8px;"><line x1="0" y1="20" x2="0" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="26" y1="20" x2="26" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="52" y1="20" x2="52" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="78" y1="20" x2="78" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="104" y1="20" x2="104" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="130" y1="20" x2="130" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="156" y1="20" x2="156" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="182" y1="20" x2="182" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="208" y1="20" x2="208" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="234" y1="20" x2="234" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="260" y1="20" x2="260" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="286" y1="20" x2="286" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="312" y1="20" x2="312" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="338" y1="20" x2="338" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="364" y1="20" x2="364" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="390" y1="20" x2="390" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="20" x2="400" y2="20" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="46" x2="400" y2="46" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="72" x2="400" y2="72" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="98" x2="400" y2="98" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="124" x2="400" y2="124" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="150" x2="400" y2="150" stroke="#dbe5ec" stroke-width="1"/><line x1="0" y1="176" x2="400" y2="176" stroke="#dbe5ec" stroke-width="1"/><line x1="6" y1="98" x2="394" y2="98" stroke="#333" stroke-width="1.2"/><line x1="234" y1="10" x2="234" y2="186" stroke="#2D5F8A" stroke-width="2"/><polygon points="234,6 229,15 239,15" fill="#2D5F8A"/><polygon points="234,190 229,181 239,181" fill="#2D5F8A"/><text x="225" y="111" font-size="11" fill="#2D5F8A" font-weight="700">O</text><line x1="286.0" y1="94" x2="286.0" y2="102" stroke="#333" stroke-width="1.6"/><text x="286.0" y="90" text-anchor="middle" font-size="11" fill="#333">F'</text><polyline points="78,20 234,20 312.0,137.0" fill="none" stroke="#2e8b57" stroke-width="1.5"/><line x1="78" y1="20" x2="312.0" y2="137.0" stroke="#d06a00" stroke-width="1.5"/><line x1="182" y1="94" x2="182" y2="102" stroke="#333" stroke-width="1.6"/><text x="182" y="113" text-anchor="middle" font-size="11" fill="#333">F</text><polyline points="78,20 234,137.0 312.0,137.0" fill="none" stroke="#8e44ad" stroke-width="1.5"/><line x1="78" y1="98" x2="78" y2="25" stroke="#2D5F8A" stroke-width="2.4"/><polygon points="78,20 74,28 82,28" fill="#2D5F8A"/><text x="78" y="111" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">A</text><text x="78" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">B</text><line x1="312.0" y1="98" x2="312.0" y2="132.0" stroke="#C0392B" stroke-width="2.4"/><polygon points="312.0,137.0 308.0,129.0 316.0,129.0" fill="#C0392B"/><text x="312.0" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B">A'</text><text x="312.0" y="149.0" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B">B'</text></svg>
+          <ul style="font-size:0.87rem;margin:0 0 8px;padding-left:20px;line-height:1.7;">
+            <li><span style="color:#d06a00;font-weight:700;">Rayon passant par O</span> : il n'est pas dévié.</li>
+            <li><span style="color:#2e8b57;font-weight:700;">Rayon parallèle à l'axe optique</span> : il émerge en passant par F'.</li>
+            <li><span style="color:#8e44ad;font-weight:700;">Rayon passant par F</span> : il émerge parallèle à l'axe optique.</li>
+          </ul>
           <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;line-height:1.9;font-family:'DM Mono',monospace;margin-bottom:8px;">
-            1/OA' = 1/f' + 1/OA = 1/10 + 1/(−30) = 3/30 − 1/30 = 2/30<br>
+            Les rayons se croisent en B'. On lit 3 carreaux entre O et A' : 3 × 5 = 15 cm<br>
             <strong style="color:var(--accent2);">OA' = +15 cm</strong>
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">2. Grandissement γ :</p>
@@ -4334,7 +4344,8 @@ footer {
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">3. Taille de l'image A'B' :</p>
           <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;line-height:1.9;font-family:'DM Mono',monospace;margin-bottom:8px;">
-            A'B' = γ × AB = −0,5 × 3 = <strong style="color:var(--accent2);">−1,5 cm</strong>
+            A'B' = γ × AB = −0,5 × 3 = <strong style="color:var(--accent2);">−1,5 cm</strong><br>
+            Sur la construction : 1,5 carreau sous l'axe, soit 1,5 cm.
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">4. Nature de l'image :</p>
           <div class="hl hl4" style="font-size:0.87rem;">
@@ -4510,7 +4521,7 @@ footer {
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;margin-bottom:8px;">v = c / n₂ = (3,00 × 10⁸) / 1,73</div>
             <p style="margin:0 0 4px;font-size:0.88rem;font-weight:600;color:#7a3800;">Résultat</p>
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;">v ≈ <strong style="color:var(--accent2);">1,73 × 10⁸ m·s⁻¹</strong></div>
-            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">La lumière se propage environ <strong>deux fois moins vite</strong> dans ce verre que dans le vide ou dans l'air, ce qui est cohérent avec un indice de réfraction n₂ &gt; 1.</div>
+            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">La lumière se propage environ <strong>1,7 fois moins vite</strong> dans ce verre que dans le vide ou dans l'air, ce qui est cohérent avec un indice de réfraction n₂ &gt; 1.</div>
           </div>
           <textarea rows="3" placeholder="Écris ta réponse ici..."></textarea>
         </div>
@@ -4812,22 +4823,20 @@ footer {
           <p style="font-size:0.85rem;font-weight:700;color:#7a3800;margin:0 0 10px;">✔ Correction</p>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">1. Photo d'un paysage :</p>
           <div class="hl hl1" style="margin-bottom:6px;font-size:0.87rem;">
-            Un paysage est un objet très éloigné : on considère qu'il est <strong>à l'infini</strong> (OA → −∞).
+            Un paysage est un objet très éloigné : on considère qu'il est <strong>à l'infini</strong>. Les rayons issus d'un de ses points arrivent parallèles entre eux et convergent dans le plan focal image : l'image se forme au foyer image F'.
           </div>
           <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;line-height:1.9;font-family:'DM Mono',monospace;margin-bottom:8px;">
-            1/OA' = 1/f' + 1/OA = 1/f' + 0 → <strong style="color:var(--accent2);">OA' = f' = 50 mm</strong>
+            Distance objectif-capteur : <strong style="color:var(--accent2);">OA' = f' = 50 mm</strong>
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">2a. Position de l'image pour un visage à 1,0 m :</p>
-          <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;line-height:1.9;font-family:'DM Mono',monospace;margin-bottom:8px;">
-            1/OA' = 1/f' + 1/OA = 1/50 + 1/(−1000) = 20/1000 − 1/1000 = 19/1000<br>
-            OA' = 1000/19 ≈ <strong style="color:var(--accent2);">52,6 mm</strong>
-          </div>
+          <svg viewBox="0 0 400 140" role="img" aria-label="Construction pour un objet proche : l'image se forme après le foyer image F'" style="width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid #d9d3c6;border-radius:8px;"><line x1="6" y1="70" x2="394" y2="70" stroke="#333" stroke-width="1.2"/><line x1="250" y1="14" x2="250" y2="126" stroke="#2D5F8A" stroke-width="2"/><polygon points="250,10 245,19 255,19" fill="#2D5F8A"/><polygon points="250,130 245,121 255,121" fill="#2D5F8A"/><text x="241" y="83" font-size="11" fill="#2D5F8A" font-weight="700">O</text><line x1="300.0" y1="66" x2="300.0" y2="74" stroke="#333" stroke-width="1.6"/><text x="300.0" y="62" text-anchor="middle" font-size="11" fill="#333">F'</text><polyline points="80,38 250,38 320.8,83.3" fill="none" stroke="#2e8b57" stroke-width="1.5"/><line x1="80" y1="38" x2="320.8" y2="83.3" stroke="#d06a00" stroke-width="1.5"/><line x1="80" y1="70" x2="80" y2="43" stroke="#2D5F8A" stroke-width="2.4"/><polygon points="80,38 76,46 84,46" fill="#2D5F8A"/><text x="80" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">A</text><text x="80" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5F8A">B</text><line x1="320.8" y1="70" x2="320.8" y2="78.3" stroke="#C0392B" stroke-width="2.4"/><polygon points="320.8,83.3 316.8,75.3 324.8,75.3" fill="#C0392B"/><text x="320.8" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B">A'</text><text x="320.8" y="95.3" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B">B'</text></svg>
+          <p style="font-size:0.87rem;margin:0 0 8px;line-height:1.7;">Schéma sans souci d'échelle. Le rayon issu de B parallèle à l'axe optique émerge en passant par F' ; le rayon passant par O n'est pas dévié. Ils se croisent en B', <strong>après F'</strong>.</p>
           <div class="hl hl2" style="margin-bottom:10px;font-size:0.87rem;">
-            OA' ≈ 52,6 mm &gt; f' = 50 mm : la distance centre optique-image est donc <strong>plus grande</strong> que la distance focale lorsque l'objet se rapproche de l'objectif.
+            OA' &gt; f' = 50 mm : la distance centre optique-image est donc <strong>plus grande</strong> que la distance focale lorsque l'objet se rapproche de l'objectif.
           </div>
           <p style="font-size:0.88rem;font-weight:600;margin:0 0 4px;">2b. Sens de déplacement de l'objectif :</p>
           <div class="hl hl2" style="font-size:0.87rem;">
-            Pour un paysage, OA' = 50 mm ; pour un visage proche, OA' ≈ 52,6 mm : l'image se forme <strong>plus loin</strong> de la lentille quand l'objet se rapproche. Comme l'image doit toujours se former exactement sur le capteur, il faut donc <strong>éloigner l'objectif du capteur</strong> pour faire la mise au point sur un objet proche.
+            Pour un paysage, OA' = 50 mm ; pour un visage proche, OA' est supérieure à 50 mm : l'image se forme <strong>plus loin</strong> de la lentille quand l'objet se rapproche. Comme l'image doit toujours se former exactement sur le capteur, il faut donc <strong>éloigner l'objectif du capteur</strong> pour faire la mise au point sur un objet proche.
           </div>
         </div>
       </div>
@@ -4938,9 +4947,9 @@ footer {
             <button class="btn-indice" onclick="toggleIndice('ind-phare-c')">💡 Indice</button>
             <button class="btn-correction2" onclick="toggleCorrection('cor-phare-c')">✅ Voir la correction</button>
           </p>
-          <div class="indice-box" id="ind-phare-c">Pour un objet à l'infini (OA → −∞), la relation de conjugaison 1/OA' = 1/f' + 1/OA se simplifie fortement.</div>
-          <div class="correction-box" id="cor-phare-c">Pour un objet à l'infini, OA → −∞ donc 1/OA → 0. La relation de conjugaison devient :<br>
-            1/OA' = 1/f' + 0 → <strong style="color:var(--accent2);">OA' = f' = 50,0 mm</strong><br>
+          <div class="indice-box" id="ind-phare-c">Rappelle-toi la définition du foyer image F' : où convergent les rayons qui arrivent parallèles à l'axe optique ?</div>
+          <div class="correction-box" id="cor-phare-c">Pour un objet à l'infini, les rayons issus d'un même point arrivent parallèles entre eux : l'image se forme dans le plan focal image de l'objectif, au niveau du foyer image F'.<br>
+            Donc <strong style="color:var(--accent2);">OA' = f' = 50,0 mm</strong><br>
             La distance objectif-capteur vaut donc 50,0 mm.</div>
           <textarea rows="2" placeholder="Écris ta réponse ici..."></textarea>
         </div>
@@ -4954,7 +4963,7 @@ footer {
           <div class="correction-box" id="cor-phare-d">D'après γ = OA'/OA :<br>
             OA = OA' / γ = 50,0 / (−2,42×10⁻⁴) ≈ <strong style="color:var(--accent2);">−2,07 × 10⁵ mm ≈ −207 m</strong><br>
             Le phare se trouve donc à environ <strong>207 m</strong> de l'appareil photo.<br><br>
-            <strong>Vérification de l'hypothèse :</strong> cette distance (207 m) est en effet très grande devant la distance focale (50,0 mm, soit 0,050 m) : le rapport f'/OA ≈ 0,050/207 ≈ 2,4×10⁻⁴ est totalement négligeable. En recalculant OA' exactement avec cette valeur d'OA, on retrouve une valeur quasiment identique à 50,0 mm (écart inférieur à 0,03 %). L'hypothèse « phare à l'infini » est donc parfaitement <strong>légitime</strong>.</div>
+            <strong>Vérification de l'hypothèse :</strong> cette distance (207 m) est en effet très grande devant la distance focale (50,0 mm, soit 0,050 m) : 207 / 0,050 ≈ 4 100, le phare est environ 4 100 fois plus loin de l'objectif que ne l'est le foyer. L'hypothèse « phare à l'infini » est donc parfaitement <strong>légitime</strong>.</div>
           <textarea rows="3" placeholder="Écris ta réponse ici..."></textarea>
         </div>
 
@@ -5004,7 +5013,7 @@ footer {
 
 
         <div style="background:#f4f8f6;border:1.5px solid #b0d4c8;border-radius:8px;padding:10px 14px;margin-bottom:16px;font-size:0.85rem;font-family:'DM Mono',monospace;">
-          <strong style="color:#2D5F8A;">Données :</strong> f'₁ = 80,0 cm · f'₂ = 20,0 cm · O₁O₂ = 11,0 cm · Soleil à 150×10⁶ km, diamètre apparent α ≈ 0,5° soit 8,7×10⁻³ rad · relation d = α × D (α en radian)
+          <strong style="color:#2D5F8A;">Données :</strong> f'₁ = 80,0 cm · f'₂ = 20,0 cm · O₁O₂ = 11,0 cm sur le schéma au 1/10 (soit 110 cm en réalité) · Soleil à 150×10⁶ km, diamètre apparent α ≈ 0,5° soit 8,7×10⁻³ rad · relation d = α × D (α en radian)
         </div>
 
         <div class="exo">
@@ -5018,19 +5027,19 @@ footer {
         </div>
 
         <div class="exo">
-          <p class="q-text">2. Sur une feuille quadrillée placée horizontalement, réaliser le schéma de la lunette à l'échelle 1/10 horizontalement. On placera la deuxième lentille de telle sorte que les centres optiques O₁ et O₂ soient distants de 11,0 cm.
+          <p class="q-text">2. Sur une feuille quadrillée placée horizontalement, réaliser le schéma de la lunette à l'échelle 1/10 horizontalement. On placera la deuxième lentille de telle sorte que les centres optiques O₁ et O₂ soient distants de 11,0 cm sur le schéma.
             <button class="btn-indice" onclick="toggleIndice('ind-lunette-2')">💡 Indice</button>
             <button class="btn-correction2" onclick="toggleCorrection('cor-lunette-2')">✅ Voir la correction</button>
           </p>
-          <div class="indice-box" id="ind-lunette-2">À l'échelle 1/10, une longueur réelle de 10 cm correspond à 1 cm sur la feuille. Convertis chacune des longueurs f'₁, f'₂ et O₁O₂ à cette échelle avant de tracer.</div>
+          <div class="indice-box" id="ind-lunette-2">À l'échelle 1/10, une longueur réelle de 10 cm correspond à 1 cm sur la feuille. Convertis f'₁ et f'₂ à cette échelle avant de tracer. La distance O₁O₂ = 11,0 cm est déjà donnée sur le schéma.</div>
           <div class="correction-box" id="cor-lunette-2">
             <p style="margin:0 0 4px;font-size:0.88rem;font-weight:600;color:#7a3800;">Conversion à l'échelle 1/10</p>
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;margin-bottom:8px;">
-              O₁O₂ = 11,0 cm → <strong style="color:var(--accent2);">1,10 cm</strong> sur la feuille<br>
+              O₁O₂ = <strong style="color:var(--accent2);">11,0 cm</strong> sur la feuille (110 cm en réalité)<br>
               f'₁ = 80,0 cm → <strong style="color:var(--accent2);">8,00 cm</strong> sur la feuille<br>
               f'₂ = 20,0 cm → <strong style="color:var(--accent2);">2,00 cm</strong> sur la feuille
             </div>
-            <div class="hl hl1" style="font-size:0.87rem;">On trace l'axe optique horizontal, on place O₁ puis O₂ à 1,10 cm à sa droite, puis F'₁ à 8,00 cm à droite de O₁ (soit 6,90 cm à droite de O₂), et F₂/F'₂ à 2,00 cm de part et d'autre de O₂. On remarque que F'₁ est très éloigné de O₂ (bien plus loin que sur le schéma du DOCUMENT, qui n'est pas à l'échelle) : l'oculaire est donc placé <strong>bien avant</strong> le foyer image de l'objectif.</div>
+            <div class="hl hl1" style="font-size:0.87rem;">On trace l'axe optique horizontal, on place O₁, puis O₂ à 11,0 cm à sa droite, F'₁ à 8,00 cm à droite de O₁ (soit 3,0 cm avant O₂), et F₂/F'₂ à 2,00 cm de part et d'autre de O₂. F'₁ se trouve donc <strong>avant</strong> l'oculaire, un peu plus loin de O₂ que le foyer F₂.</div>
           </div>
           <textarea rows="3" placeholder="Décris ta construction ici..."></textarea>
         </div>
@@ -5041,7 +5050,7 @@ footer {
             <button class="btn-correction2" onclick="toggleCorrection('cor-lunette-3')">✅ Voir la correction</button>
           </p>
           <div class="indice-box" id="ind-lunette-3">Le Soleil est à l'infini pour l'objectif L₁ : où se forme, par définition, l'image d'un objet à l'infini à travers une lentille convergente ?</div>
-          <div class="correction-box" id="cor-lunette-3">Le Soleil étant supposé à l'infini, son image A₁B₁ à travers l'objectif L₁ se forme exactement dans le <strong>plan focal image de L₁</strong>, c'est-à-dire à la distance O₁A₁ = f'₁ = <strong style="color:var(--accent2);">80,0 cm à droite de O₁</strong> (soit 69,0 cm à droite de O₂, donc au-delà de l'oculaire L₂, d'après la construction de la question 2). Pour la construire, on trace le rayon issu de B passant par le centre optique O₁ (non dévié) : il coupe le plan focal image de L₁ au point B₁, ce qui donne A₁B₁.</div>
+          <div class="correction-box" id="cor-lunette-3">Le Soleil étant supposé à l'infini, son image A₁B₁ à travers l'objectif L₁ se forme exactement dans le <strong>plan focal image de L₁</strong>, c'est-à-dire à la distance O₁A₁ = f'₁ = <strong style="color:var(--accent2);">80,0 cm à droite de O₁</strong> (8,00 cm sur le schéma), soit 30,0 cm avant l'oculaire L₂. Pour la construire, on trace le rayon issu de B passant par le centre optique O₁ (non dévié) : il coupe le plan focal image de L₁ au point B₁, ce qui donne A₁B₁.</div>
           <textarea rows="3" placeholder="Décris ta construction ici..."></textarea>
         </div>
 
@@ -5050,8 +5059,8 @@ footer {
             <button class="btn-indice" onclick="toggleIndice('ind-lunette-4a')">💡 Indice</button>
             <button class="btn-correction2" onclick="toggleCorrection('cor-lunette-4a')">✅ Voir la correction</button>
           </p>
-          <div class="indice-box" id="ind-lunette-4a">A₁B₁ se situe après L₂ (à droite de l'oculaire) : c'est donc un objet virtuel pour l'oculaire, puisque les rayons issus de l'objectif n'ont pas encore convergé lorsqu'ils atteignent L₂. Utilise les rayons particuliers habituels (par O₂, parallèle à l'axe) en tenant compte du fait que le rayon vers B₁ converge après avoir traversé la lentille.</div>
-          <div class="correction-box" id="cor-lunette-4a">Comme A₁B₁ se trouve après l'oculaire L₂ (à 69,0 cm à droite de O₂), les rayons issus de l'objectif convergent vers B₁ mais sont interceptés par L₂ avant d'y parvenir : A₁B₁ est donc un <strong>objet virtuel</strong> pour l'oculaire. On construit l'image en traçant, par exemple, le rayon qui se dirige vers B₁ en passant par le centre optique O₂ (non dévié, car il vise B₁) et le rayon qui se dirige vers B₁ parallèlement à l'axe optique avant la lentille (qui émerge en passant par F'₂) ; leur intersection après la lentille donne le point image B'.</div>
+          <div class="indice-box" id="ind-lunette-4a">A₁B₁ se situe avant L₂, à 30,0 cm de O₂ (3,0 cm sur le schéma) : c'est un objet réel pour l'oculaire. Trace deux rayons issus de B₁ : celui qui passe par O₂ et celui qui arrive parallèle à l'axe optique.</div>
+          <div class="correction-box" id="cor-lunette-4a">A₁B₁ est à 30,0 cm devant l'oculaire L₂, au-delà de son foyer objet F₂ : il joue le rôle d'un objet réel. Le rayon issu de B₁ passant par O₂ n'est pas dévié ; le rayon issu de B₁ parallèle à l'axe optique émerge en passant par F'₂. Leur intersection donne B', et on obtient A' en projetant B' sur l'axe. L'image A'B' est réelle, à <strong>6,0 cm après O₂ sur le schéma</strong>, soit 60 cm en réalité : c'est là qu'il faut placer l'écran.</div>
           <textarea rows="3" placeholder="Décris ta construction ici..."></textarea>
         </div>
 
@@ -5060,18 +5069,18 @@ footer {
             <button class="btn-indice" onclick="toggleIndice('ind-lunette-4b')">💡 Indice</button>
             <button class="btn-correction2" onclick="toggleCorrection('cor-lunette-4b')">✅ Voir la correction</button>
           </p>
-          <div class="indice-box" id="ind-lunette-4b">Utilise la relation de conjugaison 1/O₂A' = 1/f'₂ + 1/O₂A₁ avec O₂A₁ = +69,0 cm (objet virtuel, donc positif) pour trouver O₂A', puis γ = O₂A'/O₂A₁.</div>
+          <div class="indice-box" id="ind-lunette-4b">Mesure sur ton schéma les distances O₂A₁ et O₂A', puis utilise γ = O₂A'/O₂A₁ en valeurs algébriques (O₂A₁ est négative, car A₁ est avant la lentille).</div>
           <div class="correction-box" id="cor-lunette-4b">
             <p style="margin:0 0 4px;font-size:0.88rem;font-weight:600;color:#7a3800;">Position de l'image A'B'</p>
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;margin-bottom:8px;">
-              1/O₂A' = 1/f'₂ + 1/O₂A₁ = 1/20,0 + 1/69,0 ≈ 0,0645<br>
-              O₂A' ≈ <strong style="color:var(--accent2);">15,5 cm</strong>
+              O₂A₁ = −3,0 cm sur le schéma, soit −30 cm en réalité<br>
+              O₂A' = +6,0 cm sur le schéma, soit <strong style="color:var(--accent2);">+60 cm</strong> en réalité
             </div>
             <p style="margin:0 0 4px;font-size:0.88rem;font-weight:600;color:#7a3800;">Grandissement</p>
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;">
-              γ = O₂A' / O₂A₁ = 15,5 / 69,0 ≈ <strong style="color:var(--accent2);">+0,225</strong>
+              γ = O₂A' / O₂A₁ = 60 / (−30) = <strong style="color:var(--accent2);">−2,0</strong>
             </div>
-            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">γ &gt; 0 : l'image A'B' est de <strong>même sens</strong> que A₁B₁ (mais plus petite, puisque |γ| &lt; 1).</div>
+            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">γ &lt; 0 : l'image A'B' est <strong>renversée</strong> par rapport à A₁B₁, et deux fois plus grande puisque |γ| = 2.</div>
           </div>
           <textarea rows="3" placeholder="Écris ta réponse ici..."></textarea>
         </div>
@@ -5089,9 +5098,9 @@ footer {
             </div>
             <p style="margin:0 0 4px;font-size:0.88rem;font-weight:600;color:#7a3800;">Taille de A'B'</p>
             <div style="background:#f9f9f9;border-radius:8px;padding:10px 14px;font-size:0.87rem;font-family:'DM Mono',monospace;">
-              A'B' = |γ| × A₁B₁ ≈ 0,225 × 7,0 mm ≈ <strong style="color:var(--accent2);">1,6 mm</strong>
+              A'B' = |γ| × A₁B₁ = 2,0 × 7,0 mm = <strong style="color:var(--accent2);">14 mm</strong>
             </div>
-            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">L'image finale projetée sur l'écran mesure environ 1,6 mm : une taille suffisante pour être observée sans danger, contrairement à une observation directe du Soleil.</div>
+            <div class="hl hl1" style="margin-top:8px;font-size:0.87rem;">L'image finale projetée sur l'écran mesure environ 14 mm : une taille suffisante pour être observée sans danger, contrairement à une observation directe du Soleil.</div>
           </div>
           <textarea rows="3" placeholder="Écris ta réponse ici..."></textarea>
         </div>
@@ -5418,7 +5427,7 @@ footer {
         </div>
       </a>
 
-      <a href="seq10-jeu.html" target="_blank" rel="noopener" style="text-decoration:none;">
+      <a href="sequence10-jeu.html" target="_blank" rel="noopener" style="text-decoration:none;">
         <div class="bilan-card" style="cursor:pointer;transition:box-shadow 0.2s;border-left:4px solid var(--auteur-autres);" onmouseover="this.style.boxShadow='0 4px 16px rgba(232,120,58,0.18)'" onmouseout="this.style.boxShadow=''">
           <h4 style="color:var(--auteur-autres);">🕹️ Jeu — Œil et vision</h4>
           <p style="font-size:0.82rem;color:var(--texte-léger);margin-top:4px;line-height:1.5;">Légender le modèle réduit de l'œil et construire l'image formée par une lentille convergente.</p>
@@ -5608,7 +5617,7 @@ const QCM_FEEDBACK = {
     }
   },
   'fb-orage-1': {
-    correct: "✓ Exact — sur quelques kilomètres, la lumière (c = 3,00 × 10⁸ m·s⁻¹) parcourt la distance en une fraction de microseconde : l'éclair semble instantané.",
+    correct: "✓ Exact — sur quelques kilomètres, la lumière (c = 3,00 × 10⁸ m·s⁻¹) parcourt la distance en quelques microsecondes (10 µs pour 3 km) : l'éclair semble instantané.",
     wrong: {
       a: "✗ Non — le son est beaucoup trop lent pour arriver en même temps que l'éclair sur ces distances.",
       c: "✗ Non — c'est justement le contraire que montre l'animation : le tonnerre est retardé par rapport à l'éclair."
@@ -6336,7 +6345,7 @@ function recommencerActivite(cardId) {
   function buildStars(){
     starField=[];
     const W=cv.width,H=cv.height;
-    for(let i=0;i<55;i++)
+    for(let i=0;i<0;i++) // pas d'étoiles sur fond clair
       starField.push({x:Math.random()*W, y:Math.random()*(H*0.58),
                       r:Math.random()*1.1+0.3, ph:Math.random()*Math.PI*2});
   }
@@ -6362,16 +6371,16 @@ function recommencerActivite(cardId) {
     const W=cv.width, H=cv.height;
     if(!W||!H){ requestAnimationFrame(draw); return; }
 
-    // --- Fond nuit ---
+    // --- Fond ciel clair ---
     const bg=ctx.createLinearGradient(0,0,0,H);
-    bg.addColorStop(0,'#08090e');
-    bg.addColorStop(0.6,'#101828');
-    bg.addColorStop(1,'#0a1208');
+    bg.addColorStop(0,'#d5e2ee');
+    bg.addColorStop(0.6,'#e9f1f8');
+    bg.addColorStop(1,'#f6f9f2');
     ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
 
     // --- Pulse blanc au flash ---
     if(bgPulse>0){
-      ctx.fillStyle=`rgba(255,255,220,${bgPulse})`;
+      ctx.fillStyle=`rgba(255,244,190,${bgPulse*0.8})`;
       ctx.fillRect(0,0,W,H);
       bgPulse=Math.max(0,bgPulse-0.055);
     }
@@ -6394,14 +6403,14 @@ function recommencerActivite(cardId) {
       ctx.save();
       ctx.shadowBlur=28; ctx.shadowColor=`rgba(255,240,160,${flashAlpha})`;
       // trait principal blanc
-      ctx.strokeStyle=`rgba(255,255,255,${flashAlpha})`;
+      ctx.strokeStyle=`rgba(240,160,0,${flashAlpha})`;
       ctx.lineWidth=3; ctx.lineCap='round'; ctx.lineJoin='round';
       ctx.beginPath();
       ctx.moveTo(nuageSegs[0].x1,nuageSegs[0].y1);
       nuageSegs.forEach(s=>ctx.lineTo(s.x2,s.y2));
       ctx.stroke();
       // halo jaune-orange
-      ctx.strokeStyle=`rgba(255,200,60,${flashAlpha*0.6})`;
+      ctx.strokeStyle=`rgba(255,205,70,${flashAlpha*0.45})`;
       ctx.lineWidth=8; ctx.stroke();
       ctx.restore();
       flashAlpha=Math.max(0,flashAlpha-0.05);
@@ -6422,7 +6431,7 @@ function recommencerActivite(cardId) {
       // dessin de l'onde : arc de cercle côté gauche (comme une onde qui s'étend)
       if(phase!=='done' || prog<1){
         ctx.save();
-        const waveColor='rgba(230,160,40,'; // orange chaud
+        const waveColor='rgba(200,90,0,'; // orange chaud
         // plusieurs arcs concentriques légèrement décalés
         for(let k=0;k<3;k++){
           const r=18+k*22;
@@ -6448,9 +6457,9 @@ function recommencerActivite(cardId) {
     const cx=nuageSegs.length ? nuageSegs[0].x1 : W*0.6;
     const cy=H*0.20;
     const g=ctx.createRadialGradient(cx,cy,8,cx,cy,90);
-    g.addColorStop(0,'rgba(70,80,110,0.95)');
-    g.addColorStop(0.6,'rgba(45,55,90,0.80)');
-    g.addColorStop(1,'rgba(20,25,50,0)');
+    g.addColorStop(0,'rgba(120,134,160,0.95)');
+    g.addColorStop(0.6,'rgba(150,163,186,0.80)');
+    g.addColorStop(1,'rgba(190,202,220,0)');
     ctx.fillStyle=g;
     [[-55,0,55],[0,-8,70],[55,6,52],[-18,16,42],[32,14,47]].forEach(([dx,dy,r])=>{
       ctx.beginPath(); ctx.arc(cx+dx,cy+dy,r,0,Math.PI*2); ctx.fill();
@@ -6466,7 +6475,7 @@ function recommencerActivite(cardId) {
     // Petit nuage décoratif gauche
     const cx2=W*0.18, cy2=H*0.28;
     const g2=ctx.createRadialGradient(cx2,cy2,3,cx2,cy2,40);
-    g2.addColorStop(0,'rgba(50,60,90,0.65)'); g2.addColorStop(1,'rgba(20,25,50,0)');
+    g2.addColorStop(0,'rgba(160,173,196,0.65)'); g2.addColorStop(1,'rgba(190,202,220,0)');
     ctx.fillStyle=g2;
     [[-15,0,25],[8,-4,30],[22,4,20]].forEach(([dx,dy,r])=>{
       ctx.beginPath(); ctx.arc(cx2+dx,cy2+dy,r,0,Math.PI*2); ctx.fill();
@@ -6477,44 +6486,44 @@ function recommencerActivite(cardId) {
   function drawGround(W,H){
     // Bande sol
     const g=ctx.createLinearGradient(0,H*0.84,0,H);
-    g.addColorStop(0,'#192616'); g.addColorStop(1,'#0d180a');
+    g.addColorStop(0,'#b9d3a6'); g.addColorStop(1,'#a5c491');
     ctx.fillStyle=g; ctx.fillRect(0,H*0.84,W,H*0.16);
 
     // --- Observateur (œil/bonhomme) à gauche ---
     const ox=W*0.10, oy=H*0.84;
     // Corps simple
-    ctx.fillStyle='#c8a060';
+    ctx.fillStyle='#8a5a2b';
     ctx.beginPath(); ctx.ellipse(ox,oy-28,5,10,0,0,Math.PI*2); ctx.fill(); // tronc
     ctx.beginPath(); ctx.arc(ox,oy-42,8,0,Math.PI*2); ctx.fill();          // tête
     // Bras pointant vers l'éclair
-    ctx.strokeStyle='#c8a060'; ctx.lineWidth=3; ctx.lineCap='round';
+    ctx.strokeStyle='#8a5a2b'; ctx.lineWidth=3; ctx.lineCap='round';
     ctx.beginPath(); ctx.moveTo(ox+4,oy-30); ctx.lineTo(ox+22,oy-20); ctx.stroke();
     // Jambes
     ctx.beginPath(); ctx.moveTo(ox,oy-18); ctx.lineTo(ox-6,oy); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(ox,oy-18); ctx.lineTo(ox+6,oy); ctx.stroke();
     // Label "Vous"
     ctx.font='bold 10px "Outfit",sans-serif';
-    ctx.fillStyle='rgba(220,200,130,0.8)'; ctx.textAlign='center';
-    ctx.fillText('👁 vous',ox,oy+12);
+    ctx.fillStyle='#1A2A3A'; ctx.textAlign='center';
+    ctx.fillText('👁 vous',ox,oy-56);
 
     // Flèche double indiquant la distance
     if(nuageSegs.length){
       const lx=nuageSegs[nuageSegs.length-1].x2;
-      const ay=H*0.92;
-      ctx.strokeStyle='rgba(200,180,100,0.5)'; ctx.lineWidth=1.5;
+      const ay=H*0.66;
+      ctx.strokeStyle='rgba(26,42,58,0.6)'; ctx.lineWidth=1.5;
       ctx.setLineDash([4,4]);
       ctx.beginPath(); ctx.moveTo(ox+12,ay); ctx.lineTo(lx-6,ay); ctx.stroke();
       ctx.setLineDash([]);
       // pointes
       [[ox+12,-1],[lx-6,1]].forEach(([x,dir])=>{
-        ctx.fillStyle='rgba(200,180,100,0.6)';
+        ctx.fillStyle='rgba(26,42,58,0.7)';
         ctx.beginPath();
         ctx.moveTo(x+dir*10,ay);
         ctx.lineTo(x,ay-4); ctx.lineTo(x,ay+4);
         ctx.closePath(); ctx.fill();
       });
       ctx.font='11px "DM Mono",monospace';
-      ctx.fillStyle='rgba(220,200,120,0.75)'; ctx.textAlign='center';
+      ctx.fillStyle='#1A2A3A'; ctx.textAlign='center';
       ctx.fillText(`d = ${(distM/1000).toFixed(1)} km`,(ox+lx)/2,ay-7);
     }
   }
@@ -6522,12 +6531,12 @@ function recommencerActivite(cardId) {
   function drawHUD(W,H){
     // ── Zone en bas : chrono + état ──
     const panelH=44, panelY=H-panelH;
-    ctx.fillStyle='rgba(0,0,0,0.45)';
+    ctx.fillStyle='rgba(255,255,255,0.92)';
     ctx.fillRect(0,panelY,W,panelH);
 
     if(phase==='idle'){
       ctx.font='bold 13px "Outfit",sans-serif';
-      ctx.fillStyle='rgba(245,200,60,0.9)';
+      ctx.fillStyle='#8a5a00';
       ctx.textAlign='center';
       ctx.fillText('⚡ Appuyez sur le bouton pour déclencher l\'éclair',W/2,panelY+27);
       return;
@@ -6542,11 +6551,11 @@ function recommencerActivite(cardId) {
 
     // Côté gauche : lumière
     ctx.font='bold 12px "DM Mono",monospace';
-    ctx.fillStyle='#f5c842'; ctx.textAlign='left';
+    ctx.fillStyle='#8a5a00'; ctx.textAlign='left';
     ctx.fillText('⚡ Lumière : instantané ✓', 16, panelY+18);
 
     // Côté droit : son
-    ctx.fillStyle= phase==='done' ? '#f0a040' : '#e07820';
+    ctx.fillStyle= phase==='done' ? '#b34700' : '#c85a00';
     ctx.textAlign='right';
     if(phase==='done'){
       ctx.fillText(`🔊 Tonnerre : ${tSon.toFixed(1)} s`, W-16, panelY+18);
@@ -6557,7 +6566,7 @@ function recommencerActivite(cardId) {
     // Barre de progression sonore (orange)
     const barX=16, barY=panelY+26, barW=W-32, barH=8;
     const prog=Math.min((phase==='done'?tSon:elapsed)/tSon,1);
-    ctx.fillStyle='rgba(255,255,255,0.07)'; ctx.fillRect(barX,barY,barW,barH);
+    ctx.fillStyle='rgba(26,42,58,0.10)'; ctx.fillRect(barX,barY,barW,barH);
     const og=ctx.createLinearGradient(barX,0,barX+barW,0);
     og.addColorStop(0,'#c85a00'); og.addColorStop(1,'#f5a020');
     ctx.fillStyle=og; ctx.fillRect(barX,barY,barW*prog,barH);
@@ -6567,7 +6576,7 @@ function recommencerActivite(cardId) {
     // Message final
     if(phase==='done'){
       ctx.font='bold 14px "Outfit",sans-serif';
-      ctx.fillStyle='rgba(255,220,100,0.97)';
+      ctx.fillStyle='#1A2A3A';
       ctx.textAlign='center';
       ctx.fillText(`💡 Δt = d / v_son = ${distM} / 343 = ${tSon.toFixed(1)} s`, W/2, panelY-10);
     }
@@ -7583,7 +7592,7 @@ window.P = (function() {
 
   /* ══════════════════════════════════════════
      OPTION A — Éventail spectral large + glow
-     Fond canvas sombre (canvas uniquement),
+     Fond clair,
      faisceaux épais, éventail amplifié ×2,5,
      labels λ colorés, sans surcharge formules.
   ══════════════════════════════════════════ */
@@ -7591,8 +7600,8 @@ window.P = (function() {
   const RAYS = [
     { nm:410, hex:'#9b30ff', rgb:[155,48,255],  label:'Violet' },
     { nm:450, hex:'#1a5fff', rgb:[26,95,255],   label:'Bleu'   },
-    { nm:520, hex:'#00d45a', rgb:[0,212,90],    label:'Vert'   },
-    { nm:575, hex:'#ffe000', rgb:[255,224,0],   label:'Jaune'  },
+    { nm:520, hex:'#00a846', rgb:[0,168,70],    label:'Vert'   },
+    { nm:575, hex:'#d9a800', rgb:[217,168,0],   label:'Jaune'  },
     { nm:610, hex:'#ff7000', rgb:[255,112,0],   label:'Orange' },
     { nm:660, hex:'#ff1a1a', rgb:[255,26,26],   label:'Rouge'  },
   ];
@@ -7606,7 +7615,7 @@ window.P = (function() {
   let mode     = 'poly';
   let monoIdx  = 2;
   let prismDeg = 60;
-  let incDeg   = 20;     // angle d'incidence i1 (degrés, max ~35° pour ce prisme)
+  let incDeg   = 50;     // angle d'incidence i1 (degrés)
   let matKey   = 'crown';
 
   // Coefficients de Cauchy : [A, B(nm²)] — n(λ) = A + B/λ²
@@ -7626,12 +7635,11 @@ window.P = (function() {
     const A_rad = (prismDeg / 2) * Math.PI / 180;
     const cx = W * 0.38, cy = H * 0.50;
     const halfH = H * 0.32;
-    const halfBase = halfH * Math.tan(A_rad);
-    return {
-      A: { x: cx,            y: cy - halfH },
-      B: { x: cx - halfBase, y: cy + halfH },
-      C: { x: cx + halfBase, y: cy + halfH },
-    };
+    const halfBase = 2 * halfH * Math.tan(A_rad);
+    // Prisme incliné de 20° pour que le faisceau émergent atteigne l'écran
+    const th = -20*Math.PI/180, c = Math.cos(th), s = Math.sin(th);
+    const rot = (dx, dy) => ({ x: cx + dx*c - dy*s, y: cy + dx*s + dy*c });
+    return { A: rot(0, -halfH), B: rot(-halfBase, halfH), C: rot(halfBase, halfH) };
   }
 
   function extNormal(p1, p2, hint) {
@@ -7657,8 +7665,8 @@ window.P = (function() {
     if (sinT2>1) return null;
     const cosT=Math.sqrt(1-sinT2), r=n1/n2;
     return {
-      x: r*d.x+(r*cosI-cosT)*(-n_hat.x),
-      y: r*d.y+(r*cosI-cosT)*(-n_hat.y),
+      x: r*d.x+(r*cosI-cosT)*n_hat.x,
+      y: r*d.y+(r*cosI-cosT)*n_hat.y,
     };
   }
 
@@ -7718,13 +7726,39 @@ window.P = (function() {
     return { ...res, dirOut };
   }
 
+  function dessinerReflexionTotale(W, H, scX) {
+    const {A,B,C} = getPrism(W,H);
+    const nAB = extNormal(A,B,{x:-1,y:0});
+    const e = {x:A.x+(B.x-A.x)*entryPos, y:A.y+(B.y-A.y)*entryPos};
+    const L = Math.hypot(B.x-A.x,B.y-A.y), a = incDeg*Math.PI/180;
+    const tg = {x:-(B.x-A.x)/L, y:-(B.y-A.y)/L};
+    const dI = {x:-nAB.x*Math.cos(a)+tg.x*Math.sin(a), y:-nAB.y*Math.cos(a)+tg.y*Math.sin(a)};
+    const nm = mode==='poly' ? 535 : RAYS[monoIdx].nm;
+    const dV = refract(dI, nAB, 1.0, nLambda(nm));
+    const col = mode==='poly' ? '#8a94a6' : RAYS[monoIdx].hex;
+    ctx.save();
+    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(e.x-dI.x*W*0.34, e.y-dI.y*W*0.34); ctx.lineTo(e.x, e.y); ctx.stroke();
+    const h = dV && hitSeg(e.x,e.y,dV.x,dV.y,A,C);
+    if (h) { ctx.beginPath(); ctx.moveTo(e.x,e.y); ctx.lineTo(h.x,h.y); ctx.stroke(); }
+    drawNormal(ctx, e.x, e.y, nAB.x, nAB.y);
+    ctx.font = "bold 13px 'Outfit',sans-serif"; ctx.fillStyle = '#C0392B'; ctx.textAlign = 'center';
+    const xt = (C.x + scX)/2;
+    ctx.fillText('Aucun rayon ne sort', xt, H*0.42);
+    ctx.font = "12px 'Outfit',sans-serif";
+    ctx.fillText('par cette face :', xt, H*0.42+17);
+    ctx.fillText('réflexion totale.', xt, H*0.42+33);
+    ctx.fillText('Augmente i₁.', xt, H*0.42+49);
+    ctx.restore();
+  }
+
   /* ── Dessin principal ── */
   /* ── Helpers dessin normales ── */
   const NL = 52; // longueur des normales en px
 
   function drawNormal(ctx, px, py, nx, ny) {
     ctx.save();
-    ctx.strokeStyle = 'rgba(200,215,255,0.60)';
+    ctx.strokeStyle = 'rgba(70,85,110,0.65)';
     ctx.lineWidth = 1; ctx.lineCap = 'round';
     ctx.setLineDash([5, 4]);
     ctx.beginPath();
@@ -7754,17 +7788,17 @@ window.P = (function() {
     const W = cv.width, H = cv.height;
     ctx.clearRect(0,0,W,H);
 
-    /* ── Fond dégradé sombre (canvas uniquement) ── */
+    /* ── Fond clair (canvas uniquement) ── */
     const bg = ctx.createLinearGradient(0,0,W,H);
-    bg.addColorStop(0,   '#12132a');
-    bg.addColorStop(0.5, '#1a1c35');
-    bg.addColorStop(1,   '#0e1020');
+    bg.addColorStop(0,   '#ffffff');
+    bg.addColorStop(0.5, '#fbfcfe');
+    bg.addColorStop(1,   '#f4f7fb');
     ctx.fillStyle = bg;
     ctx.fillRect(0,0,W,H);
 
     /* Légère grille de fond */
     ctx.save();
-    ctx.strokeStyle = 'rgba(255,255,255,0.035)';
+    ctx.strokeStyle = 'rgba(45,95,138,0.06)';
     ctx.lineWidth = 1;
     for (let x=0; x<W; x+=40){ ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke(); }
     for (let y=0; y<H; y+=40){ ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke(); }
@@ -7776,19 +7810,19 @@ window.P = (function() {
     /* ── ÉCRAN ── */
     ctx.save();
     // Fond écran blanc mat
-    ctx.fillStyle = 'rgba(240,242,255,0.12)';
+    ctx.fillStyle = 'rgba(90,107,122,0.10)';
     ctx.fillRect(scX, H*0.04, 8, H*0.92);
-    ctx.strokeStyle = 'rgba(200,205,255,0.70)';
+    ctx.strokeStyle = 'rgba(90,107,122,0.85)';
     ctx.lineWidth = 3; ctx.lineCap = 'round';
     ctx.beginPath(); ctx.moveTo(scX, H*0.04); ctx.lineTo(scX, H*0.96); ctx.stroke();
     // Hachures subtiles
     ctx.lineWidth = 1;
     for (let y=H*0.05; y<H*0.95; y+=8) {
-      ctx.strokeStyle = 'rgba(180,185,255,0.12)';
+      ctx.strokeStyle = 'rgba(90,107,122,0.25)';
       ctx.beginPath(); ctx.moveTo(scX,y); ctx.lineTo(scX+8,y+5); ctx.stroke();
     }
     ctx.font = "bold 11px 'Outfit',sans-serif";
-    ctx.fillStyle = 'rgba(200,205,255,0.55)';
+    ctx.fillStyle = '#5A6B7A';
     ctx.textAlign = 'left';
     ctx.fillText('Écran', scX+14, H*0.04+4);
     ctx.restore();
@@ -7803,8 +7837,8 @@ window.P = (function() {
     ctx.fillStyle = pg; ctx.fill();
     // Contour lumineux
     ctx.beginPath(); ctx.moveTo(A.x,A.y); ctx.lineTo(B.x,B.y); ctx.lineTo(C.x,C.y); ctx.closePath();
-    ctx.strokeStyle = 'rgba(160,200,255,0.70)'; ctx.lineWidth = 1.8;
-    ctx.shadowColor = 'rgba(160,200,255,0.5)'; ctx.shadowBlur = 8;
+    ctx.strokeStyle = 'rgba(45,95,138,0.75)'; ctx.lineWidth = 1.8;
+    ctx.shadowColor = 'rgba(45,95,138,0.15)'; ctx.shadowBlur = 8;
     ctx.stroke();
     ctx.shadowBlur = 0;
     // Reflet diagonal
@@ -7815,12 +7849,12 @@ window.P = (function() {
     // Label angle
     ctx.save();
     ctx.font = "italic 12px 'Crimson Pro',Georgia,serif";
-    ctx.fillStyle = 'rgba(180,210,255,0.70)';
+    ctx.fillStyle = '#2D5F8A';
     ctx.textAlign = 'center';
     ctx.fillText(`A = ${prismDeg}°`, A.x, A.y-13);
     const cx3=(A.x+B.x+C.x)/3, cy3=(A.y+B.y+C.y)/3+4;
     ctx.font = "11px 'Outfit',sans-serif";
-    ctx.fillStyle = 'rgba(160,200,255,0.45)';
+    ctx.fillStyle = '#5B8FB9';
     ctx.fillText('verre (n > 1)', cx3, cy3);
     ctx.restore();
 
@@ -7828,33 +7862,33 @@ window.P = (function() {
     const raysToTrace = mode==='poly' ? RAYS : [RAYS[monoIdx]];
     const impacts = [];
 
+    let nbSortis = 0;
     raysToTrace.forEach((r) => {
       const res = traceAmpOut(W, H, r.nm);
       if (!res) return;
+      nbSortis++;
       const {src, entry, exit, dirInc, dirIn, dirOut} = res;
 
       const tScr = (scX - exit.x) / (dirOut.x || 0.001);
       if (tScr < 0) return;
       const impY = exit.y + tScr * dirOut.y;
-      if (impY < -20 || impY > H+20) return;
-      impacts.push({y:impY, r, entry, exit, dirOut, dirInc, dirIn, res});
+      if (impY >= 0 && impY <= H) impacts.push({y:impY, r, entry, exit, dirOut, dirInc, dirIn, res});
 
       const [rr,gg,bb] = r.rgb;
       const col = `rgb(${rr},${gg},${bb})`;
 
-      // Point de sortie légèrement décalé pour rendre la cassure visible
-      const exitVis = { x: exit.x, y: exit.y + (impY - exit.y) * 0.12 };
+      const exitVis = { x: exit.x, y: exit.y };
 
       /* Rayon incident : 1.5px blanc (poly) ou coloré (mono) */
       ctx.save();
-      ctx.strokeStyle = mode==='poly' ? 'rgba(255,255,255,0.75)' : col;
+      ctx.strokeStyle = mode==='poly' ? '#8a94a6' : col;
       ctx.lineWidth = 1.5; ctx.lineCap = 'round';
       ctx.beginPath(); ctx.moveTo(src.x,src.y); ctx.lineTo(entry.x,entry.y); ctx.stroke();
       ctx.restore();
 
       /* Rayon interne : 1.5px légèrement atténué */
       ctx.save();
-      ctx.strokeStyle = mode==='poly' ? 'rgba(255,255,255,0.50)' : col;
+      ctx.strokeStyle = mode==='poly' ? '#8a94a6' : col;
       ctx.lineWidth = 1.5; ctx.lineCap = 'round';
       ctx.beginPath(); ctx.moveTo(entry.x,entry.y); ctx.lineTo(exitVis.x,exitVis.y); ctx.stroke();
       ctx.restore();
@@ -7872,6 +7906,9 @@ window.P = (function() {
       ctx.restore();
     });
 
+    /* ── Aucun rayon émergent : réflexion totale sur la seconde face ── */
+    if (nbSortis === 0) dessinerReflexionTotale(W, H, scX);
+
     /* ── NORMALES + ANGLES (rayon de référence) ── */
     const nmRef = mode==='poly' ? 535 : RAYS[monoIdx].nm;
     const colRef = mode==='poly' ? 'rgba(180,200,255,0.75)' : (() => { const c=RAYS[monoIdx]; return `rgba(${c.rgb[0]},${c.rgb[1]},${c.rgb[2]},0.85)`; })();
@@ -7880,7 +7917,7 @@ window.P = (function() {
       const {entry, exit, dirInc, dirIn, dirOut, nAB, nAC} = resRef;
       const tScrR = (scX - exit.x) / (dirOut.x || 0.001);
       const impYR = exit.y + tScrR * dirOut.y;
-      const exitVisR = { x: exit.x, y: exit.y + (impYR - exit.y) * 0.12 };
+      const exitVisR = { x: exit.x, y: exit.y };
       /* Normale face entrée (AB) */
       drawNormal(ctx, entry.x, entry.y, nAB.x, nAB.y);
 
@@ -7892,9 +7929,9 @@ window.P = (function() {
         ctx.save();
         ctx.beginPath();
         ctx.arc(pt.x, pt.y, 4, 0, 2*Math.PI);
-        ctx.fillStyle = 'rgba(255,255,200,0.90)';
+        ctx.fillStyle = '#2D5F8A';
         ctx.fill();
-        ctx.strokeStyle = 'rgba(255,255,200,0.50)';
+        ctx.strokeStyle = '#2D5F8A';
         ctx.lineWidth = 1;
         ctx.stroke();
         ctx.restore();
@@ -7908,18 +7945,18 @@ window.P = (function() {
       if (mode==='poly') {
         const pulse = 0.80 + 0.20*Math.sin(phase*0.06);
         const sg = ctx.createRadialGradient(sx,sy,0,sx,sy,18);
-        sg.addColorStop(0,`rgba(255,255,255,${0.95*pulse})`);
-        sg.addColorStop(0.5,`rgba(220,235,255,${0.40*pulse})`);
-        sg.addColorStop(1,'rgba(200,220,255,0)');
+        sg.addColorStop(0,`rgba(255,205,70,${0.95*pulse})`);
+        sg.addColorStop(0.5,`rgba(255,225,140,${0.45*pulse})`);
+        sg.addColorStop(1,'rgba(255,235,170,0)');
         ctx.beginPath(); ctx.arc(sx,sy,18,0,2*Math.PI);
         ctx.fillStyle=sg; ctx.fill();
         ctx.save();
         ctx.font="bold 12px 'Outfit',sans-serif";
-        ctx.fillStyle='rgba(255,255,255,0.90)';
+        ctx.fillStyle='#1A2A3A';
         ctx.textAlign='right';
         ctx.fillText('Lumière blanche', sx-10, sy-22);
         ctx.font="10px 'Outfit',sans-serif";
-        ctx.fillStyle='rgba(200,200,180,0.55)';
+        ctx.fillStyle='#5A6B7A';
         ctx.fillText('(polychromatique)', sx-10, sy-8);
         ctx.restore();
       } else {
@@ -7937,7 +7974,7 @@ window.P = (function() {
         ctx.textAlign='right';
         ctx.fillText(`λ = ${col.nm} nm`, sx-10, sy-18);
         ctx.font="10px 'Outfit',sans-serif";
-        ctx.fillStyle='rgba(200,200,200,0.60)';
+        ctx.fillStyle='#5A6B7A';
         ctx.fillText(`(${col.label})`, sx-10, sy-4);
         ctx.restore();
       }
@@ -7948,12 +7985,9 @@ window.P = (function() {
       const ys = impacts.map(i=>i.y).sort((a,b)=>a-b);
       // Bande spectre pleine, nette, sans shadowBlur
       const sg = ctx.createLinearGradient(scX, ys[0], scX, ys[ys.length-1]);
-      sg.addColorStop(0,   'rgba(155,48,255,0.95)');
-      sg.addColorStop(0.18,'rgba(26,95,255,0.95)');
-      sg.addColorStop(0.38,'rgba(0,212,90,0.95)');
-      sg.addColorStop(0.56,'rgba(255,224,0,0.95)');
-      sg.addColorStop(0.76,'rgba(255,112,0,0.95)');
-      sg.addColorStop(1,   'rgba(255,26,26,0.95)');
+      // chaque couleur est placée là où son rayon touche l'écran
+      const y0 = ys[0], dy = (ys[ys.length-1]-y0) || 1;
+      impacts.forEach(({y, r}) => sg.addColorStop(Math.max(0, Math.min(1, (y-y0)/dy)), r.hex));
       ctx.fillStyle = sg;
       ctx.fillRect(scX-5, ys[0], 7, ys[ys.length-1]-ys[0]);
     }
@@ -7975,10 +8009,10 @@ window.P = (function() {
     ctx.font = "11px 'Outfit',sans-serif";
     ctx.textAlign = 'left';
     if (trackingActive) {
-      ctx.fillStyle = 'rgba(255,220,100,0.75)';
+      ctx.fillStyle = '#C0392B';
       ctx.fillText('🔴 Cliquer pour arrêter · déplacer la souris pour changer i₁', 10, 18);
     } else {
-      ctx.fillStyle = 'rgba(180,200,255,0.50)';
+      ctx.fillStyle = '#5A6B7A';
       ctx.fillText('🖱 Cliquer à gauche du prisme pour déplacer la source lumineuse', 10, 18);
     }
     ctx.restore();
@@ -7990,7 +8024,7 @@ window.P = (function() {
       const _entry = { x: _A.x+(_B.x-_A.x)*entryPos, y: _A.y+(_B.y-_A.y)*entryPos };
       // Trait pointillé fin entre la souris et le point d'entrée
       ctx.save();
-      ctx.strokeStyle = 'rgba(255,255,255,0.25)';
+      ctx.strokeStyle = 'rgba(70,85,110,0.45)';
       ctx.lineWidth = 1; ctx.lineCap = 'round';
       ctx.setLineDash([6, 5]);
       ctx.beginPath(); ctx.moveTo(mouseX, mouseY); ctx.lineTo(_entry.x, _entry.y);
@@ -7998,14 +8032,14 @@ window.P = (function() {
       ctx.restore();
       // Petit cercle lumineux à la position souris
       const sg = ctx.createRadialGradient(mouseX, mouseY, 0, mouseX, mouseY, 12);
-      sg.addColorStop(0, 'rgba(255,255,230,0.90)');
-      sg.addColorStop(1, 'rgba(255,255,200,0)');
+      sg.addColorStop(0, 'rgba(255,190,40,0.95)');
+      sg.addColorStop(1, 'rgba(255,220,120,0)');
       ctx.beginPath(); ctx.arc(mouseX, mouseY, 12, 0, 2*Math.PI);
       ctx.fillStyle = sg; ctx.fill();
       // Label "source"
       ctx.save();
       ctx.font = "10px 'Outfit',sans-serif";
-      ctx.fillStyle = 'rgba(255,255,200,0.75)';
+      ctx.fillStyle = '#1A2A3A';
       ctx.textAlign = mouseX > W*0.3 ? 'right' : 'left';
       const lx = mouseX > W*0.3 ? mouseX - 15 : mouseX + 15;
       ctx.fillText('source', lx, mouseY - 10);
@@ -8017,10 +8051,10 @@ window.P = (function() {
     ctx.font="italic 10.5px 'Crimson Pro',Georgia,serif";
     ctx.textAlign='center';
     if (mode==='poly') {
-      ctx.fillStyle='rgba(200,210,255,0.45)';
+      ctx.fillStyle='#5A6B7A';
       ctx.fillText('Violet → plus dévié · Rouge → moins dévié · car n(λ) diminue quand λ augmente', W/2, H-10);
     } else {
-      ctx.fillStyle='rgba(200,210,255,0.38)';
+      ctx.fillStyle='#5A6B7A';
       ctx.fillText('Lumière monochromatique : déviation sans dispersion', W/2, H-10);
     }
     ctx.restore();
@@ -8106,11 +8140,12 @@ window.P = (function() {
     const nAB = extNormal(A, B, {x:-1,y:0});
     const entry = { x: A.x+(B.x-A.x)*entryPos, y: A.y+(B.y-A.y)*entryPos };
 
-    // Mapper la position Y de la souris → angle i1 (0° en bas du canvas, 35° en haut)
-    // Zone active : toute la hauteur du canvas
-    const tY = 1 - Math.max(0, Math.min(1, my / H));  // 0 en bas, 1 en haut
-    let ang = tY * 35;  // 0° à 35°
-    ang = Math.max(0, Math.min(35, ang));
+    // Angle réel entre le rayon (souris → point d'entrée) et la normale à la face d'entrée
+    const L = Math.hypot(B.x-A.x, B.y-A.y);
+    const tg = {x:-(B.x-A.x)/L, y:-(B.y-A.y)/L};
+    const vx = entry.x-mx, vy = entry.y-my;
+    let ang = Math.atan2(vx*tg.x+vy*tg.y, -(vx*nAB.x+vy*nAB.y)) * 180/Math.PI;
+    ang = Math.max(0, Math.min(80, ang));
 
     incDeg = ang;
     // Mettre à jour le slider et le label

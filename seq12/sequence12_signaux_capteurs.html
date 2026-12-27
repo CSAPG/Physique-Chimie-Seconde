@@ -616,12 +616,17 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
 
   <div class="cap-panel" id="capPanel">
     <ul>
-      <li>Mesurer une tension et une intensité à l'aide d'un voltmètre et d'un ampèremètre. Schématiser un circuit électrique simple.</li>
-      <li>Utiliser les lois des circuits électriques (loi des mailles, loi des nœuds).</li>
-      <li>Tracer et exploiter la caractéristique tension-intensité d'un dipôle.</li>
-      <li>Identifier le comportement d'un conducteur ohmique et vérifier la loi d'Ohm : U = R × I.</li>
-      <li>Citer les limites de fonctionnement d'un dipôle. Lire les valeurs maximales sur une caractéristique.</li>
-      <li>Identifier qu'un capteur résistif convertit une grandeur physique (température, éclairement…) en une variation de résistance électrique.</li>
+      <li>Exploiter la loi des mailles et la loi des nœuds dans un circuit électrique comportant au plus deux mailles.</li>
+      <li>Mesurer une tension et une intensité.</li>
+      <li>Exploiter la caractéristique d'un dipôle électrique : point de fonctionnement, modélisation par une relation U = f(I) ou I = g(U).</li>
+      <li>Utiliser la loi d'Ohm.</li>
+      <li>Représenter et exploiter la caractéristique d'un dipôle.</li>
+      <li>Citer des exemples de capteurs présents dans les objets de la vie quotidienne.</li>
+      <li>Mesurer une grandeur physique à l'aide d'un capteur électrique résistif.</li>
+      <li>Produire et utiliser une courbe d'étalonnage reliant la résistance d'un système avec une grandeur d'intérêt (température, pression, intensité lumineuse, etc.).</li>
+      <li>Utiliser un dispositif avec microcontrôleur et capteur.</li>
+      <li>Capacités numériques : représenter un nuage de points associé à la caractéristique d'un dipôle et modéliser la caractéristique de ce dipôle à l'aide d'un langage de programmation.</li>
+      <li>Capacité mathématique : identifier une situation de proportionnalité.</li>
     </ul>
   </div>
 </div>
@@ -1492,7 +1497,7 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
       </div>
       <div style="display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:12px;font-family:'Nunito',sans-serif;font-size:0.88rem;">
         <span style="color:#5A6B7A;font-weight:700;">🌑 Obscurité</span>
-        <input type="range" id="sl-lux" min="0" max="1000" value="200" step="20"
+        <input type="range" id="sl-lux" min="10" max="1000" value="200" step="10"
           style="width:160px;accent-color:#E8783A;">
         <span style="color:#E8783A;font-weight:700;">☀️ Forte lumière</span>
       </div>
@@ -1760,7 +1765,7 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
         <p style="margin:0;font-size:.92rem;font-weight:700;color:var(--bleu);">● Comment modéliser le fonctionnement d'une partie de l'éclairage d'une voiture ?</p>
       </div>
       <div style="flex:0 1 280px;min-width:200px;">
-        <img src="p309-1.png" alt="Illustration d'une voiture rouge dont le phare avant émet un faisceau lumineux jaune ; en haut à droite, pictogramme de tableau de bord représentant des feux de croisement allumés." style="border-radius:10px;">
+        <img src="p309-1.png" alt="Illustration d'une voiture rouge dont le phare avant émet un faisceau lumineux jaune ; en haut à droite, pictogramme de tableau de bord représentant des feux de croisement allumés." style="border-radius:10px;max-width:100%;height:auto;">
       </div>
     </div>
 
@@ -1952,8 +1957,8 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
         <p style="margin:0 0 6px;font-size:.92rem;">Une lampe frontale possède plusieurs modes d'éclairage : un mode « économique » et un mode « forte puissance ».</p>
         <p style="margin:0;font-size:.92rem;font-weight:700;color:var(--bleu);">● Comment expliquer le fonctionnement d'une lampe frontale ?</p>
       </div>
-      <div style="flex:0 1 240px;min-width:180px;">
-        <img src="p310-1.png" alt="Photographie d'une lampe frontale rouge et noire, avec réflecteur, DEL et bandeau élastique de fixation sur la tête." style="border-radius:10px;">
+      <div style="flex:0 1 200px;min-width:100px;">
+        <img src="p310-1.png" alt="Photographie d'une lampe frontale rouge et noire, avec réflecteur, DEL et bandeau élastique de fixation sur la tête." style="border-radius:10px;max-width:100%;height:auto;">
       </div>
     </div>
 
@@ -2024,10 +2029,10 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
 
       <div class="q-item">
         <div class="q-item-top">
-          <p>d. Dans le montage réel, si K<sub>1</sub> est fermé, les tensions U<sub>G</sub>, U<sub>DEL</sub> et U<sub>R2</sub>, ainsi que l'intensité I<sub>1</sub> du courant, varient très peu, quel que soit l'état (ouvert ou fermé) de K<sub>2</sub>. Sachant que U<sub>R2</sub> = R<sub>2</sub> × I<sub>2</sub> d'après la loi d'Ohm, indiquer l'évolution de l'intensité I<sub>2</sub> du courant lorsque l'interrupteur K<sub>2</sub> est fermé.</p>
+          <p>d. Dans le montage réel, si K<sub>1</sub> est fermé, les tensions U<sub>G</sub>, U<sub>DEL</sub> et U<sub>R1</sub>, ainsi que l'intensité I<sub>1</sub> du courant, varient très peu, quel que soit l'état (ouvert ou fermé) de K<sub>2</sub>. Sachant que U<sub>R2</sub> = R<sub>2</sub> × I<sub>2</sub> d'après la loi d'Ohm, indiquer l'évolution de l'intensité I<sub>2</sub> du courant lorsque l'interrupteur K<sub>2</sub> est fermé.</p>
           <button class="btn-indice" onclick="toggleIndice(this,'ind-act3-1d')">💡 Indice</button>
         </div>
-        <div class="indice-box" id="ind-act3-1d">Quand K2 est ouvert, aucun courant ne peut circuler dans sa branche : que vaut I2 dans ce cas ? Quand K2 se ferme, U_R2 retrouve presque la même valeur qu'avant : que peux-tu en déduire pour I2 = U_R2 / R2 ?</div>
+        <div class="indice-box" id="ind-act3-1d">Quand K2 est ouvert, aucun courant ne peut circuler dans sa branche : que vaut I2 dans ce cas ? Quand K2 se ferme, R2 est branchée en dérivation avec R1, donc U_R2 = U_R1 n'est plus nulle : que peux-tu en déduire pour I2 = U_R2 / R2 ?</div>
         <textarea class="exo-input block" placeholder="Écris ta réponse ici..."></textarea>
       </div>
 
@@ -2110,8 +2115,8 @@ table.data tr:nth-child(even) td{background:#f9f8f4;}
         <div class="correction-dark">
           <p style="margin:0 0 10px;"><strong>1.a.</strong> Le schéma reproduit est identique au DOCUMENT, mais K2 est redessiné fermé (trait plein) ; une flèche I2 est ajoutée sur ce fil, orientée dans le sens de circulation du courant (du + vers le − à l'extérieur du générateur).</p>
           <p style="margin:0 0 10px;"><strong>1.b.</strong> Chaque flèche tension (U_K2, U_DEL, U_R1, U_R2) est orientée dans le sens opposé au courant qui traverse le récepteur correspondant, conformément à la DONNÉE 1 — y compris U_K2, même si K2 fermé se comporte comme un simple fil (tension quasi nulle).</p>
-          <p style="margin:0 0 10px;"><strong>1.c.</strong> Les deux nœuds sont les points où les branches contenant R1 d'une part, et K2 associé à R2 d'autre part, se séparent puis se rejoignent. Au nœud de séparation : <strong>I1 = I(R1) + I2</strong> (l'intensité qui arrive se partage entre la branche de R1 et celle de K2-R2).</p>
-          <p style="margin:0 0 10px;"><strong>1.d.</strong> Tant que K2 est ouvert, aucun courant ne peut circuler dans sa branche : I2 = 0 A. Dès que K2 se ferme, un courant non nul apparaît dans cette branche. Comme U_R2 = R2 × I2 et que U_R2 reprend une valeur proche de celle mesurée à vide, I2 passe donc de 0 A à une valeur non nulle et quasi stable, égale à U_R2 / R2.</p>
+          <p style="margin:0 0 10px;"><strong>1.c.</strong> Les deux nœuds sont les points où les branches contenant R1 d'une part, et K2 associé à R2 d'autre part, se séparent puis se rejoignent. Au nœud de séparation : <strong>I = I1 + I2</strong> (I arrive au nœud et se partage entre la branche de R1, parcourue par I1, et celle de K2-R2, parcourue par I2).</p>
+          <p style="margin:0 0 10px;"><strong>1.d.</strong> Tant que K2 est ouvert, aucun courant ne peut circuler dans sa branche : I2 = 0 A, donc U_R2 = R2 × I2 = 0 V. Dès que K2 se ferme, un courant traverse cette branche : U_R2 n'est plus nulle, et I2 passe de 0 A à la valeur U_R2 / R2.</p>
           <p style="margin:0 0 10px;"><strong>2.a.</strong> Maille passant par R1 : U_G = U_DEL + U_R1. Maille passant par K2 et R2 : U_G = U_DEL + U_K2 + U_R2. Comme K2 fermé se comporte comme un fil (U_K2 ≈ 0 V), cette deuxième relation devient U_G = U_DEL + U_R2. Les deux mailles contenant le même générateur (U_G) et la même DEL (U_DEL), on obtient par comparaison : <strong>U_R1 = U_R2</strong>.</p>
           <p style="margin:0 0 10px;"><strong>3.</strong> Lorsque K1 et K2 sont fermés, un nouveau chemin (K2 + R2) s'ajoute en dérivation de R1 : l'intensité totale I traversant la DEL augmente donc par rapport au mode économique (K2 ouvert). Comme U_DEL reste à peu près constante, la puissance électrique reçue P = U_DEL × I augmente également : la DEL brille donc plus fort.</p>
           <p style="margin:0;"><strong>QCM :</strong> 1. Au moins trois dipôles — 2. Les intensités des courants qui arrivent et repartent d'un nœud — 3. Passe de 0 A à une valeur non nulle — 4. La somme des tensions aux bornes des récepteurs est égale à la tension aux bornes du générateur.</p>
@@ -3267,9 +3272,9 @@ plt.show()                      # Affiche la figure
   <h3 style="color:var(--accent2);margin:0 0 10px;">Exercice 3 — Tension aux bornes d'un fil de connexion</h3>
  <div class="exo-side-layout"> 
     <div class="exo-side-text">
-     <p>La résistance d'un fil électrique se calcule avec la formule R = ρ × L ÷ S, avec L la longueur du fil en m, S sa section en m² et ρ la résistivité du métal (cuivre utilisé) en Ω·m⁻¹.</p>
+     <p>La résistance d'un fil électrique se calcule avec la formule R = ρ × L ÷ S, avec L la longueur du fil en m, S sa section en m² et ρ la résistivité du métal (cuivre utilisé) en Ω·m.</p>
       <div class="info" style="margin-bottom:16px;">
-     💡 <strong>Données :</strong> résistivité du cuivre ρ<sub>cuivre</sub> = 1,7 × 10⁻⁸ Ω·m⁻¹ ; 1 mm² = 1 × 10⁻⁶ m².
+     💡 <strong>Données :</strong> résistivité du cuivre ρ<sub>cuivre</sub> = 1,7 × 10⁻⁸ Ω·m ; 1 mm² = 1 × 10⁻⁶ m².
      </div>
     </div>
     <div class="exo-side-img">
@@ -3361,10 +3366,10 @@ plt.show()                      # Affiche la figure
   <textarea class="exo-input block" rows="3" id="ex48-schema" placeholder="Le circuit est composé d'un générateur relié en série à... Les résistances R1 et R2 sont placées l'une après l'autre sur la même boucle, parcourues par le même courant I..."></textarea>
 
   <p style="margin-top:16px;"><strong>b.</strong> Décris comment placer, sur ce schéma, les flèches tension U<sub>1</sub> = R<sub>1</sub> × <em>I</em> et U<sub>2</sub> = R<sub>2</sub> × <em>I</em> aux bornes des résistances R<sub>1</sub> et R<sub>2</sub> (position, sens de la flèche par rapport au sens du courant).</p>
-  <textarea class="exo-input block" rows="3" id="ex48-flechesU1U2" placeholder="La flèche U1 est tracée aux bornes de R1, orientée de... vers..., dans le sens conventionnel (de la borne + vers la borne -). De même pour U2 aux bornes de R2..."></textarea>
+  <textarea class="exo-input block" rows="3" id="ex48-flechesU1U2" placeholder="La flèche U1 est tracée aux bornes de R1, orientée de... vers..., en sens opposé au courant (de la borne - vers la borne +). De même pour U2 aux bornes de R2..."></textarea>
 
   <p style="margin-top:16px;"><strong>c.</strong> Décris comment placer sur le schéma la flèche tension U définie par U = U<sub>1</sub> + U<sub>2</sub>.</p>
-  <textarea class="exo-input block" rows="3" id="ex48-flecheU" placeholder="La flèche U est tracée entre la borne de départ de R1 et la borne d'arrivée de R2, c'est-à-dire aux bornes de l'ensemble des deux résistances en série, dans le même sens que U1 et U2..."></textarea>
+  <textarea class="exo-input block" rows="3" id="ex48-flecheU" placeholder="La flèche U est tracée entre la borne de sortie de R2 et la borne d'entrée de R1, c'est-à-dire aux bornes de l'ensemble des deux résistances en série, dans le même sens que U1 et U2..."></textarea>
 
   <p style="margin-top:16px;"><strong>d.</strong> Déterminer l'expression de la tension U en fonction de R<sub>1</sub>, R<sub>2</sub> et <em>I</em>.</p>
   <input type="text" class="exo-input line" id="ex48calc1" data-answers="U=(R1+R2)×I|U=(R1+R2)*I|U = (R1 + R2) × I|U = (R1+R2) × I|U=U1+U2=(R1+R2)×I|U=R1×I+R2×I|U = R1×I + R2×I" placeholder="U = … × …" style="max-width:320px;">
@@ -3385,8 +3390,8 @@ plt.show()                      # Affiche la figure
 
   <div class="correction-dark">
     <p><strong>a.</strong> Le circuit comporte un générateur, parcouru par un fil qui rejoint la résistance R<sub>1</sub>, elle-même reliée par un fil à la résistance R<sub>2</sub>, qui referme la boucle vers le générateur. R<sub>1</sub> et R<sub>2</sub> se succèdent donc l'une après l'autre sur une unique boucle (montage en série) : elles sont traversées par le même courant d'intensité I.</p>
-    <p><strong>b.</strong> La flèche U<sub>1</sub> est tracée aux bornes de R<sub>1</sub>, pointant vers la borne par laquelle le courant sort de R<sub>1</sub> (convention récepteur : la flèche tension est orientée en sens inverse du courant). La flèche U<sub>2</sub> est tracée de la même façon aux bornes de R<sub>2</sub>.</p>
-    <p><strong>c.</strong> La flèche U part de la borne d'entrée de R<sub>1</sub> (là où U<sub>1</sub> commence) et arrive à la borne de sortie de R<sub>2</sub> (là où U<sub>2</sub> se termine) : elle englobe donc les deux résistances, dans le même sens que U<sub>1</sub> et U<sub>2</sub>.</p>
+    <p><strong>b.</strong> La flèche U<sub>1</sub> est tracée aux bornes de R<sub>1</sub>, pointant vers la borne par laquelle le courant entre dans R<sub>1</sub> (convention récepteur : la flèche tension est orientée en sens inverse du courant). La flèche U<sub>2</sub> est tracée de la même façon aux bornes de R<sub>2</sub>.</p>
+    <p><strong>c.</strong> La flèche U part de la borne de sortie de R<sub>2</sub> (là où U<sub>2</sub> commence) et arrive à la borne d'entrée de R<sub>1</sub> (là où U<sub>1</sub> se termine) : elle englobe donc les deux résistances, dans le même sens que U<sub>1</sub> et U<sub>2</sub>.</p>
     <p><strong>d.</strong> D'après la loi des mailles : U = U<sub>1</sub> + U<sub>2</sub>, avec U<sub>1</sub> = R<sub>1</sub> × I et U<sub>2</sub> = R<sub>2</sub> × I, donc :</p>
     <p style="text-align:center;">U = R<sub>1</sub> × I + R<sub>2</sub> × I = <strong>(R<sub>1</sub> + R<sub>2</sub>) × I</strong></p>
     <p><strong>e.</strong> Par définition, R<sub>eq</sub> = U ÷ I. En remplaçant U par l'expression précédente :</p>
@@ -3635,9 +3640,9 @@ print('U=..................') # Affiche l'équation du modèle
     <div class="dropdown-qcm">
       <div class="qcm-choose-label">Choisis ta réponse :</div>
       <div class="qcm-opts">
-        <button class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-ex49-2','✓ b ≈ 0,0045 V est très petit devant les valeurs de U (jusqu\\'à 6 V) : la droite passe quasiment par l\\'origine. U et I sont donc proportionnels.')">b est négligeable : U et I sont proportionnels</button>
-        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-2','✗ Au contraire, b ≈ 0,0045 V est très faible comparé aux valeurs de U mesurées : ce n\\'est pas significatif, la relation est bien proportionnelle.')">b est significatif : U et I ne sont pas proportionnels</button>
-        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-2','✗ Le signe de b n\\'est pas la question ici : c\\'est sa valeur absolue, très faible devant U, qui permet de conclure à la proportionnalité.')">Impossible de conclure sans connaître le signe de b</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-ex49-2','✓ b ≈ 0,0045 V est très petit devant les valeurs de U (jusqu\'à 6 V) : la droite passe quasiment par l\'origine. U et I sont donc proportionnels.')">b est négligeable : U et I sont proportionnels</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-2','✗ Au contraire, b ≈ 0,0045 V est très faible comparé aux valeurs de U mesurées : ce n\'est pas significatif, la relation est bien proportionnelle.')">b est significatif : U et I ne sont pas proportionnels</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-2','✗ Le signe de b n\'est pas la question ici : c\'est sa valeur absolue, très faible devant U, qui permet de conclure à la proportionnalité.')">Impossible de conclure sans connaître le signe de b</button>
       </div>
       <div class="dq-feedback" id="fb-ex49-2"></div>
     </div>
@@ -3654,9 +3659,9 @@ print('U=..................') # Affiche l'équation du modèle
     <div class="dropdown-qcm">
       <div class="qcm-choose-label">Choisis ta réponse :</div>
       <div class="qcm-opts">
-        <button class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-ex49-4','✓ Une caractéristique U=f(I) linéaire passant par l\\'origine est la signature d\\'un conducteur ohmique : la grandeur qui le caractérise est sa résistance R (loi d\\'Ohm : U = R × I).')">C'est un conducteur ohmique — il est caractérisé par sa résistance R</button>
-        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-4','✗ Une diode a une caractéristique non linéaire qui ne passe pas par l\\'origine sous cette forme : ce n\\'est pas le cas ici.')">C'est une diode — elle est caractérisée par sa tension de seuil</button>
-        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-4','✗ La caractéristique d\\'un générateur idéal serait une droite horizontale (U constante, indépendante de I) : ce n\\'est pas ce que montre le graphique.')">C'est un générateur idéal — il est caractérisé par sa f.é.m.</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-ex49-4','✓ Une caractéristique U=f(I) linéaire passant par l\'origine est la signature d\'un conducteur ohmique : la grandeur qui le caractérise est sa résistance R (loi d\'Ohm : U = R × I).')">C'est un conducteur ohmique — il est caractérisé par sa résistance R</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-4','✗ Une diode a une caractéristique non linéaire qui ne passe pas par l\'origine sous cette forme : ce n\'est pas le cas ici.')">C'est une diode — elle est caractérisée par sa tension de seuil</button>
+        <button class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-ex49-4','✗ La caractéristique d\'un générateur idéal serait une droite horizontale (U constante, indépendante de I) : ce n\'est pas ce que montre le graphique.')">C'est un générateur idéal — il est caractérisé par sa f.é.m.</button>
       </div>
       <div class="dq-feedback" id="fb-ex49-4"></div>
     </div>
@@ -3757,7 +3762,7 @@ plt.show()                      # Affiche la figure
       <p><strong>1.</strong> L'un des micros de la guitare électrique est modélisé par un générateur idéal de tension U<sub>PN</sub> = 100 mV. Les bornes P et N de ce générateur sont connectées aux bornes B et A d'un potentiomètre rotatif de réglage de volume. En utilisant les DOC.2 et 3, décris précisément le schéma électrique du montage en faisant apparaître les résistances R<sub>CA</sub> et R<sub>BC</sub>, puis précise le sens du courant d'intensité I qui circule dans le circuit ainsi que l'orientation des tensions U<sub>CA</sub>, U<sub>BC</sub> et U<sub>PN</sub>.</p>
       <button class="btn-indice" onclick="toggleIndice(this,'ind-ex52-1')">💡 Indice</button>
     </div>
-    <div class="indice-box" id="ind-ex52-1">Le générateur (le micro, U<sub>PN</sub>) est relié aux bornes B et A du potentiomètre : R<sub>BC</sub> se trouve donc entre B et C, et R<sub>CA</sub> entre C et A, les deux résistances étant en série et formant une seule boucle avec le générateur. Le courant I sort de la borne P (+) du générateur, traverse R<sub>BC</sub> puis R<sub>CA</sub>, et revient à la borne N (−). Chaque flèche tension (U<sub>PN</sub>, U<sub>BC</sub>, U<sub>CA</sub>) est orientée de la borne + vers la borne − de l'élément correspondant.</div>
+    <div class="indice-box" id="ind-ex52-1">Le générateur (le micro, U<sub>PN</sub>) est relié aux bornes B et A du potentiomètre : R<sub>BC</sub> se trouve donc entre B et C, et R<sub>CA</sub> entre C et A, les deux résistances étant en série et formant une seule boucle avec le générateur. Le courant I sort de la borne P (+) du générateur, traverse R<sub>BC</sub> puis R<sub>CA</sub>, et revient à la borne N (−). Chaque flèche tension (U<sub>PN</sub>, U<sub>BC</sub>, U<sub>CA</sub>) est orientée de la borne − vers la borne + de l'élément correspondant : pour les résistances, elle est en sens opposé au courant.</div>
     <textarea class="exo-input block" rows="4" id="ex52-schema" placeholder="Décris ici le schéma : disposition du générateur (micro) et du potentiomètre, position de R_BC et R_CA, sens du courant I, orientation des flèches tension U_PN, U_BC, U_CA..."></textarea>
   </div>
 
@@ -3808,7 +3813,7 @@ plt.show()                      # Affiche la figure
   </div>
 
   <div class="correction-dark">
-    <p><strong>1.</strong> Le générateur (micro, U<sub>PN</sub>) est relié aux bornes B et A du potentiomètre : R<sub>BC</sub> se situe donc entre B et C, R<sub>CA</sub> entre C et A, les deux résistances étant en série sur une même boucle avec le générateur. Le courant I sort de la borne P (+), traverse R<sub>BC</sub> puis R<sub>CA</sub>, et revient à la borne N (−). Les flèches U<sub>PN</sub>, U<sub>BC</sub> et U<sub>CA</sub> sont chacune orientées de la borne + vers la borne − de l'élément qu'elles décrivent (convention récepteur), dans le même sens tout au long de la boucle.</p>
+    <p><strong>1.</strong> Le générateur (micro, U<sub>PN</sub>) est relié aux bornes B et A du potentiomètre : R<sub>BC</sub> se situe donc entre B et C, R<sub>CA</sub> entre C et A, les deux résistances étant en série sur une même boucle avec le générateur. Le courant I sort de la borne P (+), traverse R<sub>BC</sub> puis R<sub>CA</sub>, et revient à la borne N (−). Les flèches U<sub>PN</sub>, U<sub>BC</sub> et U<sub>CA</sub> sont chacune orientées de la borne − vers la borne + de l'élément qu'elles décrivent : U<sub>BC</sub> et U<sub>CA</sub> sont en sens opposé au courant I (récepteurs), U<sub>PN</sub> est dans le même sens que I (générateur).</p>
 
     <p><strong>2.</strong> D'après la loi des mailles : U<sub>PN</sub> = U<sub>BC</sub> + U<sub>CA</sub>. Avec U<sub>BC</sub> = R<sub>BC</sub> × I et U<sub>CA</sub> = R<sub>CA</sub> × I (loi d'Ohm) :</p>
     <p style="text-align:center;">U<sub>PN</sub> = R<sub>BC</sub> × I + R<sub>CA</sub> × I = (R<sub>BC</sub> + R<sub>CA</sub>) × I</p>
@@ -4287,6 +4292,40 @@ function normalize(str){
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
     .replace(/\s+/g,' ');
 }
+/* Compare une réponse d'élève aux réponses attendues, quelle que soit l'écriture :
+   « 340 × 6 = 2040 », « 667 m·s⁻¹ », « R1+R2 », « 2,27×10^-3 s »… */
+function canonRep(s){
+  return normalize(String(s)).replace(/\s+/g,'').replace(/[−–]/g,'-').replace(/µ/g,'μ').replace(/,/g,'.')
+    .replace(/[₀-₉]/g,c=>'₀₁₂₃₄₅₆₇₈₉'.indexOf(c)).replace(/_/g,'')
+    .replace(/[⁰¹²³⁴-⁹⁻⁺]+/g,e=>'^'+e.replace(/⁻/g,'-').replace(/⁺/g,'').replace(/[⁰¹²³⁴-⁹]/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)))
+    .replace(/[×x·]/g,'*').replace(/÷/g,'/')
+    .replace(/m[*.]?s\^?-1/g,'m/s').replace(/m2$/,'m^2')
+    .replace(/[*.]10(?:\^\(?(-?\d+)\)?|(-\d+))/g,(m,a,b)=>'e'+(a||b))
+    .replace(/^[≈~]+/,'');
+}
+function valExpr(t){
+  if(!/^[0-9.e+\-*\/()^]+$/.test(t)) return null;
+  try{ const v=Function('"use strict";return ('+t.replace(/\^/g,'**')+')')(); return typeof v==='number'&&isFinite(v)?v:null; }catch(e){ return null; }
+}
+function memeReponse(brut,answers){
+  const eg=(a,b)=>Math.abs(a-b)<=1e-6*Math.max(Math.abs(a),Math.abs(b),1e-30);
+  const pareil=(v,a)=>{
+    if(v===a) return true;
+    const re=/^(-?\d+(?:\.\d+)?(?:e-?\d+)?)([^\d.+*\/(-].*)?$/, mv=v.match(re), ma=a.match(re);
+    if(mv&&ma) return eg(+mv[1],+ma[1]) && (mv[2]||'')===(ma[2]||'');
+    const op=/[\d)][*\/+-][\d(]/, ev=op.test(v)?valExpr(v):null, ea=op.test(a)?valExpr(a):null;
+    return ev!==null&&ea!==null&&eg(ev,ea);
+  };
+  const att=[]; answers.forEach(a=>{const c=canonRep(a); att.push(c); if(c.includes('=')) att.push(c.split('=').pop());});
+  const v=canonRep(brut);
+  if(att.some(a=>pareil(v,a))) return true;
+  const parts=v.split(/[=≈]/).filter(p=>p.length);
+  if(parts.length<2||!parts.some(p=>att.some(a=>pareil(p,a)))) return false;
+  // toutes les valeurs numériques écrites doivent être cohérentes entre elles
+  const vals=parts.map(valExpr).filter(x=>x!==null);
+  return vals.every(x=>Math.abs(x-vals[0])<=0.02*Math.abs(vals[0]));
+}
+
 document.querySelectorAll('.check-btn').forEach(btn=>{
   btn.addEventListener('click',()=>{
     const selector=btn.dataset.checkSelector;
@@ -4300,7 +4339,7 @@ document.querySelectorAll('.check-btn').forEach(btn=>{
       input.classList.remove('correct','incorrect');
       if(!value.length) return;
       filled++;
-      if(answers.includes(value)){input.classList.add('correct');correct++;}
+      if(answers.includes(value)||(input.tagName==='INPUT'&&memeReponse(input.value,answers))){input.classList.add('correct');correct++;}
       else input.classList.add('incorrect');
     });
     const box=btn.closest('.exo-box');
@@ -4731,14 +4770,14 @@ function drawCTN(){
   for(let t=Tmin;t<=Tmax;t+=1){
     const r=rCTN(t)/1000; // kΩ
     const x=ox+((t-Tmin)/(Tmax-Tmin))*(W-ox-20);
-    const y=oy-(r/Rmax*1000)*(oy-20)/1000;
+    const y=oy-(r*1000/Rmax)*(oy-20);
     t===Tmin?ctx.moveTo(x,y):ctx.lineTo(x,y);
   }
   ctx.stroke();
   // Point courant
   const xPt=ox+((T-Tmin)/(Tmax-Tmin))*(W-ox-20);
   const rPt=R/1000;
-  const yPt=oy-(rPt/Rmax*1000)*(oy-20)/1000;
+  const yPt=oy-(R/Rmax)*(oy-20);
   ctx.beginPath(); ctx.fillStyle='#c9622a';
   ctx.arc(xPt,Math.max(12,yPt),6,0,Math.PI*2);
   ctx.fill();
@@ -4748,6 +4787,8 @@ function drawCTN(){
     const x=ox+((t-Tmin)/(Tmax-Tmin))*(W-ox-20);
     ctx.fillText(t+'°',x,oy+14);
   });
+  ctx.textAlign='right';
+  [10,20,30,40].forEach(k=>{ const y=oy-(k*1000/Rmax)*(oy-20); if(y>14) ctx.fillText(k,ox-6,y+4); });
   const rDisp=R>=1000?(R/1000).toFixed(1)+' kΩ':Math.round(R)+' Ω';
   document.getElementById('ctn-info').textContent='T = '+T+' °C → R ≈ '+rDisp;
 }
@@ -4788,12 +4829,12 @@ function drawLDR(){
   ctx.fillText('R (kΩ)',0,0); ctx.restore();
   // Courbe LDR
   ctx.beginPath(); ctx.strokeStyle='#E8783A'; ctx.lineWidth=2.5;
-  const maxLux=1000, maxR=1000;
-  for(let l=0;l<=maxLux;l+=5){
+  const maxLux=1000, maxR=50;
+  for(let l=10;l<=maxLux;l+=2){
     const r=rLDR(l)/1000;
     const x=ox+(l/maxLux)*(W-ox-20);
     const y=oy-(Math.min(r,maxR)/maxR)*(oy-20);
-    l===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+    l===10?ctx.moveTo(x,y):ctx.lineTo(x,y);
   }
   ctx.stroke();
   // Point
@@ -4809,7 +4850,9 @@ function drawLDR(){
     const x=ox+(l/maxLux)*(W-ox-20);
     ctx.fillText(l,x,oy+14);
   });
-  const rDisp=R>=1000?(R/1000).toFixed(0)+' kΩ':R+' Ω';
+  ctx.textAlign='right';
+  [10,20,30,40,50].forEach(k=>{ ctx.fillText(k,ox-6,oy-(k/maxR)*(oy-20)+4); });
+  const rDisp=R>=1000?(R/1000).toFixed(1).replace('.',',')+' kΩ':R+' Ω';
   document.getElementById('ldr-info').textContent='Éclairement = '+lux+' lux → R ≈ '+rDisp;
 }
 document.getElementById('sl-lux').addEventListener('input',drawLDR);

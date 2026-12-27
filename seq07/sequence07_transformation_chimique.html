@@ -605,7 +605,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
   </div>
 
   <div class="remarque-box">
-    <strong>Méthode :</strong> On équilibre d'abord les éléments qui n'apparaissent que d'un seul côté (ici C puis H), puis on ajuste O₂ en dernier.
+    <strong>Méthode :</strong> On équilibre d'abord les éléments présents dans une seule espèce de chaque côté (ici C puis H), puis on ajuste O₂ en dernier.
   </div>
 
   <!-- ── RÉACTIF LIMITANT ── -->
@@ -957,7 +957,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <strong>✅ n = 0,040 mol.</strong>
         <div class="calc-step">n = m / M = 6,24 / 156 = <strong>0,040 mol</strong></div>
         Le KMnO₄ étant introduit en excès, le <strong>menthol est le réactif limitant</strong>.<br>
-        <em>0,024 mol vient d'une erreur de formule (m/M inversé ou mauvaise valeur). 0,975 mol correspond au résultat de m × M, pas de m / M.</em>
+        <em>Les deux autres valeurs viennent d'erreurs de calcul : on divise bien la masse par la masse molaire.</em>
       </div>
     </div>
 
@@ -1168,7 +1168,11 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
     <div class="champ-reponse">
       <label for="a2-1a-eq">Ta réponse (équation) :</label>
       <input type="text" class="blank-input" id="a2-1a-eq" placeholder="Ex : a F + b C → S">
-      <div class="field-feedback" id="fb-a2-1a-eq"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_1a()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_1a()">↺ Recommencer</button>
+    </div>
+    <div class="field-feedback" id="fb-a2-1a-eq"></div>
     </div>
 
     <p style="font-size:0.9rem;line-height:1.6;margin-top:14px;">
@@ -1211,6 +1215,11 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <td><input class="table-input" id="t2-c-ab" type="number" step="any"></td>
       </tr>
     </table>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_tab()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_tab()">↺ Recommencer</button>
+    </div>
+    <div class="field-feedback" id="fb-a2-tab"></div>
     <p style="text-align:center;margin-top:10px;">
       <button class="btn-indice" onclick="toggleIndice('ind-a2-tableau2')">💡 Indice</button>
     </p>
@@ -1245,6 +1254,10 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <input type="text" class="blank-input" id="a2-2a-compB" placeholder="&lt;, &gt; ou =">
       </div>
     </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_2a()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_2a()">↺ Recommencer</button>
+    </div>
     <div class="field-feedback" id="fb-a2-2a"></div>
 
     <p style="font-size:0.9rem;line-height:1.6;margin-top:14px;">
@@ -1256,7 +1269,11 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
     <div class="champ-reponse">
       <label for="a2-2b-paquet">Quel paquet acheter ?</label>
       <input type="text" class="blank-input" id="a2-2b-paquet" placeholder="A, B ou C" style="max-width:120px;">
-      <div class="field-feedback" id="fb-a2-2b-paquet"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_2b()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_2b()">↺ Recommencer</button>
+    </div>
+    <div class="field-feedback" id="fb-a2-2b-paquet"></div>
     </div>
   </div>
 
@@ -1278,6 +1295,10 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <label for="a2-3a-c">Nombre de crocodiles :</label>
         <input type="text" class="blank-input" id="a2-3a-c" placeholder="Ex : 1,204×10²⁵">
       </div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_3a()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_3a()">↺ Recommencer</button>
     </div>
     <div class="field-feedback" id="fb-a2-3a"></div>
 
@@ -1307,6 +1328,10 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <input type="text" class="blank-input" id="a2-3b-ncf" placeholder="…">
       </div>
     </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_3b()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_3b()">↺ Recommencer</button>
+    </div>
     <div class="field-feedback" id="fb-a2-3b"></div>
 
     <p style="font-size:0.9rem;line-height:1.6;margin-top:14px;">
@@ -1324,6 +1349,10 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <label for="a2-3c-comp">Comparaison à <em>a</em>/<em>b</em> :</label>
         <input type="text" class="blank-input" id="a2-3c-comp" placeholder="&lt;, &gt; ou =">
       </div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_3c()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_3c()">↺ Recommencer</button>
     </div>
     <div class="field-feedback" id="fb-a2-3c"></div>
   </div>
@@ -1350,6 +1379,10 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
     <div class="champ-reponse">
       <label for="a2-4-eq">Si n<sub>A,i</sub>/n<sub>B,i</sub> … <em>a</em>/<em>b</em>, alors A et B sont tous les deux limitants :</label>
       <input type="text" class="blank-input" id="a2-4-eq" placeholder="&lt;, &gt; ou =">
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-verif-sm" onclick="verifA2_4()">✓ Vérifier</button>
+      <button class="btn-verif-sm" style="background:var(--gris-fond);color:var(--texte);border:1.5px solid var(--gris-bord);" onclick="resetA2_4()">↺ Recommencer</button>
     </div>
     <div class="field-feedback" id="fb-a2-4"></div>
   </div>
@@ -1468,8 +1501,9 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
      <div class="dropdown-qcm">
        <div class="dq-question">a. Indiquer comment mettre en évidence la présence de dihydrogène.</div>
        <div class="qcm-opts">
-       <div class="qcm-opt" onclick="qcmOptCheck(this, true, 'A', 'dqf-alf-a')">Approcher une allumette...</div>
-       <div class="qcm-opt" onclick="qcmOptCheck(this, false, 'B', 'dqf-alf-a')">Sentir l'odeur...</div>
+       <div class="qcm-opt" onclick="qcmOptCheck(this, true, 'A', 'dqf-alf-a')">Approcher une allumette enflammée de l'embouchure du tube</div>
+       <div class="qcm-opt" onclick="qcmOptCheck(this, false, 'B', 'dqf-alf-a')">Sentir l'odeur du gaz</div>
+       <div class="qcm-opt" onclick="qcmOptCheck(this, false, 'C', 'dqf-alf-a')">Plonger un bâtonnet incandescent dans le tube</div>
      </div>
      <div class="dq-feedback" id="dqf-alf-a"></div>
      </div>
@@ -1510,7 +1544,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
           On ajuste d'abord les charges, puis les atomes, sur la base du transfert de <strong>3 électrons</strong> par aluminium :
           <span class="calc-step">2 Al(s) + 6 H⁺(aq) → 2 Al³⁺(aq) + 3 H₂(g)</span>
           Vérification : 2 Al à gauche et à droite ; 6 H à gauche (3 × H₂) et à droite ; charges +6 à gauche (6 H⁺) et +6 à droite (2 × 3+).<br>
-          <em>Al(s) + H⁺(aq) → Al³⁺(aq) + H₂(g) et Al(s) + 3 H⁺(aq) → Al³⁺(aq) + 3 H₂(g) ne conservent pas les charges électriques, et 2 Al(s) + 3 H⁺(aq) → 2 Al³⁺(aq) + 3 H₂(g) ne conserve pas le nombre d'atomes d'hydrogène.</em>
+          <em>Al(s) + H⁺(aq) → Al³⁺(aq) + H₂(g) et 2 Al(s) + 3 H⁺(aq) → 2 Al³⁺(aq) + 3 H₂(g) ne conservent ni la charge électrique ni l'élément hydrogène ; Al(s) + 3 H⁺(aq) → Al³⁺(aq) + 3 H₂(g) conserve la charge (+3 de chaque côté) mais pas l'élément hydrogène.</em>
         </div>
       </div>
 
@@ -1592,7 +1626,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
           Le magnésium cède 2 électrons pour former Mg²⁺, tandis que chaque ion H⁺ n'en capte qu'un seul (2 H⁺ + 2 e⁻ → H₂). Il faut donc 2 ions H⁺ pour un atome de magnésium :
           <span class="calc-step">Mg(s) + 2 H⁺(aq) → Mg²⁺(aq) + H₂(g)</span>
           Vérification : 1 Mg de chaque côté ; 2 H de chaque côté (2 H⁺ à gauche, 1 H₂ à droite) ; charges +2 à gauche (2 H⁺) et +2 à droite (Mg²⁺).<br>
-          <em>Mg(s) + H⁺(aq) → Mg²⁺(aq) + H₂(g) ne conserve ni les charges ni les atomes d'hydrogène ; Mg(s) + 2 H⁺(aq) → Mg²⁺(aq) + 2 H₂(g) et 2 Mg(s) + 2 H⁺(aq) → 2 Mg²⁺(aq) + H₂(g) ne conservent pas les charges électriques.</em>
+          <em>Mg(s) + H⁺(aq) → Mg²⁺(aq) + H₂(g) ne conserve ni la charge ni l'élément hydrogène ; Mg(s) + 2 H⁺(aq) → Mg²⁺(aq) + 2 H₂(g) conserve la charge (+2 de chaque côté) mais pas l'élément hydrogène ; 2 Mg(s) + 2 H⁺(aq) → 2 Mg²⁺(aq) + H₂(g) ne conserve pas la charge électrique.</em>
         </div>
       </div>
 
@@ -1680,7 +1714,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
     <div class="card" id="exo-44-exothermique" style="border-left:4px solid var(--rouge);">
       <h3>Exercice 1 — Transformation exothermique <span class="diff-etoiles">⭐⭐</span></h3>
       <p style="font-size:0.9rem;line-height:1.65;margin-bottom:16px;">
-        Dans un calorimètre, un échantillon d'eau de volume <strong>V = 200 mL</strong> est introduit et on relève la température θ<sub>i</sub> = 20,2 °C. Un échantillon d'hydroxyde de sodium de masse <strong>m = 2,0 g</strong> est placé dans l'eau, le calorimètre est fermé et agité. La température du mélange est alors mesurée : θ<sub>f</sub> = 31 °C.<br>
+        Dans un calorimètre, un échantillon d'eau de volume <strong>V = 50 mL</strong> est introduit et on relève la température θ<sub>i</sub> = 20,2 °C. Un échantillon d'hydroxyde de sodium de masse <strong>m = 2,0 g</strong> est placé dans l'eau, le calorimètre est fermé et agité. La température du mélange est alors mesurée : θ<sub>f</sub> = 31 °C.<br>
         L'expérience est refaite plusieurs fois avec le même volume d'eau, mais en modifiant la masse d'hydroxyde de sodium. Les résultats obtenus sont regroupés dans le tableau suivant :
       </p>
       <table class="ions-table" style="margin-bottom:18px;">
@@ -2008,7 +2042,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         <button class="btn-correction" onclick="checkExo47D()">▶ Voir la correction</button>
         <div class="correction-block rouge" id="corr-47d">
           <strong>✅ Alcool benzylique → tache du bas ; Benzaldéhyde → tache du haut.</strong><br>
-          L'énoncé précise que l'alcool benzylique est <strong>faiblement révélé</strong> (tache verte, discrète, proche du dépôt) tandis que le benzaldéhyde est <strong>fortement révélé</strong> (tache foncée). Sur le chromatogramme, la tache du bas grandit puis disparaît (réactif consommé), tandis que la tache du haut apparaît et grossit avec le temps (produit formé) : elle correspond donc au <strong>benzaldéhyde</strong>.
+          L'énoncé précise que l'alcool benzylique est <strong>faiblement révélé</strong> (tache verte, discrète, proche du dépôt) tandis que le benzaldéhyde est <strong>fortement révélé</strong> (tache foncée). Sur le chromatogramme, la tache du bas diminue puis disparaît (réactif consommé), tandis que la tache du haut apparaît et grossit avec le temps (produit formé) : elle correspond donc au <strong>benzaldéhyde</strong>.
         </div>
       </div>
 
@@ -2414,7 +2448,7 @@ div[id^="qcm-"] { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; 
         </div>
       </a>
 
-      <a href="seq07/fiche-de-cours-07.pdf" target="_blank" rel="noopener" style="text-decoration:none;">
+      <a href="fiche-de-cours-07.pdf" target="_blank" rel="noopener" style="text-decoration:none;">
         <div class="bilan-card" style="cursor:pointer;transition:box-shadow 0.2s;border-left:4px solid var(--auteur-autres);" onmouseover="this.style.boxShadow='0 4px 16px rgba(45,95,138,0.18)'" onmouseout="this.style.boxShadow=''">
           <h4 style="color:var(--auteur-autres);">📄 Fiche de cours PDF</h4>
           <p style="font-size:0.82rem;color:var(--texte-léger);margin-top:4px;line-height:1.5;">C. Poirault-Gauvin.</p>
@@ -2436,7 +2470,7 @@ const DQ_FEEDBACK = {
     correct: "✅ Exact. Le test caractéristique du dihydrogène consiste à approcher une allumette enflammée de l'embouchure du tube : la combustion du gaz produit une détonation.",
     wrong: {
       'B': "❌ Incorrect — le dihydrogène est inodore, sentir l'odeur ne permet pas de l'identifier. Il faut approcher une allumette enflammée.",
-      // Ajouter les autres choix faux si nécessaire
+      'C': "❌ Incorrect — le bâtonnet incandescent qui se rallume est le test du dioxygène, pas du dihydrogène. Il faut approcher une allumette enflammée."
     }
   },
   'fb-corrosion': {
@@ -3258,6 +3292,22 @@ function setFb(id, ok, indiceId){
   }
 }
 
+const TAB2_A2 = {'t2-a-nfi':10,'t2-c-nfi':10,'t2-b-nff':0,'t2-c-nff':0,'t2-a-nci':20,'t2-b-nci':30,'t2-a-ncf':0,'t2-c-ncf':0,'t2-b-ratio':0.33,'t2-c-ratio':0.4,'t2-a-ab':0.4,'t2-c-ab':0.4};
+function verifA2_tab(){
+  let allOk = true;
+  for (const id in TAB2_A2) {
+    const v = normNumA2(document.getElementById(id).value);
+    const ok = !isNaN(v) && Math.abs(v - TAB2_A2[id]) < (id === 't2-b-ratio' ? 0.035 : 0.001);
+    setBlank(id, ok);
+    if (!ok) allOk = false;
+  }
+  setFb('fb-a2-tab', allOk, 'ind-a2-tableau2');
+}
+function resetA2_tab(){
+  for (const id in TAB2_A2) { const el = document.getElementById(id); el.value=''; el.classList.remove('correct','wrong'); }
+  const fb = document.getElementById('fb-a2-tab'); fb.textContent=''; fb.className='field-feedback';
+}
+
 function verifA2_1a(){
   const t = normTxtA2(document.getElementById('a2-1a-eq').value).replace(/\s/g,'');
   const ok = t.includes('2f') && t.includes('5c') && t.includes('s');
@@ -3383,6 +3433,10 @@ function verifA2_4(){
   setBlank('a2-4-eq', okEq);
   setFb('fb-a2-4', okA && okB && okEq, 'ind-a2-4');
 }
+function resetA2_4(){
+  ['a2-4-a','a2-4-b','a2-4-eq'].forEach(function(id){ const el = document.getElementById(id); el.value=''; el.classList.remove('correct','wrong'); });
+  const fb = document.getElementById('fb-a2-4'); fb.textContent=''; fb.className='field-feedback';
+}
 
 function toggleEtape(n) {
   const card = document.getElementById('etape-'+n);
@@ -3415,7 +3469,7 @@ const MENTHONE_FEEDBACK = {
   1: {
     A: '✗ Erreur de calcul : n = m/M = 6,24/156 donne 0,040 mol, pas 0,024 mol.',
     B: '✓ Exact : n = m/M = 6,24 / 156 = 0,040 mol.',
-    C: '✗ 0,975 correspond à m × M, alors qu\'il fallait calculer m / M.'
+    C: '✗ Erreur de calcul : n = m / M = 6,24 / 156 donne 0,040 mol, pas 0,975 mol.'
   },
   2: {
     A: '✗ Le reflux sert à chauffer le milieu, pas à le refroidir.',
@@ -3493,8 +3547,8 @@ function verifierMulti(qNum) {
     const isCorrect = b.dataset.correct === 'true';
     const isSelected = b.classList.contains('selected-multi');
     b.classList.remove('selected-multi');
-    if(isCorrect && isSelected){ b.className='choix-btn correct'; correctCount++; }
-    else if(!isCorrect && isSelected){ b.className='choix-btn wrong'; }
+    if(isCorrect && isSelected){ b.className='choix-btn multi correct'; correctCount++; }
+    else if(!isCorrect && isSelected){ b.className='choix-btn multi wrong'; }
     else if(isCorrect && !isSelected){ b.className='choix-btn multi'; b.style.borderColor='var(--vert)'; b.style.color='var(--vert)'; }
     else { b.className='choix-btn multi'; }
   });

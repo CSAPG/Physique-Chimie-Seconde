@@ -303,14 +303,17 @@
     <div class="enigma-box">
       <strong>Énigme finale du banc d'optique :</strong><br>
       Un objet lumineux $AB$ de taille $AB = 5\text{ cm}$ est placé à $\overline{OA} = -15\text{ cm}$ d'une lentille convergente de distance focale $f' = 10\text{ cm}$.<br><br>
-      👉 Utilisez l'animation pour retrouver la position de l'écran donnant une image nette, puis vérifiez votre lecture par le calcul (relation de conjugaison de Descartes et grandissement).
+      👉 Utilisez l'animation pour retrouver la position de l'écran donnant une image nette, puis vérifiez votre lecture par une construction à l'échelle. Déduisez-en le grandissement et la taille de l'image.
     </div>
 
-    <button class="btn-indice" onclick="toggleIndice('ind5')">💡 Indice 5 : Relation de conjugaison</button>
+    <button class="btn-indice" onclick="toggleIndice('ind5')">💡 Indice 5 : Construire l'image à l'échelle</button>
     <div class="indice-box" id="ind5" style="display:none">
       <p>
-        Relation de conjugaison : $\dfrac{1}{\overline{OA'}} - \dfrac{1}{\overline{OA}} = \dfrac{1}{f'}$<br>
-        Avec $\overline{OA} = -15\text{ cm}$ et $f' = 10\text{ cm}$, calculez $\overline{OA'}$, puis $\gamma = \dfrac{\overline{OA'}}{\overline{OA}}$, et enfin $|\overline{A'B'}| = |\gamma| \times AB$.
+        Sur papier quadrillé, prenez pour échelle 1 cm pour 5 cm. Placez $O$, $F$, $F'$ et l'objet $AB$.<br>
+        1. Tracez le rayon issu de $B$ passant par $O$ : il n'est pas dévié.<br>
+        2. Tracez le rayon issu de $B$ parallèle à l'axe optique : il émerge en passant par $F'$.<br>
+        3. $B'$ est à l'intersection de ces deux rayons et $A'$ se trouve sur l'axe optique, à la verticale de $B'$.<br>
+        Mesurez $\overline{OA'}$ en tenant compte de l'échelle, puis calculez $\gamma = \dfrac{\overline{OA'}}{\overline{OA}}$, et enfin $|\overline{A'B'}| = |\gamma| \times AB$.
       </p>
     </div>
 
@@ -321,11 +324,11 @@
     <div class="enigma-box">
       <strong>Énigme du cas rapproché :</strong><br>
       Le même objet $AB = 5\text{ cm}$ est maintenant placé entre $O$ et $F$, à $\overline{OA} = -6\text{ cm}$ de la lentille (toujours $f' = 10\text{ cm}$).<br><br>
-      👉 Retrouvez sur l'animation ce qui se passe dans cette configuration (pas d'écran possible !), puis calculez la taille de l'image et déterminez sa nature et son sens.
+      👉 Retrouvez sur l'animation ce qui se passe dans cette configuration (pas d'écran possible !), puis construisez l'image à l'échelle pour déterminer sa taille, sa nature et son sens.
     </div>
 
     <div class="indice-box">
-      <p>Réutilisez la relation de conjugaison et le grandissement comme en Partie C (voir Indice 5). Attention : avec $\overline{OA} = -6\text{ cm}$ et $f' = 10\text{ cm}$, le résultat de $\overline{OA'}$ change de signe par rapport au cas précédent — que cela signifie-t-il sur la nature de l'image ?</p>
+      <p>Tracez les deux mêmes rayons qu'en Partie C (voir Indice 5), avec pour échelle 1 cm pour 2 cm. Attention : après la lentille, ces rayons s'écartent l'un de l'autre. Prolongez-les en pointillés du côté de l'objet : $B'$ est à l'intersection des prolongements. Que cela signifie-t-il sur le signe de $\overline{OA'}$ et sur la nature de l'image ?</p>
     </div>
 
     <button class="btn-recommencer" onclick="recommencer('tailleD', 'natureD')">↺ Recommencer (Partie D)</button>
@@ -438,15 +441,15 @@
         return;
       }
 
-      const tailleOk = parseFloat(taille) === 10;
-      const tailleDOk = parseFloat(tailleD) === 12.5;
+      const tailleOk = Math.abs(parseFloat(taille) - 10) <= 0.5;      // tolérance de lecture sur la construction
+      const tailleDOk = Math.abs(parseFloat(tailleD) - 12.5) <= 0.5;  // tolérance de lecture sur la construction
 
       if (tailleOk && tailleDOk && natureB === "virtuelle" && natureC === "reelle-renversee" && natureD === "virtuelle-droite") {
         msg.innerText = "✅ CODE CORRECT ! La porte de la Salle 4 est déverrouillée (Chiffre : 10).";
         msg.className = 'msg-ok';
         notifyParent('room-complete', { digit: '10', elapsed: seconds });
       } else {
-        msg.innerText = "❌ Une ou plusieurs réponses sont incorrectes. Relisez les indices et vérifiez vos calculs.";
+        msg.innerText = "❌ Une ou plusieurs réponses sont incorrectes. Relisez les indices et vérifiez vos constructions.";
         msg.className = 'msg-ko';
       }
     }

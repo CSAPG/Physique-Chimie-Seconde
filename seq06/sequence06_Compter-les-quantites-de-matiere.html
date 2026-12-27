@@ -346,9 +346,8 @@ button.cap-toggle:hover{background:#1e4466}
 
     <div class="cap-panel" id="capPanel">
       <ul>
-        <li>Déterminer la masse d'une entité à partir de sa formule brute et des masses atomiques.</li>
-        <li>Calculer le nombre d'entités N dans un échantillon de masse m donnée.</li>
-        <li>Calculer la quantité de matière n à partir de N et de N<sub>A</sub>.</li>
+        <li>Déterminer la masse d'une entité à partir de sa formule brute et de la masse des atomes qui la composent.</li>
+        <li>Déterminer le nombre d'entités et la quantité de matière d'une espèce dans une masse d'échantillon.</li>
       </ul>
     </div>
 
@@ -385,14 +384,14 @@ button.cap-toggle:hover{background:#1e4466}
     <div>
       <div class="def">Pour calculer la masse d'une molécule, on additionne les masses de tous les atomes qui la composent. Si un atome est présent plusieurs fois, on multiplie sa masse atomique par son nombre d'occurrences.</div>
       <div class="formula-applied" style="text-align:left;margin-top:8px">
-        M(H₂O) = 2 × M(H) + 1 × M(O)<br>
-        M(H₂O) = (2 × 1 g/mol) + (1 × 16 g/mol)<br>
-        M(H₂O) = 2 + 16<br>
-        M(H₂O) = <strong>18 g/mol</strong>
+        m(H₂O) = 2 × m(H) + 1 × m(O)<br>
+        m(H₂O) = 2 × 1,67×10⁻²⁷ + 1 × 2,67×10⁻²⁶<br>
+        m(H₂O) = <strong>3,00×10⁻²⁶ kg</strong>
       </div>
     </div>
     <div>
       <img src="exemple1.png" alt="Calcul de la masse moléculaire de l'eau H2O : masse atomique de H ≈ 1 g/mol, masse atomique de O ≈ 16 g/mol, M = 2×1 + 1×16 = 18 g/mol" style="width:80%;border-radius:12px;border:1px solid var(--color-border-secondary)">
+      <div style="font-size:.82rem;color:var(--texte-léger);margin-top:6px;">Même méthode appliquée à une mole de molécules : on obtient la masse molaire, en g/mol (notion vue en Première).</div>
     </div>
   </div>
 
@@ -1328,7 +1327,7 @@ button.cap-toggle:hover{background:#1e4466}
 
     <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
       <div class="exo-enonce" style="flex:1;min-width:240px;margin-bottom:0">
-        Le riz est la deuxième céréale alimentaire la plus produite dans le monde. Il existe de nombreuses variétés de riz et la production mondiale annuelle s'élève au total à m = 503 millions de tonnes, soit près de 15,9 paquets d'un kilogramme de riz produits par seconde pour l'année 2017. La Chine et l'Inde fournissent ensemble plus de la moitié du riz mondial.<br><br>
+        Le riz est la deuxième céréale alimentaire la plus produite dans le monde. Il existe de nombreuses variétés de riz et la production mondiale annuelle s'élève au total à m = 503 millions de tonnes, soit près de 16 000 paquets d'un kilogramme de riz produits par seconde pour l'année 2017. La Chine et l'Inde fournissent ensemble plus de la moitié du riz mondial.<br><br>
         Un paquet de 1 kg de riz contient en moyenne N<sub>g</sub> = 40 000 grains de riz.
       </div>
       <img src="ex47.png" alt="Illustration : grains de riz" style="width:140px;height:120px;max-width:35%;object-fit:cover;border-radius:8px;border:1px solid var(--color-border-secondary)">
@@ -1456,7 +1455,7 @@ button.cap-toggle:hover{background:#1e4466}
       <strong>A.b.</strong> Formule : m<sub>g</sub> = m<sub>paquet</sub> / N<sub>g</sub>. Calcul : m<sub>g</sub> = 1 / 40000. Résultat : m<sub>g</sub> ≈ <strong>2,5×10⁻⁵ kg</strong> (25 mg).<br><br>
       <strong>A.c.</strong> Formule : N = m / m<sub>g</sub>. Calcul : m = 503 millions de tonnes = 5,03×10¹¹ kg ; N = 5,03×10¹¹ / 2,5×10⁻⁵. Résultat : N ≈ <strong>2,01×10¹⁶ grains</strong>.<br><br>
       <strong>A.d.</strong> Le nombre de grains par paquet, N<sub>g</sub> = 40 000, joue un rôle analogue à celui de la constante d'Avogadro N<sub>A</sub> : il permet de regrouper un très grand nombre d'entités (les grains) en un « paquet » de référence plus facile à manipuler, tout comme N<sub>A</sub> regroupe des entités par mole.<br><br>
-      <strong>A.e.</strong> Formule : p = N / N<sub>g</sub>. Calcul : p = 2,01×10¹⁶ / 40000. Résultat : p ≈ <strong>5,03×10¹¹ paquets</strong> (cohérent avec 15,9 paquets/s sur une année : 5,03×10¹¹ / (365×24×3600) ≈ 15,9 paquets/s ✓).<br><br>
+      <strong>A.e.</strong> Formule : p = N / N<sub>g</sub>. Calcul : p = 2,01×10¹⁶ / 40000. Résultat : p ≈ <strong>5,03×10¹¹ paquets</strong> (cohérent avec 16 000 paquets/s sur une année : 5,03×10¹¹ / (365×24×3600) ≈ 1,6×10⁴ paquets/s ✓).<br><br>
       <strong>B.a.</strong> Formule : n = N / N<sub>A</sub>. Calcul : n = 2,01×10¹⁶ / 6,02×10²³. Résultat : n ≈ <strong>3,34×10⁻⁸ mol</strong>.<br><br>
       <strong>B.b.</strong> Non, la mole n'est pas une unité adaptée ici : elle a été construite pour compter des entités microscopiques (atomes, molécules) extrêmement nombreuses (N<sub>A</sub> ≈ 6,02×10²³). Pour des objets macroscopiques comme des grains de riz, la quantité de matière obtenue est ridiculement petite (3,34×10⁻⁸ mol) : il est bien plus pertinent de compter directement en grains ou en paquets, comme fait en partie A.
     </div>
@@ -1495,7 +1494,7 @@ button.cap-toggle:hover{background:#1e4466}
       <div class="esc-content show" id="esc-content-1">
         <div class="esc-donnees">Fiche de données trouvée sur la paillasse : masse de l'atome de carbone m(C) = 12 u ; masse de l'atome d'oxygène m(O) = 16 u (u : unité de masse atomique).<br>L'entité à identifier est le <strong>dioxyde de carbone CO₂</strong>.</div>
         <div class="esc-input-row">
-          <label>Calcule M(CO₂) = m(C) + 2 × m(O) = </label>
+          <label>Calcule m(CO₂) = m(C) + 2 × m(O) = </label>
           <input type="text" class="esc-input" id="esc-rep-1" placeholder="?">
           <span>u</span>
           <button class="btn-verif" onclick="escCheck1()">Vérifier</button>
@@ -1805,7 +1804,13 @@ const MOLS=[
 function molMass(comp){return Object.entries(comp).reduce((s,[a,n])=>s+(ATOMS[a]||0)*n,0);}
 function fmtSci(n){if(!n||n===0)return'0';const e=Math.floor(Math.log10(Math.abs(n)));const m=(n/Math.pow(10,e)).toFixed(2);return m+'×10'+sup(e);}
 function sup(n){const s=String(n);let r='';for(const c of s){const m={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻'};r+=m[c]||c;}return r;}
-function parseVal(s){return parseFloat(String(s).replace(',','.').replace(/[×x]/g,'e').replace(/\s/g,''));}
+// Lit un nombre écrit 3,07e21, 3,07×10^21 ou 3,07×10²¹ (virgule ou point, avec ou sans espaces)
+function parseVal(s){
+  let t=String(s).trim().replace(/\s/g,'').replace(/−/g,'-').replace(/,/g,'.');
+  t=t.replace(/[⁰¹²³⁴-⁹⁻⁺]+/g,e=>'^'+e.replace(/⁻/g,'-').replace(/⁺/g,'').replace(/[⁰¹²³⁴-⁹]/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)));
+  t=t.replace(/[×xX*·.]10\^\(?([-+]?\d+)\)?/,'e$1').replace(/^10\^\(?([-+]?\d+)\)?/,'1e$1');
+  return parseFloat(t);
+}
 function approxEq(a,b,pct=0.06){return b!==0&&Math.abs(a-b)/Math.abs(b)<pct;}
 function setFb(id,type,msg){const el=document.getElementById(id);el.className='fb '+type;el.innerHTML=msg;el.style.display='block';}
 
@@ -2490,12 +2495,12 @@ function escNormalize(str){
 function escCheck1(){
   const val = escNormalize(document.getElementById('esc-rep-1').value);
   if(val === '44'){
-    escFb('esc-fb-1', true, '✓ Exact ! M(CO₂) = 12 + 2×16 = 44 u. Le 1<sup>er</sup> chiffre du code est <strong>4</strong>.');
+    escFb('esc-fb-1', true, '✓ Exact ! m(CO₂) = 12 + 2×16 = 44 u. Le 1<sup>er</sup> chiffre du code est <strong>4</strong>.');
     escSetDigit(1,'4');
     escOpenLock(1);
     escUnlockNext(2);
   } else {
-    escFb('esc-fb-1', false, '✗ Ce n\'est pas la bonne masse. Reprends : M(CO₂) = m(C) + 2 × m(O).');
+    escFb('esc-fb-1', false, '✗ Ce n\'est pas la bonne masse. Reprends : m(CO₂) = m(C) + 2 × m(O).');
   }
 }
 

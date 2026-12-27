@@ -758,7 +758,7 @@ button.cap-toggle:hover { background: #1e4466; }
   </div>
 
   <h3>🎬 Animation — De la vitesse moyenne à la vitesse instantanée</h3>
-  <p>Le point M est fixe sur la trajectoire. Fais diminuer Δt avec le curseur pour rapprocher M' de M, et observe le vecteur vitesse moyenne sur [M ; M'] (bleu) se rapprocher du vecteur vitesse instantanée en M (vert, tangent à la trajectoire).</p>
+  <p>Le point M est fixe sur la trajectoire. Fais diminuer Δt avec le curseur pour rapprocher M' de M, et observe le vecteur vitesse moyenne sur [M ; M'] (vert) se rapprocher du vecteur vitesse instantanée en M (orange, tangent à la trajectoire).</p>
   <div class="canvas-wrap">
     <canvas id="canvasInstant" width="700" height="300"></canvas>
     <div class="controls">
@@ -1183,7 +1183,7 @@ button.cap-toggle:hover { background: #1e4466; }
     <p style="margin-top:0;">🎓 Tutoriel : utilisation de Latispro</p>
     <p style="font-size:0.85rem;color:var(--texte-leger);margin-top:-6px;">En cas de difficulté avec le pointage vidéo, tu peux consulter ce tutoriel.</p>
     <video controls style="max-width:500px;border-radius:8px;">
-      <source src="correction_utilisation_de_Latispro.webm" type="video/webm">
+      <source src="correction-utilisation-de-Latispro.webm" type="video/webm">
       Ton navigateur ne prend pas en charge la lecture vidéo.
     </video>
   </div>
@@ -1779,12 +1779,12 @@ print("y =", y)</textarea>
 
   <div class="box box-rappel">
     <p>Les coordonnées de ce point dans un repère d'axes horizontal (Ox) et vertical (Oy) sont données par les relations :</p>
-    <div class="formula">x(t) = 18×cos(56)×t = 10,0×t</div>
-    <div class="formula">y(t) = −4,9×t² + 18×sin(56)×t = −4,9×t² + 14,9×t</div>
+    <div class="formula">x(t) = 18×cos(56°)×t = 10,0×t</div>
+    <div class="formula">y(t) = −4,9×t² + 18×sin(56°)×t = −4,9×t² + 14,9×t</div>
     <p style="font-size:0.82rem;color:var(--texte-leger);">Rappel : 18×cos(56°) est la projection horizontale du vecteur vitesse initiale (côté adjacent à l'angle) et 18×sin(56°) sa projection verticale (côté opposé).</p>
   </div>
 
-  <p><strong>a.</strong> Complète le code source Python fourni afin de proposer un programme permettant de représenter 20 positions du point modélisant le projectile sur une durée de 4,0 s et un vecteur vitesse du point toutes les deux positions.</p>
+  <p><strong>a.</strong> Complète le code source Python fourni afin de proposer un programme permettant de représenter 21 positions du point modélisant le projectile sur une durée de 3,0 s et un vecteur vitesse du point toutes les deux positions.</p>
 
   <button class="btn-indice" type="button" onclick="toggleProjHelp()" style="margin-bottom:10px;">💡 Indice : code python</button>
   <div class="box box-rappel" id="proj-help-box" style="display:none;">
@@ -1804,7 +1804,7 @@ t = <select class="py-select" id="proj-sel-t" onchange="checkProjCode()">
   <option value="a">np.linspace(0.0, 4.0, 20)</option>
   <option value="b">np.array([0, 1, 2, 3, 4])</option>
   <option value="c">range(0, 20)</option>
-  <option value="d">np.linspace(0.0, 3.2, 21)</option>
+  <option value="d">np.linspace(0.0, 3.0, 21)</option>
 </select>  # Domaine des dates (en s)
 x = <select class="py-select" id="proj-sel-x" onchange="checkProjCode()">
   <option value="">— choisis —</option>
@@ -1861,7 +1861,7 @@ plt.show()</div>
   <p style="margin-top:18px;"><strong>Exécute le code (version navigateur, sans matplotlib/numpy) : les positions sont affichées ci-dessous, et le graphique est tracé automatiquement à partir du résultat réel de ton programme.</strong></p>
   <div class="py-editor-wrap">
     <textarea class="py-editor" id="py-proj" spellcheck="false"># Version navigateur (sans numpy ni matplotlib)
-t = [i*3.2/20 for i in range(21)]        # Domaine des dates (en s)
+t = [i*3.0/20 for i in range(21)]        # Domaine des dates (en s)
 x = [10.0*ti for ti in t]                # Domaine des abscisses (en m)
 y = [-4.9*ti*ti + 14.9*ti for ti in t]   # Domaine des ordonnées (en m)
 
@@ -1912,7 +1912,7 @@ plt.show()</div>
 
     <div class="py-editor-wrap" style="margin-top:12px;">
       <textarea class="py-editor" id="py-projc" spellcheck="false"># Méthode 2 : affichage direct de vx à chaque position (version navigateur)
-t = [i*3.2/20 for i in range(21)]
+t = [i*3.0/20 for i in range(21)]
 x = [10.0*ti for ti in t]
 y = [-4.9*ti*ti + 14.9*ti for ti in t]
 
@@ -2101,7 +2101,7 @@ for i in range(0, 20, 2) :
 
     <!-- Énigme 3 : vitesse moyenne -->
     <div class="box eg-stage" id="eg-stage-3" style="display:none;">
-      <h4><span class="eg-num">3</span>Le pendule de Copernic</h4>
+      <h4><span class="eg-num">3</span>La bille de Copernic</h4>
       <p>Une bille roule en ligne droite sur une table. Un capteur mesure qu'elle parcourt <strong>20 m</strong> en <strong>4 s</strong>.</p>
       <p><strong>Quelle est la valeur de la vitesse moyenne de la bille, en m/s ?</strong></p>
       <div class="eg-input-row">
@@ -2191,7 +2191,7 @@ for i in range(0, 20, 2) :
     <div class="section-title" style="margin-top:22px;"><span class="icon">🏛️</span> Histoire des sciences</div>
     <div class="history-card">
       <div style="flex:0 0 140px; width:140px; text-align:center;">
-        <img src="copernic.jpg" alt="Copernic" style="style="width:115%;height:auto;border-radius:6px;display:block;">
+        <img src="copernic.jpg" alt="Copernic" style="width:115%;height:auto;border-radius:6px;display:block;">
         <p style="margin:6px 0 0; font-size:0.78rem;"><a href="https://fr.wikipedia.org/wiki/Nicolas_Copernic" target="_blank" rel="noopener" style="color:var(--bleu); font-weight:700;">📖 Wikipédia</a></p>
       </div>
       <div style="flex:1 1 260px; min-width:220px;margin:0;">

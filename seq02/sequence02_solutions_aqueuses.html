@@ -1216,6 +1216,7 @@
 
   @media (max-width: 680px) {
     .header { padding: 14px 16px 10px; }
+    .header-icon { display: none; }
     .header-titles h1 { font-size: 1.05rem; }
     .tab-btn { padding: 8px 12px 10px; font-size: 0.80rem; }
     .main { padding: 18px 0 50px; }
@@ -1272,7 +1273,7 @@
 <div class="def-card">
 <h3>À retenir</h3>
 <div style="display:flex;gap:20px;flex-wrap:wrap;align-items:center;">
-<div style="flex:0 0 380px;text-align:center;">
+<div style="flex:0 1 380px;text-align:center;">
 <img alt="Schéma solvant + soluté = solution finale (mélange homogène)" src="solution.png" style="width:100%;max-width:380px;display:block;margin:0 auto;border-radius:8px;"/>
 <p style="font-size:0.85rem;margin-top:6px;">
           Solution = <span style="color:var(--bleu);font-weight:700;">solvant</span> + <span style="color:var(--orange);font-weight:700;">soluté(s)</span>
@@ -1315,8 +1316,8 @@
 <div class="card">
 <h2>2. Concentration en masse d'un soluté</h2>
 <div class="def-card">
-<h3 style="color:var(--orange); text-transform:none; letter-spacing:normal;">a. Concentration en masse (titre massique)</h3>
-<p>La <strong>concentration en masse</strong> (C<sub>m</sub>) ou <strong>titre massique</strong> (t) d'une solution en une espèce chimique dissoute représente la masse de soluté dissoute dans un litre de solution.</p>
+<h3 style="color:var(--orange); text-transform:none; letter-spacing:normal;">a. Concentration en masse</h3>
+<p>La <strong>concentration en masse</strong> (C<sub>m</sub>) d'une solution en une espèce chimique dissoute représente la masse de soluté dissoute dans un litre de solution.</p>
 <div class="formule-box">
       C<sub>m</sub>(soluté) = m<sub>soluté</sub> / V<sub>solution</sub>
 <div class="legend">C<sub>m</sub> en g·L⁻¹  |  m<sub>soluté</sub> en g  |  V<sub>solution</sub> en L</div>
@@ -1443,7 +1444,7 @@
 <div class="def-card">
 <h3 style="color:var(--orange); text-transform:none; letter-spacing:normal;">c. Grandeurs caractéristiques d'une solution</h3>
 <ul>
-<li>La <strong>concentration en masse</strong> (ou titre massique) C<sub>m</sub> (en g·L⁻¹)</li>
+<li>La <strong>concentration en masse</strong> C<sub>m</sub> (en g·L⁻¹)</li>
 <li>La <strong>masse volumique</strong> ρ<sub>solution</sub> (en g·L⁻¹)</li>
 <li>Des grandeurs liées comme la <strong>couleur</strong> (échelle de teinte) ou la <strong>conductance</strong></li>
 </ul>
@@ -1452,8 +1453,8 @@
 <h3 style="color:var(--orange); text-transform:none; letter-spacing:normal;">d. Facteur de dilution</h3>
 <p>Le <strong>facteur de dilution</strong> F est le rapport entre la concentration de la solution mère et celle de la solution fille (ou, de manière équivalente, le rapport entre le volume de solution fille et le volume de solution mère prélevé) :</p>
 <div class="formule-box">
-      F = t<sub>m</sub> / t<sub>f</sub> = V<sub>f</sub> / V<sub>m</sub>
-<div class="legend">F sans unité  |  t<sub>m</sub>, t<sub>f</sub> en g·L⁻¹  |  V<sub>m</sub>, V<sub>f</sub> en L</div>
+      F = C<sub>mère</sub> / C<sub>fille</sub> = V<sub>f</sub> / V<sub>m</sub>
+<div class="legend">F sans unité  |  C<sub>mère</sub>, C<sub>fille</sub> en g·L⁻¹  |  V<sub>m</sub>, V<sub>f</sub> en L</div>
 </div>
 <div class="exemple-box"><strong>Exemple :</strong> un facteur de dilution de 10 signifie que la solution mère a été diluée 10 fois (sa concentration est divisée par 10).</div>
 <div style="text-align:center;margin-top:14px;">
@@ -1507,12 +1508,12 @@
 <h3>Calculateur – Facteur de dilution et volume à prélever</h3>
 <div class="composition-calc">
 <div class="calc-row">
-<label for="dil-tm">Concentration solution mère t<sub>m</sub> :</label>
+<label for="dil-tm">Concentration solution mère C<sub>mère</sub> :</label>
 <input class="calc-input" id="dil-tm" placeholder="ex : 0,25" type="number"/>
 <span class="calc-unit">g·L⁻¹</span>
 </div>
 <div class="calc-row">
-<label for="dil-tf">Concentration solution fille t<sub>f</sub> :</label>
+<label for="dil-tf">Concentration solution fille C<sub>fille</sub> :</label>
 <input class="calc-input" id="dil-tf" placeholder="ex : 0,10" type="number"/>
 <span class="calc-unit">g·L⁻¹</span>
 </div>
@@ -1684,9 +1685,9 @@
 </div>
 <!-- Q4 — QCM conceptuel, corrigé immédiatement -->
 <div class="dropdown-qcm">
-<div class="dq-question">4. Dans l'onglet « Dilutions », vous ajoutez de l'eau à une solution existante. Comment évolue la concentration, et est-ce cohérent avec la relation t<sub>m</sub> × V<sub>m</sub> = t<sub>f</sub> × V<sub>f</sub> ?</div>
+<div class="dq-question">4. Dans l'onglet « Dilutions », vous ajoutez de l'eau à une solution existante. Comment évolue la concentration, et est-ce cohérent avec la relation C<sub>mère</sub> × V<sub>m</sub> = C<sub>fille</sub> × V<sub>f</sub> ?</div>
 <div class="qcm-opts">
-<div class="qcm-opt" onclick="qcmOptCheck(this,true,'dilue','fb-conc4')">Elle diminue : la quantité de soluté ne change pas, seul le volume augmente — cohérent avec t<sub>m</sub>V<sub>m</sub> = t<sub>f</sub>V<sub>f</sub></div>
+<div class="qcm-opt" onclick="qcmOptCheck(this,true,'dilue','fb-conc4')">Elle diminue : la quantité de soluté ne change pas, seul le volume augmente — cohérent avec C<sub>mère</sub>V<sub>m</sub> = C<sub>fille</sub>V<sub>f</sub></div>
 <div class="qcm-opt" onclick="qcmOptCheck(this,false,'elimine','fb-conc4')">Elle diminue car une partie du soluté est éliminée avec l'eau ajoutée</div>
 <div class="qcm-opt" onclick="qcmOptCheck(this,false,'constante','fb-conc4')">Elle reste constante, l'eau ajoutée ne change rien</div>
 </div>
@@ -1759,7 +1760,7 @@
 <li><strong>Peser une fiole jaugée vide du volume final souhaité</strong> (tarer si possible).</li>
 <li>Introduire la solution dans la fiole jaugée à l'aide d'un entonnoir.</li>
 <li>Rincer plusieurs fois à l'aide du solvant de manière qu'il ne reste plus de soluté dans le bécher.</li>
-<li>Compléter environ un tiers de la fiole jaugée avec le solvant puis agiter doucement pour dissoudre le solide.</li>
+<li>Ajouter du solvant jusqu'aux ⅔ environ de la fiole jaugée, puis agiter doucement pour homogénéiser.</li>
 <li>Compléter la fiole avec le solvant jusqu'au trait de jauge : le bas du ménisque doit être situé au niveau du trait de jauge.</li>
 <li><strong>Peser la solution, noter la masse m<sub>solution d'eau sucrée</sub></strong>.</li>
 <li>Fermer la fiole à l'aide d'un bouchon, puis agiter en retournant la fiole plusieurs fois pour homogénéiser la solution.</li>
@@ -2064,16 +2065,16 @@
       On dissout <strong>15 g</strong> de sucre dans de l'eau pour obtenir <strong>250 mL</strong> de solution sucrée.
     </div>
 <div class="question-block">
-<div class="question-label">Calculer la concentration en masse (titre massique) t de cette solution, en g·L⁻¹.
+<div class="question-label">Calculer la concentration en masse C<sub>m</sub> de cette solution, en g·L⁻¹.
 <button class="btn-indice" onclick="toggleIndice('ind-nf2')">💡 Indice</button></div>
-<div class="indice-box" id="ind-nf2">Utilise la formule t = m<sub>sucre</sub> / V<sub>solution</sub>. Attention aux unités : convertis d'abord le volume de mL en L.</div>
+<div class="indice-box" id="ind-nf2">Utilise la formule C<sub>m</sub> = m<sub>sucre</sub> / V<sub>solution</sub>. Attention aux unités : convertis d'abord le volume de mL en L.</div>
 <textarea class="rep-zone" id="r-nf2" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <button class="btn-correction" onclick="toggleCorr('corr-nf2')">▶ Voir la correction</button>
 <button class="btn-recommencer" onclick="recommencerExo(this,'corr-nf2')">↺ Recommencer</button>
 <div class="correction" id="corr-nf2">
 <div class="calc-step">V<sub>solution</sub> = 250 mL = 0,250 L</div>
-<div class="calc-step">t = m<sub>sucre</sub> / V<sub>solution</sub> = 15 / 0,250 = <strong>60 g·L⁻¹</strong></div>
+<div class="calc-step">C<sub>m</sub> = m<sub>sucre</sub> / V<sub>solution</sub> = 15 / 0,250 = <strong>60 g·L⁻¹</strong></div>
 </div>
 </div></div></div>
 <div class="sub-tab-content" id="exo-sub-inter">
@@ -2132,29 +2133,29 @@
 <span class="exo-pill">INTERACTIF</span>
 </div>
 <div class="exo-enonce">
-      Calculer le titre massique, soit la concentration en masse t du glucose, d'une solution de volume V<sub>solution</sub> = 500 mL contenant une masse m<sub>glucose</sub> = 2,5 g de glucose dissous.<br/>
+      Calculer la concentration en masse C<sub>m</sub> du glucose d'une solution de volume V<sub>solution</sub> = 500 mL contenant une masse m<sub>glucose</sub> = 2,5 g de glucose dissous.<br/>
       Que peut-on dire de cette solution de glucose, sachant que la masse volumique du glucose pur est ρ<sub>glucose</sub> = 1544 g·L⁻¹ ?
     </div>
 <div class="question-block">
-<div class="question-label">1. Calculer le titre massique t de la solution de glucose.
+<div class="question-label">1. Calculer la concentration en masse C<sub>m</sub> de la solution de glucose.
 <button class="btn-indice" onclick="toggleIndice('ind-gl1')">💡 Indice</button></div>
-<div class="indice-box" id="ind-gl1">Applique t = m<sub>glucose</sub> / V<sub>solution</sub>, en convertissant d'abord le volume de mL en L.</div>
+<div class="indice-box" id="ind-gl1">Applique C<sub>m</sub> = m<sub>glucose</sub> / V<sub>solution</sub>, en convertissant d'abord le volume de mL en L.</div>
 <textarea class="rep-zone" id="r-gl1" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <div class="question-block">
-<div class="question-label"><span>2. Comparer t à ρ<sub>glucose</sub> et conclure.</span>
+<div class="question-label"><span>2. Comparer C<sub>m</sub> à ρ<sub>glucose</sub> et conclure.</span>
 <button class="btn-indice" onclick="toggleIndice('ind-gl2')">💡 Indice</button></div>
-<div class="indice-box" id="ind-gl2">Compare la valeur trouvée pour t à celle de ρ<sub>glucose</sub> : plus t est petite devant ρ<sub>glucose</sub>, plus la solution contient peu de soluté par rapport à ce que pourrait contenir le glucose pur (solution diluée).</div>
+<div class="indice-box" id="ind-gl2">Compare la valeur trouvée pour C<sub>m</sub> à celle de ρ<sub>glucose</sub> : plus C<sub>m</sub> est petite devant ρ<sub>glucose</sub>, plus la solution contient peu de soluté par rapport à ce que pourrait contenir le glucose pur (solution diluée).</div>
 <textarea class="rep-zone" id="r-gl2" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <button class="btn-correction" onclick="toggleCorr('corr-glucose')">▶ Voir la correction</button>
 <button class="btn-recommencer" onclick="recommencerExo(this,'corr-glucose')">↺ Recommencer</button>
 <div class="correction" id="corr-glucose">
-<strong>1. Titre massique de la solution :</strong>
+<strong>1. Concentration en masse de la solution :</strong>
 <div class="calc-step">V<sub>solution</sub> = 500 mL = 0,500 L</div>
-<div class="calc-step">t = m<sub>glucose</sub> / V<sub>solution</sub> = 2,5 / 0,500 = <strong>5,0 g·L⁻¹</strong></div>
+<div class="calc-step">C<sub>m</sub> = m<sub>glucose</sub> / V<sub>solution</sub> = 2,5 / 0,500 = <strong>5,0 g·L⁻¹</strong></div>
 <strong>2. Comparaison et conclusion :</strong>
-<div class="calc-step">t = 5,0 g·L⁻¹ ≪ ρ<sub>glucose</sub> = 1544 g·L⁻¹</div>
+<div class="calc-step">C<sub>m</sub> = 5,0 g·L⁻¹ ≪ ρ<sub>glucose</sub> = 1544 g·L⁻¹</div>
       La concentration en masse du soluté est très inférieure à la masse volumique du glucose pur : la solution est très <strong>diluée</strong> (peu de glucose dissous par rapport au solvant).
     </div>
 </div></div><div class="exo-item-content" id="exoitem-dilution-diiode"><div class="card" id="exo-dilution-diiode" style="border-left:4px solid var(--orange);">
@@ -2163,12 +2164,12 @@
 <span class="exo-pill">INTERACTIF</span>
 </div>
 <div class="exo-enonce">
-      À partir d'une solution mère de concentration en masse en diiode t<sub>m</sub> = 0,25 g·L⁻¹, on souhaite préparer un volume V<sub>f</sub> = 0,200 L de solution fille de concentration en masse en diiode t<sub>f</sub> = 0,10 g·L⁻¹.
+      À partir d'une solution mère de concentration en masse en diiode C<sub>mère</sub> = 0,25 g·L⁻¹, on souhaite préparer un volume V<sub>f</sub> = 0,200 L de solution fille de concentration en masse en diiode C<sub>fille</sub> = 0,10 g·L⁻¹.
     </div>
 <div class="question-block">
 <div class="question-label">1. Calculer le facteur de dilution F.
 <button class="btn-indice" onclick="toggleIndice('ind-di1')">💡 Indice</button></div>
-<div class="indice-box" id="ind-di1">Le facteur de dilution se calcule par F = t<sub>m</sub> / t<sub>f</sub> (rapport des concentrations mère et fille).</div>
+<div class="indice-box" id="ind-di1">Le facteur de dilution se calcule par F = C<sub>mère</sub> / C<sub>fille</sub> (rapport des concentrations mère et fille).</div>
 <textarea class="rep-zone" id="r-di1" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <div class="question-block">
@@ -2181,10 +2182,10 @@
 <button class="btn-recommencer" onclick="recommencerExo(this,'corr-diiode')">↺ Recommencer</button>
 <div class="correction" id="corr-diiode">
 <strong>1. Facteur de dilution :</strong>
-<div class="calc-step">F = t<sub>m</sub> / t<sub>f</sub> = 0,25 / 0,10 = <strong>2,5</strong></div>
+<div class="calc-step">F = C<sub>mère</sub> / C<sub>fille</sub> = 0,25 / 0,10 = <strong>2,5</strong></div>
 <strong>2. Volume de solution mère à prélever :</strong>
 <div class="calc-step">F = V<sub>f</sub> / V<sub>m</sub>  →  V<sub>m</sub> = V<sub>f</sub> / F = 0,200 / 2,5 = <strong>0,080 L = 80 mL</strong></div>
-      Vérification : on prélève 80 mL de solution mère et on complète à 200 mL avec de l'eau distillée.
+      On prélève 80 mL de solution mère à l'aide de pipettes jaugées (par exemple 50 mL, 20 mL puis 10 mL), on les verse dans une fiole jaugée de 200 mL et on complète à 200 mL avec de l'eau distillée.
     </div>
 </div></div><div class="exo-item-content" id="exoitem-masse-solute"><div class="card" id="exo-nouv-inter1" style="border-left:4px solid var(--orange);">
 <div class="exo-header">
@@ -2192,12 +2193,12 @@
 <span class="exo-pill">INTERACTIF</span>
 </div>
 <div class="exo-enonce">
-      On souhaite préparer <strong>V = 200 mL</strong> d'une solution aqueuse de sulfate de cuivre de concentration en masse t = 4,0 g·L⁻¹.
+      On souhaite préparer <strong>V = 200 mL</strong> d'une solution aqueuse de sulfate de cuivre de concentration en masse C<sub>m</sub> = 4,0 g·L⁻¹.
     </div>
 <div class="question-block">
 <div class="question-label">1. Quelle masse m de sulfate de cuivre faut-il peser ?
 <button class="btn-indice" onclick="toggleIndice('ind-ni1-1')">💡 Indice</button></div>
-<div class="indice-box" id="ind-ni1-1">Isole la masse dans la formule t = m / V<sub>solution</sub> : m = t × V<sub>solution</sub>, avec V<sub>solution</sub> converti en litres.</div>
+<div class="indice-box" id="ind-ni1-1">Isole la masse dans la formule C<sub>m</sub> = m / V<sub>solution</sub> : m = C<sub>m</sub> × V<sub>solution</sub>, avec V<sub>solution</sub> converti en litres.</div>
 <textarea class="rep-zone" id="r-ni1-1" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <div class="question-block">
@@ -2211,7 +2212,7 @@
 <div class="correction" id="corr-ni1">
 <strong>1. Masse à peser :</strong>
 <div class="calc-step">V<sub>solution</sub> = 200 mL = 0,200 L</div>
-<div class="calc-step">m = t × V<sub>solution</sub> = 4,0 × 0,200 = <strong>0,80 g</strong></div>
+<div class="calc-step">m = C<sub>m</sub> × V<sub>solution</sub> = 4,0 × 0,200 = <strong>0,80 g</strong></div>
 <strong>2. Verrerie :</strong>
       On pèse la masse m avec une <strong>balance</strong> (coupelle ou sabot de pesée), puis on introduit le solide dans une <strong>fiole jaugée</strong> de 200 mL, on dissout avec un peu d'eau, et on complète jusqu'au trait de jauge avec une <strong>pissette</strong>.
     </div>
@@ -2248,7 +2249,7 @@
 <strong>1. Vérification de la possibilité :</strong>
 <div class="calc-step">V<sub>solution</sub> = 200 mL = 0,200 L</div>
 <div class="calc-step">m<sub>max</sub> = C<sub>max</sub> × V = 358 × 0,200 = <strong>71,6 g</strong></div>
-      Comme m = 68 g &lt; m<sub>max</sub> = 71,6 g, il est <strong>possible</strong> de dissoudre 68 g de NaCl dans 200 mL d'eau (la solution n'est pas saturée).
+      Comme m = 68 g &lt; m<sub>max</sub> = 71,6 g, il est <strong>possible</strong> de dissoudre 68 g de NaCl pour obtenir 200 mL de solution (la solution n'est pas saturée).
       <br/><br/>
 <strong>2. Masse maximale pour 50,0 mL :</strong>
 <div class="calc-step">V<sub>solution</sub> = 50,0 mL = 0,0500 L</div>
@@ -2261,15 +2262,15 @@
 </div>
 <div class="exo-enonce">
       Selon leur concentration en masse, les solutions de permanganate de potassium (KMnO<sub>4</sub>) peuvent être utilisées pour soigner les érythèmes (irritations de la peau) ou pour désinfecter.<br/><br/>
-      À partir d'une solution mère S<sub>m</sub> de concentration en masse t<sub>m</sub> = 1,0 g·L⁻¹, plusieurs groupes ont préparé par dilution une gamme de solutions filles S<sub>f1</sub> à S<sub>f7</sub>, formant une échelle de teinte.
+      À partir d'une solution mère S<sub>m</sub> de concentration en masse C<sub>mère</sub> = 1,0 g·L⁻¹, plusieurs groupes ont préparé par dilution une gamme de solutions filles S<sub>f1</sub> à S<sub>f7</sub>, formant une échelle de teinte.
     </div>
 <div style="background:var(--blanc);border:1.5px solid var(--vert-exo-bord);border-radius:10px;padding:12px;margin-bottom:14px;overflow-x:auto;">
 <img alt="Gamme d'étalonnage de solutions de permanganate de potassium, du plus clair au plus foncé" src="echelle_teinte_permanganate.jpg" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:6px;"/>
 </div>
 <div class="question-block">
-<div class="question-label">1. Pour la solution S<sub>f1</sub> (V<sub>m</sub> = 30 mL prélevés, V<sub>f</sub> = 50 mL), calculer le facteur de dilution F, puis en déduire la concentration en masse t de S<sub>f1</sub>.
+<div class="question-label">1. Pour la solution S<sub>f1</sub> (V<sub>m</sub> = 30 mL prélevés, V<sub>f</sub> = 50 mL), calculer le facteur de dilution F, puis en déduire la concentration en masse C<sub>f1</sub> de S<sub>f1</sub>.
 <button class="btn-indice" onclick="toggleIndice('ind-teinte1')">💡 Indice</button></div>
-<div class="indice-box" id="ind-teinte1">Calcule F = V<sub>f</sub> / V<sub>m</sub>, puis utilise t<sub>f1</sub> = t<sub>m</sub> / F avec t<sub>m</sub> = 1,0 g·L⁻¹.</div>
+<div class="indice-box" id="ind-teinte1">Calcule F = V<sub>f</sub> / V<sub>m</sub>, puis utilise C<sub>f1</sub> = C<sub>mère</sub> / F avec C<sub>mère</sub> = 1,0 g·L⁻¹.</div>
 <textarea class="rep-zone" id="r-teinte1" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <table class="ions-table">
@@ -2280,12 +2281,12 @@
 <tr><td>Volume mère V<sub>m</sub> (mL)</td><td>30</td><td>20</td><td>30</td><td>20</td><td>10</td><td>5</td><td>5</td></tr>
 <tr><td>Volume d'eau V<sub>eau</sub> (mL)</td><td>20</td><td>30</td><td>70</td><td>80</td><td>90</td><td>95</td><td>195</td></tr>
 <tr><td>Volume fille V<sub>f</sub> (mL)</td><td>50</td><td>50</td><td>100</td><td>100</td><td>100</td><td>100</td><td>200</td></tr>
-<tr><td>Facteur de dilution F = V<sub>f</sub>/V<sub>m</sub></td><td>1,6</td><td>2,5</td><td>3,3</td><td>5</td><td>10</td><td>20</td><td>40</td></tr>
-<tr><td>Concentration en masse t (g·L⁻¹)</td><td>0,6</td><td>0,4</td><td>0,3</td><td>0,2</td><td>0,1</td><td>0,05</td><td>0,025</td></tr>
+<tr><td>Facteur de dilution F = V<sub>f</sub>/V<sub>m</sub></td><td>1,7</td><td>2,5</td><td>3,3</td><td>5</td><td>10</td><td>20</td><td>40</td></tr>
+<tr><td>Concentration en masse C<sub>f</sub> (g·L⁻¹)</td><td>0,6</td><td>0,4</td><td>0,3</td><td>0,2</td><td>0,1</td><td>0,05</td><td>0,025</td></tr>
 </tbody>
 </table>
 <div class="question-block">
-<div class="question-label">2. La teinte d'une solution inconnue S' de permanganate de potassium est comprise entre celles de S<sub>f5</sub> et S<sub>f6</sub>. Donner un encadrement de la concentration en masse t<sub>S'</sub>.
+<div class="question-label">2. La teinte d'une solution inconnue S' de permanganate de potassium est comprise entre celles de S<sub>f5</sub> et S<sub>f6</sub>. Donner un encadrement de la concentration en masse C<sub>S'</sub>.
 <button class="btn-indice" onclick="toggleIndice('ind-teinte2')">💡 Indice</button></div>
 <div class="indice-box" id="ind-teinte2">Lis dans le tableau les concentrations en masse de S<sub>f5</sub> et S<sub>f6</sub> : elles encadrent directement celle de S'.</div>
 <textarea class="rep-zone" id="r-teinte2" placeholder="Rédigez votre réponse…"></textarea>
@@ -2293,7 +2294,7 @@
 <div class="question-block">
 <div class="question-label">3. La solution S' peut-elle être utilisée pour soigner les érythèmes (concentration recommandée voisine de 0,10 g·L⁻¹) ? Peut-elle être utilisée pour désinfecter de l'eau de boisson (concentration nécessaire d'environ 0,5 g·L⁻¹) ?
 <button class="btn-indice" onclick="toggleIndice('ind-teinte3')">💡 Indice</button></div>
-<div class="indice-box" id="ind-teinte3">Compare l'encadrement de t<sub>S'</sub> trouvé à la question 2 aux deux valeurs de concentration recommandées (0,10 g·L⁻¹ et 0,5 g·L⁻¹).</div>
+<div class="indice-box" id="ind-teinte3">Compare l'encadrement de C<sub>S'</sub> trouvé à la question 2 aux deux valeurs de concentration recommandées (0,10 g·L⁻¹ et 0,5 g·L⁻¹).</div>
 <textarea class="rep-zone" id="r-teinte3" placeholder="Rédigez votre réponse…"></textarea>
 </div>
 <div class="question-block">
@@ -2306,13 +2307,13 @@
 <button class="btn-recommencer" onclick="recommencerExo(this,'corr-teinte')">↺ Recommencer</button>
 <div class="correction" id="corr-teinte">
 <strong>1. Facteur de dilution et concentration de S<sub>f1</sub> :</strong>
-<div class="calc-step">F = V<sub>f</sub> / V<sub>m</sub> = 50 / 30 = <strong>1,6</strong></div>
-<div class="calc-step">t<sub>f1</sub> = t<sub>m</sub> / F = 1,0 / 1,6 = <strong>0,6 g·L⁻¹</strong></div>
-<strong>2. Encadrement de t<sub>S'</sub> :</strong>
-<div class="calc-step">La teinte de S' est intermédiaire entre S<sub>f5</sub> (0,05 g·L⁻¹) et S<sub>f6</sub> (0,10 g·L⁻¹), donc : <strong>0,05 g·L⁻¹ &lt; t<sub>S'</sub> &lt; 0,10 g·L⁻¹</strong></div>
+<div class="calc-step">F = V<sub>f</sub> / V<sub>m</sub> = 50 / 30 ≈ <strong>1,7</strong></div>
+<div class="calc-step">C<sub>f1</sub> = C<sub>mère</sub> / F = 1,0 / 1,7 ≈ <strong>0,6 g·L⁻¹</strong></div>
+<strong>2. Encadrement de C<sub>S'</sub> :</strong>
+<div class="calc-step">La teinte de S' est intermédiaire entre S<sub>f6</sub> (0,05 g·L⁻¹) et S<sub>f5</sub> (0,10 g·L⁻¹), donc : <strong>0,05 g·L⁻¹ &lt; C<sub>S'</sub> &lt; 0,10 g·L⁻¹</strong></div>
 <strong>3. Utilisations possibles de S' :</strong>
 <div class="calc-step">La solution S' peut être utilisée pour <strong>soigner les érythèmes</strong>, car sa concentration est voisine de 0,10 g·L⁻¹.</div>
-<div class="calc-step">En revanche, S' <strong>ne convient pas pour désinfecter de l'eau de boisson</strong>, car il faudrait une concentration d'environ 0,5 g·L⁻¹, soit bien supérieure à t<sub>S'</sub> (0,10 g·L⁻¹ &lt; 0,5 g·L⁻¹).</div>
+<div class="calc-step">En revanche, S' <strong>ne convient pas pour désinfecter de l'eau de boisson</strong>, car il faudrait une concentration d'environ 0,5 g·L⁻¹, soit une valeur bien supérieure à C<sub>S'</sub> (C<sub>S'</sub> &lt; 0,10 g·L⁻¹).</div>
 <strong>4. Étapes de la méthode :</strong>
 <div class="calc-step">– Préparer plusieurs solutions étalons, de concentrations en masse connues, par dilution d'une solution mère de concentration connue.<br/>
       – Comparer la teinte de la solution de concentration inconnue à celles des solutions de l'échelle de teinte.<br/>
@@ -2324,18 +2325,18 @@
 <span class="exo-pill">INTERACTIF</span>
 </div>
 <div class="exo-enonce">
-      On dispose d'une solution mère de chlorure de sodium de concentration en masse t<sub>m</sub> = 320 g·L⁻¹. La concentration maximale de dissolution du chlorure de sodium dans l'eau est t<sub>max</sub> = 358 g·L⁻¹ à 20 °C. On souhaite préparer V<sub>f</sub> = 100 mL d'une solution fille par dilution, telle que t<sub>f</sub> = 80 g·L⁻¹.
+      On dispose d'une solution mère de chlorure de sodium de concentration en masse C<sub>mère</sub> = 320 g·L⁻¹. La concentration maximale de dissolution du chlorure de sodium dans l'eau est C<sub>max</sub> = 358 g·L⁻¹ à 20 °C. On souhaite préparer V<sub>f</sub> = 100 mL d'une solution fille par dilution, telle que C<sub>fille</sub> = 80 g·L⁻¹.
     </div>
 <div class="question-block">
 <div class="question-label">1. La solution mère est-elle saturée ? Justifier.
 <button class="btn-indice" onclick="toggleIndice('ind-nd1-1')">💡 Indice</button></div>
-<div class="indice-box" id="ind-nd1-1">Compare t<sub>m</sub> à t<sub>max</sub> : une solution est saturée lorsque sa concentration a atteint la valeur maximale de dissolution possible.</div>
+<div class="indice-box" id="ind-nd1-1">Compare C<sub>mère</sub> à C<sub>max</sub> : une solution est saturée lorsque sa concentration a atteint la valeur maximale de dissolution possible.</div>
 <textarea class="rep-zone" id="r-nd1-1" placeholder="Rédigez votre réponse…"></textarea>
 </div>
 <div class="question-block">
 <div class="question-label">2. Calculer le facteur de dilution F entre la solution mère et la solution fille.
 <button class="btn-indice" onclick="toggleIndice('ind-nd1-2')">💡 Indice</button></div>
-<div class="indice-box" id="ind-nd1-2">Utilise F = t<sub>m</sub> / t<sub>f</sub>, avec les valeurs de concentration mère et fille données dans l'énoncé.</div>
+<div class="indice-box" id="ind-nd1-2">Utilise F = C<sub>mère</sub> / C<sub>fille</sub>, avec les valeurs de concentration mère et fille données dans l'énoncé.</div>
 <textarea class="rep-zone" id="r-nd1-2" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <div class="question-block">
@@ -2348,10 +2349,10 @@
 <button class="btn-recommencer" onclick="recommencerExo(this,'corr-nd1')">↺ Recommencer</button>
 <div class="correction" id="corr-nd1">
 <strong>1. Saturation de la solution mère :</strong>
-<div class="calc-step">t<sub>m</sub> = 320 g·L⁻¹ &lt; t<sub>max</sub> = 358 g·L⁻¹</div>
+<div class="calc-step">C<sub>mère</sub> = 320 g·L⁻¹ &lt; C<sub>max</sub> = 358 g·L⁻¹</div>
       La solution mère n'est <strong>pas saturée</strong> : on peut encore dissoudre du chlorure de sodium dans cette solution.
       <strong>2. Facteur de dilution :</strong>
-<div class="calc-step">F = t<sub>m</sub> / t<sub>f</sub> = 320 / 80 = <strong>4,0</strong></div>
+<div class="calc-step">F = C<sub>mère</sub> / C<sub>fille</sub> = 320 / 80 = <strong>4,0</strong></div>
 <strong>3. Volume de solution mère à prélever :</strong>
 <div class="calc-step">V<sub>m</sub> = V<sub>f</sub> / F = 100 / 4,0 = <strong>25 mL</strong></div>
 </div>
@@ -2361,7 +2362,7 @@
 <span class="exo-pill">RÉDACTION</span>
 </div>
 <div class="exo-enonce">
-      Une solution antiseptique du commerce est composée d'eau, d'éthanol et de chlorhexidine (principe actif). L'étiquette indique une concentration en masse en chlorhexidine de t = 0,50 g·L⁻¹. Un infirmier souhaite préparer, à partir d'une solution mère plus concentrée (t<sub>m</sub> = 5,0 g·L⁻¹) disponible au laboratoire, un volume V<sub>f</sub> = 500 mL de cette solution antiseptique par dilution.
+      Une solution antiseptique du commerce est composée d'eau, d'éthanol et de chlorhexidine (principe actif). L'étiquette indique une concentration en masse en chlorhexidine de C<sub>m</sub> = 0,50 g·L⁻¹. Un infirmier souhaite préparer, à partir d'une solution mère plus concentrée (C<sub>mère</sub> = 5,0 g·L⁻¹) disponible au laboratoire, un volume V<sub>f</sub> = 500 mL de cette solution antiseptique par dilution.
     </div>
 <div class="question-block">
 <div class="question-label">1. Identifier le solvant et le ou les soluté(s) de la solution antiseptique.
@@ -2372,7 +2373,7 @@
 <div class="question-block">
 <div class="question-label">2. Calculer le facteur de dilution puis le volume de solution mère à prélever.
 <button class="btn-indice" onclick="toggleIndice('ind-nd2-2')">💡 Indice</button></div>
-<div class="indice-box" id="ind-nd2-2">Calcule d'abord F = t<sub>m</sub> / t<sub>f</sub>, puis utilise F = V<sub>f</sub> / V<sub>m</sub> pour en déduire V<sub>m</sub>, avec V<sub>f</sub> = 500 mL.</div>
+<div class="indice-box" id="ind-nd2-2">Calcule d'abord F = C<sub>mère</sub> / C<sub>fille</sub>, puis utilise F = V<sub>f</sub> / V<sub>m</sub> pour en déduire V<sub>m</sub>, avec V<sub>f</sub> = 500 mL.</div>
 <textarea class="rep-zone" id="r-nd2-2" placeholder="Rédigez votre démarche…"></textarea>
 </div>
 <div class="question-block">
@@ -2387,7 +2388,7 @@
 <strong>1. Solvant et soluté(s) :</strong>
       Le <strong>solvant</strong> est l'eau (majoritaire). Les <strong>solutés</strong> sont l'éthanol et la chlorhexidine, tous deux minoritaires et dissous.
       <strong>2. Facteur de dilution et volume à prélever :</strong>
-<div class="calc-step">F = t<sub>m</sub> / t<sub>f</sub> = 5,0 / 0,50 = <strong>10</strong></div>
+<div class="calc-step">F = C<sub>mère</sub> / C<sub>fille</sub> = 5,0 / 0,50 = <strong>10</strong></div>
 <div class="calc-step">V<sub>m</sub> = V<sub>f</sub> / F = 500 / 10 = <strong>50 mL</strong></div>
 <strong>3. Verrerie et protocole :</strong>
       On prélève 50 mL de solution mère à la <strong>pipette jaugée</strong> (munie d'une propipette), on les verse dans une <strong>fiole jaugée</strong> de 500 mL contenant un peu d'eau, on homogénéise, puis on complète jusqu'au trait de jauge avec de l'eau à l'aide d'une pissette, avant d'homogénéiser à nouveau.
@@ -2398,7 +2399,7 @@
 <div class="eg-intro">
 <h3>🔓 Escape Game — Le labo verrouillé</h3>
 <p>17h32. La sonnerie a retenti et le professeur a fermé la salle de chimie… avec votre sac à l'intérieur ! Par chance, la porte est équipée d'un digicode à 4 chiffres. Quatre indices, laissés sur les paillasses, correspondent aux quatre grandes idées du chapitre sur les solutions aqueuses. Résolvez-les dans l'ordre pour reconstituer le code et sortir avant la fermeture du lycée à 18h00 !</p>
-<div class="eg-mission">🎯 <strong>Mission :</strong> résoudre les 4 cadenas ci-dessous, noter le chiffre trouvé à chaque fois, puis saisir le code complet dans le digicode final.</div>
+<div class="eg-mission">📝 <strong>Mission :</strong> résoudre les 4 cadenas ci-dessous, noter le chiffre trouvé à chaque fois, puis saisir le code complet dans le digicode final.</div>
 <div class="eg-progress">
 <div class="eg-slot" id="eg-slot-1">1</div>
 <div class="eg-slot" id="eg-slot-2">2</div>
@@ -2436,7 +2437,7 @@
 </div>
 <div class="eg-enonce">
         Le tiroir fermé à clé contient une notice manuscrite : « Solution préparée en dissolvant m = 2,4 g de sel dans de l'eau, pour obtenir un volume final V = 400 mL de solution. »<br/><br/>
-<strong>Calculez la concentration en masse t (en g·L⁻¹) de cette solution</strong>, puis entrez la partie entière du résultat.
+<strong>Calculez la concentration en masse C<sub>m</sub> (en g·L⁻¹) de cette solution</strong>, puis entrez la partie entière du résultat.
       </div>
 <div class="eg-answer-row">
 <input class="eg-digit-input" id="eg-input-2" inputmode="numeric" maxlength="1" type="text"/>
@@ -2444,7 +2445,7 @@
 <span class="eg-feedback" id="eg-fb-2"></span>
 </div>
 <button class="eg-hint-btn" onclick="toggleEgHint('eg-hint-2')">💡 Un indice ?</button>
-<div class="eg-hint" id="eg-hint-2">t = m / V. Attention aux unités : convertissez V en litres avant de diviser (400 mL = 0,400 L).</div>
+<div class="eg-hint" id="eg-hint-2">C<sub>m</sub> = m / V. Attention aux unités : convertissez V en litres avant de diviser (400 mL = 0,400 L).</div>
 </div>
 <!-- Cadenas 3 : dissolution / saturation -->
 <div class="eg-card" id="eg-card-3">
@@ -2473,7 +2474,7 @@
 <span class="eg-pill">IV. Dilution</span>
 </div>
 <div class="eg-enonce">
-        Le dernier indice est scotché sous la burette : « Solution mère t<sub>m</sub> = 45 g·L⁻¹. Solution fille souhaitée t<sub>f</sub> = 9 g·L⁻¹. »<br/><br/>
+        Le dernier indice est scotché sous la burette : « Solution mère C<sub>mère</sub> = 45 g·L⁻¹. Solution fille souhaitée C<sub>fille</sub> = 9 g·L⁻¹. »<br/><br/>
 <strong>Calculez le facteur de dilution F</strong> entre ces deux solutions, et entrez sa valeur.
       </div>
 <div class="eg-answer-row">
@@ -2482,7 +2483,7 @@
 <span class="eg-feedback" id="eg-fb-4"></span>
 </div>
 <button class="eg-hint-btn" onclick="toggleEgHint('eg-hint-4')">💡 Un indice ?</button>
-<div class="eg-hint" id="eg-hint-4">F = t<sub>m</sub> / t<sub>f</sub>. Le facteur de dilution est toujours sans unité et supérieur à 1.</div>
+<div class="eg-hint" id="eg-hint-4">F = C<sub>mère</sub> / C<sub>fille</sub>. Le facteur de dilution est toujours sans unité et supérieur à 1.</div>
 </div>
 <!-- Digicode final -->
 <div class="eg-final">
@@ -2522,7 +2523,7 @@
 <li>C<sub>m</sub>(soluté) = m<sub>soluté</sub> / V<sub>solution</sub></li>
 <li>ρ<sub>solution</sub> = m<sub>solution</sub> / V<sub>solution</sub></li>
 <li>m<sub>soluté</sub> = C<sub>m</sub> × V</li>
-<li>F = t<sub>m</sub> / t<sub>f</sub> = V<sub>f</sub> / V<sub>m</sub></li>
+<li>F = C<sub>mère</sub> / C<sub>fille</sub> = V<sub>f</sub> / V<sub>m</sub></li>
 </ul>
 </div>
 <div class="bilan-card">
@@ -2547,10 +2548,10 @@
 <input class="gloss-search" id="glossSearch" oninput="glossFilter()" placeholder="🔎 Rechercher un mot du glossaire…" type="text"/>
 <dl class="gloss-grid" id="glossGrid">
 <div class="gloss-item" data-term="becher"><dt>Bécher</dt><dd>Verrerie donnant des volumes approximatifs (rinçage, transferts) ; non adaptée aux mesures précises de volume.</dd></div>
-<div class="gloss-item" data-term="concentration en masse titre massique"><dt>Concentration en masse C<sub>m</sub> (titre massique t)</dt><dd>Masse de soluté dissoute dans un litre de solution : C<sub>m</sub> = m<sub>soluté</sub> / V<sub>solution</sub> (en g·L⁻¹).</dd></div>
+<div class="gloss-item" data-term="concentration en masse"><dt>Concentration en masse C<sub>m</sub></dt><dd>Masse de soluté dissoute dans un litre de solution : C<sub>m</sub> = m<sub>soluté</sub> / V<sub>solution</sub> (en g·L⁻¹).</dd></div>
 <div class="gloss-item" data-term="concentration maximale cmax"><dt>Concentration maximale C<sub>max</sub></dt><dd>Concentration correspondant à l'état de saturation d'une solution : au-delà de cette valeur, le soluté ajouté ne se dissout plus.</dd></div>
 <div class="gloss-item" data-term="courbe etalonnage"><dt>Courbe d'étalonnage</dt><dd>Représentation graphique reliant deux grandeurs mesurables, construite à partir de plusieurs solutions étalons ; elle permet de déterminer par lecture graphique une valeur inconnue (par exemple une concentration) à partir d'une grandeur mesurée sur un échantillon.</dd></div>
-<div class="gloss-item" data-term="dilution facteur f"><dt>Dilution / Facteur de dilution F</dt><dd>Opération consistant à diminuer la concentration d'une solution en ajoutant du solvant. F = t<sub>m</sub> / t<sub>f</sub> = V<sub>f</sub> / V<sub>m</sub> (sans unité).</dd></div>
+<div class="gloss-item" data-term="dilution facteur f"><dt>Dilution / Facteur de dilution F</dt><dd>Opération consistant à diminuer la concentration d'une solution en ajoutant du solvant. F = C<sub>mère</sub> / C<sub>fille</sub> = V<sub>f</sub> / V<sub>m</sub> (sans unité).</dd></div>
 <div class="gloss-item" data-term="dissolution"><dt>Dissolution</dt><dd>Processus par lequel une substance solide, liquide ou gazeuse mise au contact d'un liquide passe à l'état de solution.</dd></div>
 <div class="gloss-item" data-term="dosage"><dt>Dosage</dt><dd>Technique expérimentale permettant de déterminer la concentration inconnue d'une espèce chimique en solution.</dd></div>
 <div class="gloss-item" data-term="eau distillee"><dt>Eau distillée</dt><dd>Eau purifiée utilisée pour compléter une solution jusqu'au trait de jauge, sans introduire d'espèces chimiques supplémentaires.</dd></div>
@@ -2773,15 +2774,16 @@ function reinitialiserTableau1() {
 
 // ── Recommencer local pour un exercice à correction (rep-zone / QCM) ──
 function recommencerExo(btn, correctionId, qcmIds) {
-  const card = btn.closest('.exo-card');
+  const card = btn.closest('.exo-card, .card');
   if (card) {
     card.querySelectorAll('textarea.rep-zone, input.calc-input').forEach(inp => inp.value = '');
+    card.querySelectorAll('.indice-box').forEach(b => b.classList.remove('visible'));
   }
   if (correctionId) {
     const corr = document.getElementById(correctionId);
     if (corr) {
       corr.classList.remove('visible');
-      const corrBtn = corr.previousElementSibling;
+      const corrBtn = card ? card.querySelector('.btn-correction') : corr.previousElementSibling;
       if (corrBtn && corrBtn.classList.contains('btn-correction')) corrBtn.textContent = '▶ Voir la correction';
     }
   }
@@ -3040,7 +3042,7 @@ function calcDilution() {
     return;
   }
   if (tf > tm) {
-    res.innerHTML = '<span style="color:var(--rouge)">t<sub>f</sub> doit être inférieure à t<sub>m</sub> pour une dilution.</span>';
+    res.innerHTML = '<span style="color:var(--rouge)">C<sub>fille</sub> doit être inférieure à C<sub>mère</sub> pour une dilution.</span>';
     res.className = 'calc-result visible';
     return;
   }
@@ -3049,7 +3051,7 @@ function calcDilution() {
   const vm = vf / F;
   res.innerHTML = `
     <strong>Facteur de dilution :</strong>
-    <div class="res-line">F = t<sub>m</sub> / t<sub>f</sub> = ${tm} / ${tf} = <strong>${F.toFixed(2)}</strong></div>
+    <div class="res-line">F = C<sub>mère</sub> / C<sub>fille</sub> = ${tm} / ${tf} = <strong>${F.toFixed(2)}</strong></div>
     <strong>Volume de solution mère à prélever :</strong>
     <div class="res-line">V<sub>m</sub> = V<sub>f</sub> / F = ${vf} L / ${F.toFixed(2)} = <strong>${(vm*1000).toFixed(1)} mL</strong></div>
     <div style="margin-top:8px;font-size:0.83rem;color:var(--texte-léger);">Protocole : prélever ${(vm*1000).toFixed(1)} mL de solution mère à la pipette jaugée, verser dans une fiole jaugée de ${vfML} mL et compléter avec de l'eau distillée jusqu'au trait de jauge.</div>
@@ -3166,7 +3168,7 @@ const QCM_FEEDBACK = {
     }
   },
   'fb-conc4': {
-    correct: '✓ Exact ! Lors d\'une dilution, la quantité de soluté est conservée : seul le volume augmente, donc la concentration diminue. C\'est exactement ce que traduit tₘ × Vₘ = t_f × V_f.',
+    correct: '✓ Exact ! Lors d\'une dilution, la quantité de soluté est conservée : seul le volume augmente, donc la concentration diminue. C\'est exactement ce que traduit C(mère) × V(mère) = C(fille) × V(fille).',
     wrong: {
       'elimine': '✗ Non — l\'eau ajoutée ne retire aucun soluté : la quantité de matière dissoute reste la même, seul le volume de solution change.',
       'constante': '✗ Attention : c\'est la quantité de soluté qui reste constante, pas la concentration. Comme le volume augmente, la concentration diminue forcément (Cₘ = m/V).'

@@ -1054,7 +1054,7 @@
     <div>
       <div class="slider-row">
         <label>Masse de l'objet <output id="outMasse">70</output> kg</label>
-        <input type="range" id="sliderMasse" min="1" max="200" value="70" step="1">
+        <input type="range" id="sliderMasse" min="1" max="100" value="70" step="1">
       </div>
       <label style="font-weight:600; font-size:0.9rem;">Astre :</label>
       <select class="dropdown" id="selectAstre">
@@ -1095,7 +1095,7 @@
         <label>Distance d <output id="outD">7000</output> km</label>
         <input type="range" id="sliderD" min="6400" max="50000" value="7000" step="100">
       </div>
-      <div class="result-pill" id="resultGravitation">F = 8,14×10³ N</div>
+      <div class="result-pill" id="resultGravitation">F = 8,13×10³ N</div>
       <div class="formula-detail" id="formulaGravitation"></div>
     </div>
     <div class="canvas-frame">
@@ -1106,14 +1106,14 @@
   <h3>f. Pesanteur à une altitude h</h3>
   <div class="formula">g(h) = G × M<sub>Terre</sub> / (R<sub>Terre</sub> + h)²</div>
   <div class="box">
-    <p style="margin-bottom:0;">Données utiles : R<sub>Terre</sub> = 6 371 km · M<sub>Terre</sub> = 5,97 × 10²⁴ kg · g<sub>Lune</sub> ≈ g<sub>Terre</sub> / 6.</p>
+    <p style="margin-bottom:0;">Données utiles : R<sub>Terre</sub> = 6 371 km · M<sub>Terre</sub> = 5,97 × 10²⁴ kg · g<sub>Lune</sub> ≈ g<sub>Terre</sub> / 6 ≈ 1,6 N·kg⁻¹ (à la surface).</p>
   </div>
 
   <div class="slider-row">
     <label>Altitude h <output id="outAlt">0</output> km</label>
     <input type="range" id="sliderAlt" min="0" max="3000" value="0" step="10">
   </div>
-  <div class="result-pill" id="resultAlt">g(0 km) = 9,82 N·kg⁻¹</div>
+  <div class="result-pill" id="resultAlt">g(0 km) = 9,81 N·kg⁻¹</div>
   <div class="formula-detail" id="formulaAlt"></div>
   
 </div></div>
@@ -1174,7 +1174,7 @@
   <div class="box box-rappel">
     <p><strong>Principe d'inertie :</strong> tout corps persévère dans son état de repos ou de mouvement rectiligne uniforme si les forces qui s'exercent sur lui se compensent.</p>
     <p><strong>Contraposée :</strong> si, entre deux instants voisins, le vecteur vitesse d'un système varie, alors les forces qui s'exercent sur lui ne se compensent pas.</p>
-    <p style="margin-bottom:0;"><strong>Réciproque :</strong> si les forces qui s'exercent sur un système ne se compensent pas, alors son vecteur vitesse varie.</p>
+    <p style="margin-bottom:0;"><strong>Réciproque :</strong> si le vecteur vitesse d'un système ne varie pas (repos ou mouvement rectiligne uniforme), alors les forces qui s'exercent sur lui se compensent.</p>
   </div>
 
       <p>Anime les trois situations ci-dessous (camion qui démarre, bus qui freine, balle qui tombe) pour observer le principe d'inertie en action, puis réponds aux questions.</p>
@@ -1406,10 +1406,10 @@
 </div>
 <!-- Q3 — Réponse chiffrée guidée -->
 <div class="question-block">
-<div class="question-label">3. Règle le frottement sur « Beaucoup » et pousse à nouveau brièvement. D'après la réciproque du principe d'inertie, si le vecteur vitesse varie (l'objet ralentit), que peut-on dire des forces horizontales qui s'exercent sur lui ?
+<div class="question-label">3. Règle le frottement sur « Beaucoup » et pousse à nouveau brièvement. D'après la contraposée du principe d'inertie, si le vecteur vitesse varie (l'objet ralentit), que peut-on dire des forces horizontales qui s'exercent sur lui ?
 <button class="btn-indice" onclick="toggleIndice('ind-phet-motion3')">💡 Indice</button>
 </div>
-<div class="indice-box" id="ind-phet-motion3">La réciproque du principe d'inertie dit : si le vecteur vitesse d'un objet varie, alors les forces qui s'exercent sur lui ne se compensent pas.</div>
+<div class="indice-box" id="ind-phet-motion3">La contraposée du principe d'inertie dit : si le vecteur vitesse d'un objet varie, alors les forces qui s'exercent sur lui ne se compensent pas.</div>
 </div>
 <!-- Q4 — QCM à choix, corrigé immédiatement -->
 <div class="dropdown-qcm">
@@ -1417,7 +1417,7 @@
 <div class="qcm-opts">
 <div class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-phet-motion4','','✗ Non : le frottement s\'oppose au mouvement, la vitesse ne peut pas rester constante.')">La vitesse reste constante car les forces se compensent toujours</div>
 <div class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-phet-motion4','','✗ Non : la poussée s\'est arrêtée, seul le frottement agit encore horizontalement.')">L'objet accélère car le frottement s'ajoute à la poussée</div>
-<div class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-phet-motion4','✓ Exact : le frottement empêche les forces horizontales de se compenser. D\'après la réciproque du principe d\'inertie, le vecteur vitesse varie donc — l\'objet ralentit jusqu\'à l\'arrêt.','')">La vitesse diminue jusqu'à l'arrêt, car le frottement empêche les forces horizontales de se compenser</div>
+<div class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-phet-motion4','✓ Exact : le frottement empêche les forces horizontales de se compenser. Le vecteur vitesse varie donc — l\'objet ralentit jusqu\'à l\'arrêt.','')">La vitesse diminue jusqu'à l'arrêt, car le frottement empêche les forces horizontales de se compenser</div>
 </div>
 <div class="dq-feedback" id="fb-phet-motion4"></div>
 </div>
@@ -1769,7 +1769,7 @@
     <p class="qa-question">c. En déduire la valeur de la poussée exercée par l'eau sur le solide.
       <button class="btn-indice" onclick="toggleBox(this,'hint-arch-21c','💡 Indice','🙈 Masquer l\'indice')">💡 Indice</button>
     </p>
-    <div class="indice-box" id="hint-arch-21c" style="display:none;">À l'équilibre, la somme des forces est nulle : la poussée compense exactement la diminution de tension du fil, donc sa valeur est égale à ΔF calculé en a.</div>
+    <div class="indice-box" id="hint-arch-21c" style="display:none;">À l'équilibre, la somme des forces est nulle : la tension du fil et la poussée compensent ensemble le poids. La tension a donc diminué de la valeur de la poussée : cette valeur est égale à ΔF calculé en a.</div>
     <textarea class="qa-reponse" rows="2" placeholder="Écris ta réponse ici..."></textarea>
   </div>
   <div class="qa-doc">
@@ -1872,7 +1872,7 @@
       <div class="box">
         <p style="font-weight:700; margin-top:0;">Donnée 1 — Principe d'inertie</p>
         <p><strong>Tout corps persévère</strong> dans son état de repos ou de mouvement rectiligne uniforme si les forces qui s'exercent sur lui se compensent.</p>
-        <p style="margin-bottom:0;"><em>Contraposée :</em> lorsque le vecteur vitesse varie entre deux instants voisins, les forces ne se compensent pas, et réciproquement.</p>
+        <p style="margin-bottom:0;"><em>Contraposée :</em> lorsque le vecteur vitesse varie entre deux instants voisins, les forces ne se compensent pas.<br><em>Réciproque :</em> lorsque le vecteur vitesse ne varie pas, les forces se compensent.</p>
       </div>
     </div>
     <div>
@@ -1892,7 +1892,7 @@
     <p>Soit un point mobile M dont on repère les positions successives M₀, M₁, …, M<sub>i</sub>, … aux dates t₀, t₁, …, t<sub>i</sub>, … séparées d'une durée constante Δt.</p>
     <p style="margin-bottom:0;">La valeur de la vitesse au point M<sub>i</sub> est approchée par :</p>
   </div>
-  <div class="formula">v(M<sub>i</sub>) = M<sub>i−1</sub>M<sub>i</sub> / Δt</div>
+  <div class="formula">v(M<sub>i</sub>) = M<sub>i</sub>M<sub>i+1</sub> / Δt</div>
 
   <h3>Protocole expérimental — Logiciel Latispro</h3>
   <div class="box">
@@ -1921,10 +1921,10 @@
         <li>Pointer <strong>toutes les positions</strong> jusqu'à ce que la bille approche du fond. <strong>S'arrêter avant le fond.</strong></li>
       </ol>
       <p><strong>Étape 3 — Calcul de la valeur de la vitesse (formule B.O. Seconde)</strong></p>
-      <p>La chute est verticale : seule la coordonnée y varie. La valeur de la vitesse entre deux positions consécutives M<sub>i−1</sub> et M<sub>i</sub> est donc :</p>
-      <div class="formula" style="margin:8px 0;">v(M<sub>i</sub>) = (y<sub>i</sub> − y<sub>i−1</sub>) / (t<sub>i</sub> − t<sub>i−1</sub>)</div>
-      <p>Saisie dans le tableur Latispro : créer une colonne v avec la formule : <code>(y[i] - y[i-1]) / (t[i] - t[i-1])</code></p>
-      <p>⚠️ Attention : si l'axe y est orienté vers le bas, y<sub>i</sub> &gt; y<sub>i−1</sub> donc v &gt; 0. Vérifier le signe des résultats.</p>
+      <p>La chute est verticale : seule la coordonnée y varie. La valeur de la vitesse entre deux positions consécutives M<sub>i</sub> et M<sub>i+1</sub> est donc :</p>
+      <div class="formula" style="margin:8px 0;">v(M<sub>i</sub>) = (y<sub>i+1</sub> − y<sub>i</sub>) / (t<sub>i+1</sub> − t<sub>i</sub>)</div>
+      <p>Saisie dans le tableur Latispro : créer une colonne v avec la formule : <code>(y[i+1] - y[i]) / (t[i+1] - t[i])</code></p>
+      <p>⚠️ Attention : si l'axe y est orienté vers le bas, y<sub>i+1</sub> &gt; y<sub>i</sub> donc v &gt; 0. Vérifier le signe des résultats.</p>
       <ol start="9">
         <li>Tracer le graphe v = f(t) : <strong>Graphe</strong> &gt; <strong>Nouveau graphe</strong> &gt; t en abscisse, v en ordonnée.</li>
         <li>Observer les deux phases : vitesse croissante puis vitesse constante (vitesse limite).</li>
@@ -2098,7 +2098,7 @@
         <div class="dq-question">1. Que peut-on en déduire sur la force <span class="vec">F</span><sub>air</sub> exercée par l'air sur la graine ?</div>
         <div class="qcm-opts">
           <div class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-pissenlit1','','✗ Non : la vitesse est constante non nulle, une force compense donc le poids.')">Elle est nulle.</div>
-          <div class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-pissenlit1','✓ Exact : le vecteur vitesse ne varie pas, donc d\'après la contraposée du principe d\'inertie, les forces se compensent — F_air compense exactement le poids.','')">Elle est verticale, vers le haut, de même norme que le poids.</div>
+          <div class="qcm-opt" onclick="qcmOptCheck(this,true,'fb-pissenlit1','✓ Exact : le vecteur vitesse ne varie pas, donc d\'après la réciproque du principe d\'inertie, les forces se compensent — F_air compense exactement le poids.','')">Elle est verticale, vers le haut, de même norme que le poids.</div>
           <div class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-pissenlit1','','✗ Non : la chute est verticale, la force qui compense le poids doit aussi être verticale.')">Elle est horizontale, opposée au vent.</div>
           <div class="qcm-opt" onclick="qcmOptCheck(this,false,'fb-pissenlit1','','✗ Non : si elle était plus grande et vers le bas, la vitesse ne pourrait pas rester constante.')">Elle est verticale vers le bas et plus grande que le poids.</div>
         </div>
@@ -2772,7 +2772,8 @@
         <h4>Principe d'inertie</h4>
         <ul>
           <li>Forces qui se compensent ⟺ vitesse constante (repos ou MRU)</li>
-          <li>Contraposée : forces non compensées ⟹ la vitesse varie</li>
+          <li>Contraposée : le vecteur vitesse varie ⟹ les forces ne se compensent pas</li>
+          <li>Réciproque : le vecteur vitesse ne varie pas ⟹ les forces se compensent</li>
           <li>Chute libre : seul le poids agit sur le système</li>
         </ul>
       </div>
@@ -2817,7 +2818,7 @@
       <div class="gloss-item" data-term="champ pesanteur g"><dt>Champ de pesanteur (g)</dt><dd>Grandeur vectorielle caractérisant l'attraction terrestre en un point (g ≈ 9,8 N·kg⁻¹ au niveau du sol), diminuant avec l'altitude.</dd></div>
       <div class="gloss-item" data-term="chute libre"><dt>Chute libre</dt><dd>Mouvement d'un objet soumis uniquement à son poids (aucune autre force, notamment pas de frottement).</dd></div>
       <div class="gloss-item" data-term="constante de gravitation universelle g"><dt>Constante de gravitation universelle (G)</dt><dd>Constante physique valant G = 6,67 × 10⁻¹¹ N·m²·kg⁻², intervenant dans l'expression de la force d'interaction gravitationnelle entre deux corps massifs.</dd></div>
-      <div class="gloss-item" data-term="contraposee reciproque inertie"><dt>Contraposée du principe d'inertie</dt><dd>Si les forces appliquées à un système ne se compensent pas, alors son vecteur vitesse varie (en direction, sens ou valeur).</dd></div>
+      <div class="gloss-item" data-term="contraposee reciproque inertie"><dt>Contraposée du principe d'inertie</dt><dd>Si le vecteur vitesse d'un système varie (en direction, sens ou valeur), alors les forces qui s'exercent sur lui ne se compensent pas.</dd></div>
       <div class="gloss-item" data-term="diagramme objet interactions"><dt>Diagramme objet-interactions</dt><dd>Schéma représentant le système étudié et l'ensemble des actions mécaniques (à distance ou de contact) qu'il subit de la part d'autres objets.</dd></div>
       <div class="gloss-item" data-term="dynamometre"><dt>Dynamomètre</dt><dd>Instrument de mesure permettant de déterminer la valeur d'une force, généralement grâce à l'allongement d'un ressort.</dd></div>
       <div class="gloss-item" data-term="force"><dt>Force</dt><dd>Modélisation de l'action d'un système extérieur sur un système étudié, représentée par un vecteur (norme, direction, sens).</dd></div>
@@ -3335,17 +3336,19 @@ var exemplesActions = [
     var angle = parseFloat(sA.value);
     oN.textContent = norme; oA.textContent = angle;
     ctx.clearRect(0,0,canvas.width,canvas.height);
-    var ox = 90, oy = 230;
-    ctx.font="26px sans-serif"; ctx.fillText("👟",ox-18,oy+10);
-    ctx.beginPath(); ctx.arc(180,210,18,0,2*Math.PI);
+    // Ballon : centre (110 ; 210), rayon 18 ; point de contact à gauche, face au pied
+    var bx = 110, by = 210, ox = bx-18, oy = by;
+    ctx.font="26px sans-serif"; ctx.textAlign="right"; ctx.fillText("👟",ox+2,oy+10);
+    ctx.beginPath(); ctx.arc(bx,by,18,0,2*Math.PI);
     ctx.fillStyle="#fff"; ctx.fill(); ctx.strokeStyle="#1a1a1a"; ctx.lineWidth=1.5; ctx.stroke();
-    ctx.font="20px sans-serif"; ctx.textAlign="center"; ctx.fillText("⚽",180,217);
+    ctx.font="20px sans-serif"; ctx.textAlign="center"; ctx.fillText("⚽",bx,by+7);
 
     var lenPx = (norme/300) * 200;
     var rad = -angle * Math.PI/180;
     var x2 = ox + lenPx*Math.cos(rad);
     var y2 = oy + lenPx*Math.sin(rad);
     drawArrow(ctx, ox, oy, x2, y2, "#E8590C", 4);
+    ctx.beginPath(); ctx.arc(ox, oy, 4, 0, 2*Math.PI); ctx.fillStyle="#E8590C"; ctx.fill();
     ctx.font="bold 16px sans-serif"; ctx.fillStyle="#E8590C"; ctx.textAlign="left";
     var labelX = x2+8, labelY = y2;
     var fWidth = ctx.measureText("F").width;
@@ -3379,7 +3382,7 @@ var exemplesActions = [
     oA.textContent = fa; oB.textContent = fb;
     ctx.clearRect(0,0,canvas.width,canvas.height);
     var cy = 100;
-    var offset = Math.max(-110, Math.min(110, (fa-fb)/400*110));
+    var offset = Math.max(-110, Math.min(110, (fb-fa)/400*110));
     var midx = 190 + offset;
 
     drawPlayer(ctx, 60, cy+4, "#1864ab", "Équipe A", 1);
@@ -3432,7 +3435,7 @@ var exemplesActions = [
     ctx.clearRect(0,0,canvas.width,canvas.height);
     ctx.fillStyle="#fff"; ctx.fillRect(80,60,60,40); ctx.strokeStyle="#1a1a1a"; ctx.strokeRect(80,60,60,40);
     ctx.font="12px sans-serif"; ctx.textAlign="center"; ctx.fillStyle="#1a1a1a"; ctx.fillText("objet",110,84);
-    var lenPx = Math.min(150, (P/1000)*150);
+    var lenPx = (P/2480)*150;
     drawArrow(ctx, 110, 100, 110, 100+lenPx, "#E8590C", 4);
     ctx.font="bold 16px sans-serif"; ctx.fillStyle="#E8590C"; ctx.textAlign="left";
     var labelX = 118, labelY = 100+lenPx*0.5;
@@ -3487,20 +3490,23 @@ var exemplesActions = [
     ctx.font="11px sans-serif"; ctx.fillStyle="#1a1a1a";
     ctx.fillText("A (Terre)", xLeft, cy+38);
     ctx.fillText("B (satellite)", xRight, cy+38);
-    var yLabel1 = 18, yArrow1 = 30, yLabel2 = 52, yArrow2 = 64;
-    drawArrow(ctx, xLeft+25, yArrow1, xRight-50, yArrow1, "#1864ab", 3);
-    drawArrow(ctx, xRight-25, yArrow2, xLeft+50, yArrow2, "#c92a2a", 3);
-    ctx.font="11px sans-serif"; ctx.textAlign="center";
-    var cx = (xLeft+xRight)/2;
+    // F(A/B) s'applique en B, vers A ; F(B/A) s'applique en A, vers B (même longueur)
+    var lenF = 100;
+    ctx.fillStyle="#1864ab"; ctx.beginPath(); ctx.arc(xRight, cy, 3, 0, 2*Math.PI); ctx.fill();
+    ctx.fillStyle="#c92a2a"; ctx.beginPath(); ctx.arc(xLeft, cy, 3, 0, 2*Math.PI); ctx.fill();
+    drawArrow(ctx, xRight, cy, xRight-lenF, cy, "#1864ab", 3);
+    drawArrow(ctx, xLeft, cy, xLeft+lenF, cy, "#c92a2a", 3);
+    ctx.font="12px sans-serif"; ctx.textAlign="center";
     var fW = ctx.measureText("F").width;
+    var cx1 = xRight-lenF+22, cx2 = xLeft+lenF-22, yLab = cy-14;
 
     var w1 = ctx.measureText("F(A/B)").width;
-    drawLetterVecArrow(ctx, cx - w1/2, yLabel1-10, fW, "#1864ab");
-    ctx.fillStyle="#1864ab"; ctx.fillText("F(A/B)", cx, yLabel1);
+    drawLetterVecArrow(ctx, cx1 - w1/2, yLab-12, fW, "#1864ab");
+    ctx.fillStyle="#1864ab"; ctx.fillText("F(A/B)", cx1, yLab);
 
     var w2 = ctx.measureText("F(B/A)").width;
-    drawLetterVecArrow(ctx, cx - w2/2, yLabel2-10, fW, "#c92a2a");
-    ctx.fillStyle="#c92a2a"; ctx.fillText("F(B/A)", cx, yLabel2);
+    drawLetterVecArrow(ctx, cx2 - w2/2, yLab-12, fW, "#c92a2a");
+    ctx.fillStyle="#c92a2a"; ctx.fillText("F(B/A)", cx2, yLab);
   }
   [sMA,sMB,sD].forEach(function(s){ s.addEventListener("input", draw); });
   draw();
@@ -3515,7 +3521,7 @@ var exemplesActions = [
     var h = parseFloat(sAlt.value);
     oAlt.textContent = h;
     var g = G*M/Math.pow(R + h*1000, 2);
-    document.getElementById("resultAlt").textContent = "g(" + h + " km) = " + g.toFixed(2) + " N·kg⁻¹  (g_Lune ≈ " + (g/6).toFixed(2) + " N·kg⁻¹)";
+    document.getElementById("resultAlt").textContent = "g(" + h + " km) = " + g.toFixed(2) + " N·kg⁻¹";
     document.getElementById("formulaAlt").textContent =
       "g(h) = G×M/(R+h)² = 6,67×10⁻¹¹ × 5,97×10²⁴ / (" + fmtSci(R+h*1000) + ")² = " + g.toFixed(2) + " N·kg⁻¹";
   }
@@ -3732,7 +3738,7 @@ function resetVerifExo(btn){
   }
   if (!container) return;
   container.querySelectorAll('select').forEach(function(s){ s.value = ''; s.classList.remove('correct','wrong'); });
-  container.querySelectorAll('input[type="text"], textarea').forEach(function(i){ i.value = ''; i.classList.remove('correct','wrong'); });
+  container.querySelectorAll('input[type="text"]:not(:disabled), textarea').forEach(function(i){ i.value = ''; i.classList.remove('correct','wrong'); });
   container.querySelectorAll('input[type="checkbox"], input[type="radio"]').forEach(function(i){ i.checked = false; });
   container.querySelectorAll('.correct, .wrong').forEach(function(e){ e.classList.remove('correct','wrong'); });
   container.querySelectorAll('.feedback').forEach(function(f){ f.textContent = ''; f.className = 'feedback'; });
